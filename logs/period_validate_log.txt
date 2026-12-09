@@ -1,0 +1,16 @@
+standard word: len 104 g = 12
+  fast accepts all 104 phases: True
+  literal accepts all 104 phases: True
+  square accepted (fast/literal): True True
+  mirror rejected (fast/literal): True True
+brute L<=18: heading-reset nonzero-drift 172092 (paper 172,092 at 18), diagonal 60856 (paper 60,854), accepted 0, fast/literal disagreements (L<=16) 0
+  L= 2 brute-filtered       1  DFS leaves       1  accepted 0
+  L= 4 brute-filtered       2  DFS leaves       2  accepted 0
+  L= 6 brute-filtered       9  DFS leaves       9  accepted 0
+  L= 8 brute-filtered      24  DFS leaves      24  accepted 0
+  L=10 brute-filtered      66  DFS leaves      66  accepted 0
+  L=12 brute-filtered     170  DFS leaves     170  accepted 0
+  L=14 brute-filtered     466  DFS leaves     466  accepted 0
+  L=16 brute-filtered    1240  DFS leaves    1240  accepted 0
+  L=18 brute-filtered    3338  DFS leaves    3338  accepted 0
+DFS vs brute mismatches: 0

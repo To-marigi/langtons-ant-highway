@@ -1,0 +1,13 @@
+START 2026/12/06 16:04:19.55 
+  period 52: chunk 1/32, accepted so far 0, 200s
+  period 52: chunk 2/32, accepted so far 0, 388s
+  period 52: chunk 3/32, accepted so far 0, 588s
+  period 52: chunk 4/32, accepted so far 0, 781s
+  period 52: chunk 5/32, accepted so far 0, 966s
+  period 52: chunk 6/32, accepted so far 0, 1169s
+  period 52: chunk 7/32, accepted so far 0, 1366s
+  period 52: chunk 8/32, accepted so far 0, 1562s
+  period 52: chunk 9/32, accepted so far 0, 1770s
+  period 52: chunk 10/32, accepted so far 0, 2000s
+^CSTART 2026/12/06 17:38:04.18 
+END 2026/12/06 21:35:01.90 

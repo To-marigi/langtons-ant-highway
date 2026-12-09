@@ -1,0 +1,16 @@
+{"period": 20, "gmin": 0, "prefix_len": 18, "prefixes": 6580, "nodes": 44498, "leaves": 8885, "leaves_g0": 2699, "leaves_gpos": 6186, "accepted": 0, "seconds": 0.6, "accepted_words": []}
+{"period": 22, "gmin": 0, "prefix_len": 18, "prefixes": 6580, "nodes": 119338, "leaves": 23898, "leaves_g0": 6814, "leaves_gpos": 17084, "accepted": 0, "seconds": 0.0, "accepted_words": []}
+{"period": 24, "gmin": 0, "prefix_len": 18, "prefixes": 6580, "nodes": 320312, "leaves": 63785, "leaves_g0": 17130, "leaves_gpos": 46655, "accepted": 0, "seconds": 0.0, "accepted_words": []}
+{"period": 26, "gmin": 0, "prefix_len": 18, "prefixes": 6580, "nodes": 859058, "leaves": 171357, "leaves_g0": 43677, "leaves_gpos": 127680, "accepted": 0, "seconds": 0.0, "accepted_words": []}
+{"period": 28, "gmin": 0, "prefix_len": 18, "prefixes": 6580, "nodes": 2305671, "leaves": 457892, "leaves_g0": 110757, "leaves_gpos": 347135, "accepted": 0, "seconds": 0.0, "accepted_words": []}
+{"period": 30, "gmin": 0, "prefix_len": 18, "prefixes": 6580, "nodes": 6184941, "leaves": 1230391, "leaves_g0": 283228, "leaves_gpos": 947163, "accepted": 0, "seconds": 0.1, "accepted_words": []}
+{"period": 32, "gmin": 0, "prefix_len": 18, "prefixes": 6580, "nodes": 16602119, "leaves": 3291511, "leaves_g0": 721875, "leaves_gpos": 2569636, "accepted": 0, "seconds": 0.2, "accepted_words": []}
+{"period": 34, "gmin": 0, "prefix_len": 18, "prefixes": 6580, "nodes": 44547436, "leaves": 8843751, "leaves_g0": 1854333, "leaves_gpos": 6989418, "accepted": 0, "seconds": 0.5, "accepted_words": []}
+{"period": 36, "gmin": 0, "prefix_len": 18, "prefixes": 6580, "nodes": 119598758, "leaves": 23676875, "leaves_g0": 4748542, "leaves_gpos": 18928333, "accepted": 0, "seconds": 2.2, "accepted_words": []}
+{"period": 38, "gmin": 0, "prefix_len": 18, "prefixes": 6580, "nodes": 321001992, "leaves": 63622502, "leaves_g0": 12235735, "leaves_gpos": 51386767, "accepted": 0, "seconds": 4.2, "accepted_words": []}
+{"period": 40, "gmin": 0, "prefix_len": 18, "prefixes": 6580, "nodes": 861993608, "leaves": 170453385, "leaves_g0": 31452485, "leaves_gpos": 139000900, "accepted": 0, "seconds": 12.2, "accepted_words": []}
+{"period": 42, "gmin": 0, "prefix_len": 18, "prefixes": 6580, "nodes": 2314241178, "leaves": 458076504, "leaves_g0": 81295081, "leaves_gpos": 376781423, "accepted": 0, "seconds": 33.4, "accepted_words": []}
+{"period": 44, "gmin": 0, "prefix_len": 18, "prefixes": 6580, "nodes": 6215868988, "leaves": 1227973231, "leaves_g0": 209680196, "leaves_gpos": 1018293035, "accepted": 0, "seconds": 91.7, "accepted_words": []}
+{"period": 46, "gmin": 0, "prefix_len": 18, "prefixes": 6580, "nodes": 16692646364, "leaves": 3300522217, "leaves_g0": 543369319, "leaves_gpos": 2757152898, "accepted": 0, "seconds": 270.5, "accepted_words": []}
+{"period": 48, "gmin": 0, "prefix_len": 18, "prefixes": 6580, "nodes": 44845186194, "leaves": 8852326116, "leaves_g0": 1405606566, "leaves_gpos": 7446719550, "accepted": 0, "seconds": 732.4, "accepted_words": []}
+{"period": 50, "gmin": 0, "prefix_len": 18, "prefixes": 6580, "nodes": 120462603096, "leaves": 23796634731, "leaves_g0": 3651251907, "leaves_gpos": 20145382824, "accepted": 0, "seconds": 2183.4, "accepted_words": []}

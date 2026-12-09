@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite it as below."
+title: "Langton's ant: exhaustive census to six black cells, periodic-highway exclusion to period 52, and independent verification of recent finite computations"
+authors:
+  - family-names: Osaki
+    given-names: Kenichi
+    orcid: "https://orcid.org/0009-0003-9256-7089"
+version: "1.0.0"
+date-released: 2026-12-09
+license: [MIT, CC-BY-4.0]
+doi: 10.5281/zenodo.25009120
+keywords:
+  - Langton's ant
+  - highway conjecture
+  - cellular automata
+  - computer-assisted proof

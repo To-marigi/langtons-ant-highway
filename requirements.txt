@@ -1,0 +1,4 @@
+numpy>=2.4
+numba>=0.65
+cupy-cuda12x>=14  # GPU scripts only; choose the wheel matching your CUDA
+scipy>=1.11  # frailty_test.py only

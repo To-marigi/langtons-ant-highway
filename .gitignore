@@ -1,0 +1,4 @@
+__pycache__/
+large/
+ckpt_*
+*.tmp*

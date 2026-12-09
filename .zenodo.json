@@ -1,0 +1,11 @@
+{
+  "title": "Langton's ant: exhaustive census to six black cells, periodic-highway exclusion to period 52, and independent verification of recent finite computations",
+  "upload_type": "software",
+  "creators": [
+    {"name": "Osaki, Kenichi", "orcid": "0009-0003-9256-7089"}
+  ],
+  "description": "Code, results and notes for a computer-assisted study of Langton's ant: (C1) every colouring of the 3x3 and 5x5 boxes and every colouring with at most six black cells in the 11x11 box (4,050,906,850 configurations) provably reaches the period-104 highway; (C2) no finite-support periodic highway of period at most 52, conditional on Jillhewar's Theorem 3.1; (C3) independent reproduction of the finite computations of Ke's 'Local Factor Rigidity and Mass-Defect Bounds'. The 5x5 census arrays (large/) are included in this archive only. None of this proves the highway conjecture. See README.md and docs/NOTE.md.",
+  "license": "MIT",
+  "keywords": ["Langton's ant", "highway conjecture", "cellular automata", "computer-assisted proof", "exhaustive search"],
+  "notes": "Code is MIT; text, data and figures are CC BY 4.0 (see LICENSE-TEXT)."
+}

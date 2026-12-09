@@ -1,0 +1,1 @@
+{"m": 11, "k": 1, "total": 121, "seconds": 0.45270204544067383, "certified": 121, "edge": 0, "cap": 0, "max_transient": 46182, "argmax_rank": 37, "argmax_cells": [37], "log2_hist": {"8": 6, "9": 14, "10": 21, "11": 20, "12": 32, "13": 22, "14": 5, "15": 1}, "unresolved_ranks": [], "sample_every": 1, "spread_hist": {"7": 121}}
