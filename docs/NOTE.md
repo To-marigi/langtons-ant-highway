@@ -1,6 +1,6 @@
 # Langton's ant: exhaustive census to six black cells, periodic-highway exclusion to period 52, and independent verification of recent finite computations
 
-*Draft, 2026-12-06. Numbers are taken from the result files in this repository; each section names its sources.*
+*Version 1.0.0, 2026-12-09. Numbers are taken from the result files in this repository; each section names its sources.*
 
 ## Abstract
 
