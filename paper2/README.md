@@ -2,7 +2,7 @@
 
 Code, preregistrations, result files and figures for the measurement paper
 *Transients of Langton's ant as renewal of chaotic exploration* (K. Osaki, ORCID 0009-0003-9256-7089).
-DOI: *to be added after the Zenodo record is created.*
+DOI: [10.5281/zenodo.25093213](https://doi.org/10.5281/zenodo.25093213) (version 1.0.0, 2026-12-11; PDF and supplementary archive). All versions: [10.5281/zenodo.25093210](https://doi.org/10.5281/zenodo.25093210).
 
 This paper is separate from the note in `docs/NOTE.md` (doi:10.5281/zenodo.25009120). It cites that
 note and restates two of its package's results (§3 and §4.1). None of this proves the highway conjecture.
