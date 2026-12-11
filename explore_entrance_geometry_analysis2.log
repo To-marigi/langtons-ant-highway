@@ -1,0 +1,78 @@
+===== B: runs reaching 100: 10150, success 0.0519
+  RLRLLRRRRLLRRRRLLRLLRRRRLLRLLR: runs 8251, success 0.061; runs with an exposed read at steps 22-113: 0.940; first exposed (step, rel') top [((107, -13), 5622), ((107, -17), 784), ((106, -14), 372)]
+      exposed read at step 107 from rel -13, previous letter L: runs 6227, success 0.000
+      exposed read at step 107 from rel -13, previous letter R: runs 407, success 1.000
+      without that read: runs 1617, success 0.061
+      failed 7745: failing read is an exposed read 0.939; failing D top [(13, 6227), (17, 876), (141, 67)]
+  LRLRLLRRRRLLRRRRLLRLLRRRRLLRLL: runs 664, success 0.024; runs with an exposed read at steps 22-113: 0.456; first exposed (step, rel') top [((52, -56), 79), ((85, -59), 63), ((52, -52), 36)]
+      exposed read at step 52 from rel -56, previous letter L: runs 79, success 0.025
+      without that read: runs 585, success 0.024
+      failed 648: failing read is an exposed read 0.353; failing D top [(73, 68), (40, 54), (32, 47)]
+  LLRLLRRRRLLRRRRLLRLLRRRRLLRLLR: runs 394, success 0.000; runs with an exposed read at steps 22-113: 0.830; first exposed (step, rel') top [((107, -9), 293), ((106, -54), 5), ((106, -58), 5)]
+      exposed read at step 107 from rel -9, previous letter L: runs 319, success 0.000
+      without that read: runs 75, success 0.000
+      failed 394: failing read is an exposed read 0.830; failing D top [(9, 319), (58, 4), (74, 4)]
+  RLLRLRLLRRRRLLRRRRLLRLLRRRRLLR: runs 236, success 0.013; runs with an exposed read at steps 22-113: 0.394; first exposed (step, rel') top [((54, -54), 64), ((110, -54), 6), ((109, -59), 4)]
+      exposed read at step 54 from rel -54, previous letter L: runs 64, success 0.000
+      without that read: runs 172, success 0.017
+      failed 233: failing read is an exposed read 0.382; failing D top [(30, 65), (70, 7), (54, 6)]
+  LLRLLRRRRLLRRRRLLRLLRRRRLLRLRR: runs 206, success 0.000; runs with an exposed read at steps 22-113: 0.971; first exposed (step, rel') top [((107, -9), 124), ((22, -30), 29), ((22, -38), 16)]
+      exposed read at step 107 from rel -9, previous letter L: runs 200, success 0.000
+      without that read: runs 6, success 0.000
+      failed 206: failing read is an exposed read 0.971; failing D top [(9, 200), (562, 1), (570, 1)]
+  LLRLRLLRRRRLLRRRRLLRLLRRRRLLRL: runs 153, success 0.007; runs with an exposed read at steps 22-113: 0.706; first exposed (step, rel') top [((43, -49), 84), ((43, -53), 5), ((22, -58), 3)]
+      exposed read at step 43 from rel -49, previous letter R: runs 84, success 0.000
+      without that read: runs 69, success 0.014
+      failed 152: failing read is an exposed read 0.671; failing D top [(38, 82), (42, 5), (151, 3)]
+  LRLLRLRLLRRRRLLRRRRLLRLLRRRRLL: runs 122, success 0.000; runs with an exposed read at steps 22-113: 1.000; first exposed (step, rel') top [((45, -27), 115), ((45, -35), 5), ((110, -18), 2)]
+      exposed read at step 45 from rel -27, previous letter R: runs 115, success 0.000
+      without that read: runs 7, success 0.000
+      failed 122: failing read is an exposed read 0.992; failing D top [(34, 114), (14, 5), (18, 2)]
+  RLRLLRRRRLLRRRRLLRLLRRRRLLRLRR: runs 64, success 0.016; runs with an exposed read at steps 22-113: 0.562; first exposed (step, rel') top [((41, -35), 7), ((106, -14), 6), ((107, -17), 5)]
+      exposed read at step 41 from rel -35, previous letter R: runs 7, success 0.000
+      without that read: runs 57, success 0.018
+      failed 63: failing read is an exposed read 0.222; failing D top [(-17, 27), (17, 5), (122, 4)]
+  LRLRLLRRRRLLRRRRLLRLLRRRRLLRLR: runs 60, success 0.000; runs with an exposed read at steps 22-113: 0.733; first exposed (step, rel') top [((42, -34), 16), ((42, -38), 7), ((42, -42), 7)]
+      exposed read at step 42 from rel -34, previous letter R: runs 16, success 0.000
+      without that read: runs 44, success 0.000
+      failed 60: failing read is an exposed read 0.517; failing D top [(41, 16), (45, 7), (49, 6)]
+
+===== G (first 20,000 orbits): runs reaching 100: 20020, success 0.9977
+  LLRLLRRRRLLRLLRRRRLLRRRRLLRLRR: runs 8249, success 1.000; runs with an exposed read at steps 22-113: 0.281; first exposed (step, rel') top [((36, -52), 1397), ((26, -58), 250), ((36, -56), 131)]
+      exposed read at step 36 from rel -52, previous letter L: runs 1397, success 1.000
+      without that read: runs 6852, success 1.000
+      failed 3: failing read is an exposed read 0.000; failing D top [(558, 1), (1222, 1), (574, 1)]
+  LRLLRLRLLRRRRLLRLLRRRRLLRRRRLL: runs 3823, success 1.000; runs with an exposed read at steps 22-113: 0.889; first exposed (step, rel') top [((30, -54), 3309), ((40, -52), 23), ((40, -60), 22)]
+      exposed read at step 30 from rel -54, previous letter R: runs 3309, success 1.000
+      without that read: runs 514, success 1.000
+  RLRLLRRRRLLRLLRRRRLLRRRRLLRLRR: runs 2092, success 1.000; runs with an exposed read at steps 22-113: 0.032; first exposed (step, rel') top [((92, -60), 34), ((69, -59), 17), ((91, -53), 4)]
+      exposed read at step 92 from rel -60, previous letter R: runs 34, success 1.000
+      without that read: runs 2058, success 1.000
+  RLLRLRLLRRRRLLRLLRRRRLLRRRRLLR: runs 1530, success 1.000; runs with an exposed read at steps 22-113: 0.258; first exposed (step, rel') top [((94, -46), 250), ((72, -60), 46), ((94, -50), 22)]
+      exposed read at step 94 from rel -46, previous letter R: runs 250, success 1.000
+      without that read: runs 1280, success 1.000
+  LRLRLLRRRRLLRLLRRRRLLRRRRLLRLR: runs 1525, success 0.998; runs with an exposed read at steps 22-113: 0.323; first exposed (step, rel') top [((37, -59), 314), ((92, -60), 45), ((92, -56), 33)]
+      exposed read at step 37 from rel -59, previous letter L: runs 314, success 1.000
+      without that read: runs 1211, success 0.998
+      failed 3: failing read is an exposed read 0.000; failing D top [(15599, 1), (83, 1), (80, 1)]
+  RRLLRLLRRRRLLRRRRLLRLLRRRRLLRL: runs 1038, success 0.961; runs with an exposed read at steps 22-113: 0.097; first exposed (step, rel') top [((43, -29), 74), ((43, -33), 12), ((86, -58), 5)]
+      exposed read at step 43 from rel -29, previous letter R: runs 74, success 0.730
+      without that read: runs 964, success 0.979
+      failed 40: failing read is an exposed read 0.000; failing D top [(-19, 39), (568, 1)]
+  LRLRRRRLRLLLLRRRRLRRLRRRRLLLLR: runs 515, success 1.000; runs with an exposed read at steps 22-113: 0.567; first exposed (step, rel') top [((49, -19), 169), ((49, -35), 24), ((49, -47), 15)]
+      exposed read at step 49 from rel -19, previous letter R: runs 169, success 1.000
+      without that read: runs 346, success 1.000
+  RLRRRRLRLLLLRRRRLRRLRRRRLLLLRL: runs 357, success 1.000; runs with an exposed read at steps 22-113: 0.095; first exposed (step, rel') top [((48, -56), 18), ((48, -52), 14), ((48, -36), 1)]
+      exposed read at step 48 from rel -56, previous letter R: runs 18, success 1.000
+      without that read: runs 339, success 1.000
+  RLLRLLRLRLLRRRRLLRLLRRRRLLRRRR: runs 261, success 1.000; runs with an exposed read at steps 22-113: 0.690; first exposed (step, rel') top [((32, -60), 167), ((97, -51), 7), ((97, -59), 2)]
+      exposed read at step 32 from rel -60, previous letter R: runs 167, success 1.000
+      without that read: runs 94, success 1.000
+  LLRLLRLRLLRRRRLLRLLRRRRLLRRRRL: runs 249, success 1.000; runs with an exposed read at steps 22-113: 0.791; first exposed (step, rel') top [((41, -51), 191), ((41, -59), 2), ((96, -48), 1)]
+      exposed read at step 41 from rel -51, previous letter L: runs 191, success 1.000
+      without that read: runs 58, success 1.000
+  RRLLRLLRRRRLLRLLRRRRLLRRRRLLRL: runs 168, success 1.000; runs with an exposed read at steps 22-113: 0.000; first exposed (step, rel') top []
+  RLLRLLRRRRLLRLLRRRRLLRRRRLLRLR: runs 130, success 1.000; runs with an exposed read at steps 22-113: 0.892; first exposed (step, rel') top [((27, -53), 37), ((92, -12), 33), ((92, -16), 10)]
+      exposed read at step 27 from rel -53, previous letter R: runs 37, success 1.000
+      without that read: runs 93, success 1.000
+  LLRLLRRRRLLRLRRRRLRLLLLRRRRLRR: runs 50, success 1.000; runs with an exposed read at steps 22-113: 0.000; first exposed (step, rel') top []

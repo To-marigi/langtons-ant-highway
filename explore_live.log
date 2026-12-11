@@ -1,0 +1,20 @@
+orbits 20000, edge 0; T median 2045
+t_last - T: quantiles 0/1/50/99/100 %: [-170, 11, 98, 105, 105] ; share <= 0: 0.0052; share in [-120, 0]: 0.0050
+L(T - lag) (orbits with T >= 3000: 7719): lag -> median, mean, share L == 0
+       0: median 7, mean 8.1, L==0 0.361
+      25: median 8, mean 13.3, L==0 0.019
+      50: median 12, mean 17.7, L==0 0.162
+     100: median 22, mean 26.9, L==0 0.164
+     200: median 45, mean 48.3, L==0 0.010
+     500: median 117, mean 117.8, L==0 0.000
+    1000: median 208, mean 210.9, L==0 0.000
+    2000: median 301, mean 318.0, L==0 0.000
+    5000: median 205, mean 312.5, L==0 0.016
+L / A at fractions of T (orbits with T >= 3000): fraction -> median L, median A, median L/A
+   0.10: L 107, A 167, L/A 0.650
+   0.25: L 244, A 330, L/A 0.753
+   0.50: L 351, A 556, L/A 0.658
+   0.75: L 287, A 755, L/A 0.399
+   0.90: L 148, A 864, L/A 0.178
+   1.00: L 7, A 938, L/A 0.005
+share of chaos time with L == 0: median 0.022, mean 0.024; max L over chaos: median 405

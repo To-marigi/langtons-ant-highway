@@ -1,0 +1,14 @@
+orbits with T >= 6000: 41636; per-step rates in the 100-step window ending at T - lag
+   lag  -200: long re-reads 0.004  (orbits with none 0.776),  fresh reads 0.220
+   lag  -100: long re-reads 0.102  (orbits with none 0.004),  fresh reads 0.220
+   lag     0: long re-reads 0.237  (orbits with none 0.000),  fresh reads 0.146
+   lag   100: long re-reads 0.274  (orbits with none 0.001),  fresh reads 0.136
+   lag   200: long re-reads 0.326  (orbits with none 0.000),  fresh reads 0.108
+   lag   300: long re-reads 0.334  (orbits with none 0.002),  fresh reads 0.103
+   lag   500: long re-reads 0.343  (orbits with none 0.001),  fresh reads 0.097
+   lag  1000: long re-reads 0.340  (orbits with none 0.000),  fresh reads 0.097
+   lag  1500: long re-reads 0.336  (orbits with none 0.001),  fresh reads 0.101
+   lag  2000: long re-reads 0.333  (orbits with none 0.000),  fresh reads 0.103
+   lag  3000: long re-reads 0.329  (orbits with none 0.001),  fresh reads 0.106
+   lag  4000: long re-reads 0.321  (orbits with none 0.001),  fresh reads 0.111
+   lag  5000: long re-reads 0.312  (orbits with none 0.001),  fresh reads 0.118

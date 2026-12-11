@@ -1,0 +1,12 @@
+chunk 0: 17s, overflow 0, edge 0, max runs 33
+chunk 1: 16s, overflow 0, edge 0, max runs 26
+chunk 2: 16s, overflow 0, edge 0, max runs 24
+chunk 3: 16s, overflow 0, edge 0, max runs 24
+chunk 4: 16s, overflow 0, edge 0, max runs 23
+chunk 5: 16s, overflow 0, edge 0, max runs 27
+chunk 6: 15s, overflow 0, edge 0, max runs 26
+chunk 7: 16s, overflow 0, edge 0, max runs 24
+chunk 8: 16s, overflow 0, edge 0, max runs 23
+chunk 9: 15s, overflow 0, edge 0, max runs 27
+{"M": 1000000, "overflow": 0, "edge": 0, "max_runs": 33, "families_in_sample": 978687, "verdict_L104": "ドリフトは主に試行の頻度の側（支持）"}
+L104 {'b_h': -0.1367, 'b_h_CI95': [-0.1517, -0.1219], 'b_alpha': -0.1184, 'b_p': -0.0183, 'S_alpha': 0.8659, 'S_alpha_CI95': [0.8364, 0.8934], 'dlogp': -0.0328, 'dlogp_CI95': [-0.0396, -0.0264], 'half_drift': -0.1225}

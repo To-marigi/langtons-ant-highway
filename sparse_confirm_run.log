@@ -1,0 +1,79 @@
+sparse_confirm_raw_run_0.npz: 1s runs 51262 overflow 0 edge 0 tmax 0
+sparse_confirm_raw_run_1.npz: 1s runs 56668 overflow 0 edge 0 tmax 0
+sparse_confirm_raw_run_2.npz: 1s runs 53577 overflow 0 edge 0 tmax 0
+sparse_confirm_raw_run_3.npz: 1s runs 51424 overflow 0 edge 0 tmax 0
+sparse_confirm_raw_run_4.npz: 1s runs 56218 overflow 0 edge 0 tmax 0
+sparse_confirm_raw_run_5.npz: 1s runs 55281 overflow 0 edge 0 tmax 0
+sparse_confirm_raw_run_6.npz: 1s runs 53814 overflow 0 edge 0 tmax 0
+sparse_confirm_raw_run_7.npz: 1s runs 54594 overflow 0 edge 0 tmax 0
+sparse_confirm_raw_run_8.npz: 1s runs 49673 overflow 0 edge 0 tmax 0
+sparse_confirm_raw_run_9.npz: 1s runs 53178 overflow 0 edge 0 tmax 0
+sparse_confirm_raw_run_10.npz: 1s runs 53569 overflow 0 edge 0 tmax 0
+sparse_confirm_raw_run_11.npz: 1s runs 52896 overflow 0 edge 0 tmax 0
+sparse_confirm_raw_run_12.npz: 1s runs 56258 overflow 0 edge 0 tmax 0
+sparse_confirm_raw_run_13.npz: 1s runs 52252 overflow 0 edge 0 tmax 0
+sparse_confirm_raw_run_14.npz: 1s runs 53051 overflow 0 edge 0 tmax 0
+sparse_confirm_raw_run_15.npz: 1s runs 52139 overflow 0 edge 0 tmax 0
+sparse_confirm_raw_run_16.npz: 1s runs 54692 overflow 0 edge 0 tmax 0
+sparse_confirm_raw_run_17.npz: 1s runs 54445 overflow 0 edge 0 tmax 0
+sparse_confirm_raw_run_18.npz: 1s runs 53191 overflow 0 edge 0 tmax 0
+sparse_confirm_raw_run_19.npz: 1s runs 53383 overflow 0 edge 0 tmax 0
+sparse_confirm_raw_run_20.npz: 1s runs 52563 overflow 0 edge 0 tmax 0
+sparse_confirm_raw_run_21.npz: 1s runs 55352 overflow 0 edge 0 tmax 0
+sparse_confirm_raw_run_22.npz: 1s runs 53811 overflow 0 edge 0 tmax 0
+sparse_confirm_raw_run_23.npz: 1s runs 56549 overflow 0 edge 0 tmax 0
+sparse_confirm_raw_run_24.npz: 1s runs 52174 overflow 0 edge 0 tmax 0
+sparse_confirm_raw_run_25.npz: 1s runs 54981 overflow 0 edge 0 tmax 0
+sparse_confirm_raw_run_26.npz: 1s runs 53591 overflow 0 edge 0 tmax 0
+sparse_confirm_raw_run_27.npz: 1s runs 56115 overflow 0 edge 0 tmax 0
+sparse_confirm_raw_run_28.npz: 1s runs 51218 overflow 0 edge 0 tmax 0
+sparse_confirm_raw_run_29.npz: 1s runs 53596 overflow 0 edge 0 tmax 0
+sparse_confirm_raw_run_30.npz: 1s runs 53047 overflow 0 edge 0 tmax 0
+sparse_confirm_raw_run_31.npz: 1s runs 54974 overflow 0 edge 0 tmax 0
+sparse_confirm_raw_run_32.npz: 1s runs 56742 overflow 0 edge 0 tmax 0
+sparse_confirm_raw_run_33.npz: 1s runs 54541 overflow 0 edge 0 tmax 0
+sparse_confirm_raw_run_34.npz: 1s runs 53227 overflow 0 edge 0 tmax 0
+sparse_confirm_raw_run_35.npz: 1s runs 52786 overflow 0 edge 0 tmax 0
+sparse_confirm_raw_run_36.npz: 1s runs 52514 overflow 0 edge 0 tmax 0
+sparse_confirm_raw_run_37.npz: 1s runs 54887 overflow 0 edge 0 tmax 0
+sparse_confirm_raw_run_38.npz: 1s runs 52180 overflow 0 edge 0 tmax 0
+sparse_confirm_raw_run_39.npz: 1s runs 52398 overflow 0 edge 0 tmax 0
+{
+ "n": {
+  "orbits": 20000,
+  "captured": 20000,
+  "stopped_tmax": 0,
+  "edge": 0,
+  "runs": 2148811,
+  "runs_lo_C": 326356,
+  "runs_hi_C": 1231421,
+  "orbits_hi": 18028,
+  "A_cap_pct_10_50_90": [
+   8122.700000000001,
+   27889.0,
+   55130.600000000035
+  ]
+ },
+ "overflow": 0,
+ "valid": true,
+ "E1_hi": {
+  "est": -0.0020433745474449155,
+  "lo": -0.003325469146539171,
+  "hi": -0.0006600068207720275
+ },
+ "E2_lo": {
+  "est": -0.0069215065221063295,
+  "lo": -0.01073053553320296,
+  "hi": -0.0030984100754696655
+ },
+ "E2_diff": {
+  "est": 0.004878131974661414,
+  "lo": 0.0008554766641594762,
+  "hi": 0.008861187236785634
+ },
+ "verdict": {
+  "E1": "下がらない",
+  "E2": "支持"
+ }
+}
+valid: True

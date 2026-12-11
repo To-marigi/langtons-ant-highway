@@ -1,0 +1,4 @@
+B: runs reaching 100 10150; with an exposed read at steps 100-113: 0.8759; success with 0.0544, without 0.0341
+G: runs reaching 100 20020; with an exposed read at steps 100-113: 0.0000; success with nan, without 0.9977
+LLRLLRRRRLLRRRRLLRLLRRRRLLRLLR B runs reaching 22: 4268  letter at rel -9: R 0  L 4268
+LLRLLRRRRLLRRRRLLRLLRRRRLLRLRR B runs reaching 22: 4096  letter at rel -9: R 0  L 4096

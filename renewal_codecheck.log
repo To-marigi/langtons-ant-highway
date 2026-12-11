@@ -1,0 +1,6 @@
+0.003 A_c identical: True epochs == closed segments: True P steps == plen: True
+   no-highway realizations: 0 models equal: None
+   a_inv(a(k)) - k: [ 0.  0.  0.  0. -0. -0.] kmax 773 g 0.755
+0.03 A_c identical: True epochs == closed segments: True P steps == plen: True
+   no-highway realizations: 18 models equal: True
+   a_inv(a(k)) - k: [ 0.  0.  0. -0. -0. -0.] kmax 508 g 0.804

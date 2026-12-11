@@ -1,0 +1,46 @@
+
+===== B runs reaching 22: runs 51712, success 0.0102
+   consistency of colour = letter of previous visit: 2917414/2917414
+   runs with an in-run read of a cell last visited before the word start (within 60 steps): 0.6103
+   first such read (step s, previous visit rel'), top: [((4, -12), 8364), ((107, -13), 5624), ((14, -58), 3667), ((12, -40), 1762), ((12, -16), 844), ((107, -17), 788), ((12, -24), 391), ((12, -56), 379)]
+   P(success | such a read exists) 0.0155, P(success | none) 0.0019
+   failed runs: 51185, failing read is a re-read of a pre-word cell: 0.2113
+   failing read D = lastv - previous read (top): [(13, 6233), (149, 927), (17, 884), (-1, 607), (9, 519), (145, 450)]
+
+----- B: per entrance (entrance runs >= 100)
+   RLRLLRRRRLLRRRRLLRLLRRRRLLRLLR: runs 14460, success 0.035; first exposed read (top): [(107, 6521), (12, 1123), (4, 732)]
+   LRLRLLRRRRLLRRRRLLRLLRRRRLLRLL: runs 8017, success 0.002; first exposed read (top): [(14, 3328), (12, 1007), (5, 287)]
+   LLRLRLLRRRRLLRRRRLLRLLRRRRLLRL: runs 7105, success 0.000; first exposed read (top): [(1, 900), (13, 491), (15, 447)]
+   LRLRLLRRRRLLRRRRLLRLLRRRRLLRLR: runs 4810, success 0.000; first exposed read (top): [(12, 982), (14, 554), (5, 441)]
+   LLRLLRRRRLLRRRRLLRLLRRRRLLRLLR: runs 4268, success 0.000; first exposed read (top): [(4, 4268)]
+   LLRLLRRRRLLRRRRLLRLLRRRRLLRLRR: runs 4096, success 0.000; first exposed read (top): [(4, 4096)]
+   RLRLLRRRRLLRRRRLLRLLRRRRLLRLRR: runs 4036, success 0.000; first exposed read (top): [(12, 956), (11, 558), (4, 372)]
+   RLLRLRLLRRRRLLRRRRLLRLLRRRRLLR: runs 3210, success 0.001; first exposed read (top): [(16, 180), (2, 159), (1, 156)]
+   LRLLRLRLLRRRRLLRRRRLLRLLRRRRLL: runs 1710, success 0.000; first exposed read (top): [(8, 487), (17, 195), (1, 100)]
+
+===== G runs reaching 22 (first 20,000 orbits): runs 59135, success 0.3378
+   consistency of colour = letter of previous visit: 4690040/4690040
+   runs with an in-run read of a cell last visited before the word start (within 60 steps): 0.6200
+   first such read (step s, previous visit rel'), top: [((4, -12), 20504), ((1, -59), 3367), ((37, -51), 1688), ((93, -11), 1554), ((6, -22), 1499), ((6, -18), 993), ((92, -44), 496), ((37, -59), 431)]
+   P(success | such a read exists) 0.3978, P(success | none) 0.2399
+   failed runs: 39161, failing read is a re-read of a pre-word cell: 0.1566
+   failing read D = lastv - previous read (top): [(11, 4131), (-1, 1120), (110, 373), (55, 332), (105, 274), (211, 255)]
+
+----- G: per entrance (entrance runs >= 100)
+   LLRLLRRRRLLRLLRRRRLLRRRRLLRLRR: runs 19260, success 0.428; first exposed read (top): [(4, 19260)]
+   RLRLLRRRRLLRLLRRRRLLRRRRLLRLRR: runs 7355, success 0.284; first exposed read (top): [(4, 79), (92, 34), (69, 27)]
+   RLLRLLRRRRLLRLLRRRRLLRRRRLLRLR: runs 6673, success 0.019; first exposed read (top): [(37, 2049), (93, 1561), (92, 824)]
+   LRLLRLRLLRRRRLLRLLRRRRLLRRRRLL: runs 4720, success 0.810; first exposed read (top): [(1, 3357), (2, 168), (95, 110)]
+   LRLRLLRRRRLLRLLRRRRLLRRRRLLRLR: runs 3866, success 0.394; first exposed read (top): [(37, 367), (92, 134), (5, 101)]
+   LRLRRRRLRLLLLRRRRLRRLRRRRLLLLR: runs 3634, success 0.142; first exposed read (top): [(2, 956), (69, 186), (66, 144)]
+   RLLRLRLLRRRRLLRLLRRRRLLRRRRLLR: runs 2734, success 0.560; first exposed read (top): [(94, 342), (72, 82), (1, 45)]
+   RRLLRLLRRRRLLRLLRRRRLLRRRRLLRL: runs 2332, success 0.072; first exposed read (top): [(6, 1361), (1, 43), (9, 3)]
+   RLRRRRLRLLLLRRRRLRRLRRRRLLLLRL: runs 2085, success 0.171; first exposed read (top): [(1, 88), (5, 5), (68, 4)]
+   RRLLRLLRRRRLLRRRRLLRLLRRRRLLRL: runs 2047, success 0.488; first exposed read (top): [(6, 1623), (15, 51), (1, 28)]
+   LRLLLLRRRRLRRLRRRRLLLLRLRRRRLR: runs 1653, success 0.015; first exposed read (top): [(42, 509), (4, 129), (5, 55)]
+   LLRLLRRRRLLRLRRRRLRLLLLRRRRLRR: runs 1244, success 0.040; first exposed read (top): [(4, 1244)]
+   LLRLRLLRRRRLLRLLRRRRLLRRRRLLRL: runs 740, success 0.011; first exposed read (top): [(6, 72), (1, 46), (9, 13)]
+   LLRLLRLRLLRRRRLLRLLRRRRLLRRRRL: runs 422, success 0.590; first exposed read (top): [(3, 194), (9, 13), (96, 9)]
+   RLLRLLRLRLLRRRRLLRLLRRRRLLRRRR: runs 370, success 0.705; first exposed read (top): [(4, 175), (97, 12), (1, 7)]
+B: share of runs whose word (up to the end) agrees with the longest word of their entrance, per entrance: [0.919, 0.645, 0.492, 0.487, 0.412, 0.746, 0.881, 0.864, 0.54]
+G: share of runs whose word (up to the end) agrees with the longest word of their entrance, per entrance: [0.956, 0.942, 0.959, 0.962, 0.972, 0.949, 0.846, 0.869, 0.667, 0.957, 0.753, 0.949, 0.584, 0.949, 0.896]

@@ -1,0 +1,54 @@
+runs 582944, in S 120731, success 0.2958
+
+means by A bin [1000,1500,2000,3000,6000):
+  inward cos                   [-0.655, -0.624, -0.585, -0.543]
+  fwd-box visited              [0.093, 0.116, 0.147, 0.179]
+  back-box visited             [0.75, 0.765, 0.775, 0.787]
+  fwd-back                     [-0.657, -0.649, -0.628, -0.609]
+  roughness P/(2 sqrt(pi A))   [2.166, 2.24, 2.312, 2.415]
+  21x21 visited                [0.397, 0.415, 0.437, 0.461]
+  dist/Rg                      [1.43, 1.415, 1.392, 1.372]
+  Rg/sqrt(A/pi)                [0.765, 0.765, 0.765, 0.762]
+  success                      [0.305, 0.296, 0.28, 0.273]
+
+(i) success on z (entrance FE), (ii) z on logA (entrance FE):
+  success ~ inward cos         inward cos -0.2947 [-0.2990,-0.2911]
+  success ~ fwd-box visited    fwd-box visited -0.4694 [-0.4762,-0.4637]
+  success ~ back-box visited   back-box visited +0.5325 [+0.5217,+0.5447]
+  success ~ fwd-back           fwd-back -0.4163 [-0.4221,-0.4114]
+  success ~ roughness P/(2 sqrt(pi A)) roughness P/(2 sqrt(pi A)) +0.0355 [+0.0245,+0.0458]
+  success ~ 21x21 visited      21x21 visited -0.8389 [-0.8505,-0.8286]
+  success ~ dist/Rg            dist/Rg +0.3344 [+0.3283,+0.3408]
+  success ~ Rg/sqrt(A/pi)      Rg/sqrt(A/pi) +0.1063 [+0.0305,+0.1804]
+
+  inward cos ~ logA            logA +0.1014 [+0.0936,+0.1098]
+  fwd-box visited ~ logA       logA +0.0741 [+0.0694,+0.0787]
+  back-box visited ~ logA      logA +0.0303 [+0.0275,+0.0333]
+  fwd-back ~ logA              logA +0.0438 [+0.0373,+0.0490]
+  roughness P/(2 sqrt(pi A)) ~ logA logA +0.2224 [+0.2168,+0.2281]
+  21x21 visited ~ logA         logA +0.0535 [+0.0504,+0.0564]
+  dist/Rg ~ logA               logA -0.0473 [-0.0535,-0.0421]
+  Rg/sqrt(A/pi) ~ logA         logA -0.0019 [-0.0029,-0.0008]
+
+(iii) logA slope of success, alone and with controls:
+  alone                        logA -0.0271 [-0.0334,-0.0216]
+  + inward cos                 logA +0.0028 [-0.0035,+0.0088]; inward cos -0.2949 [-0.2995,-0.2913]
+      -> logA slope kept: -0.10
+  + fwd-box visited            logA +0.0077 [+0.0016,+0.0136]; fwd-box visited -0.4706 [-0.4773,-0.4649]
+      -> logA slope kept: -0.28
+  + back-box visited           logA -0.0434 [-0.0496,-0.0380]; back-box visited +0.5372 [+0.5262,+0.5490]
+      -> logA slope kept: 1.60
+  + fwd-back                   logA -0.0089 [-0.0150,-0.0034]; fwd-back -0.4159 [-0.4217,-0.4109]
+      -> logA slope kept: 0.33
+  + roughness P/(2 sqrt(pi A)) logA -0.0422 [-0.0492,-0.0358]; roughness P/(2 sqrt(pi A)) +0.0675 [+0.0567,+0.0792]
+      -> logA slope kept: 1.55
+  + 21x21 visited              logA +0.0180 [+0.0117,+0.0238]; 21x21 visited -0.8436 [-0.8555,-0.8334]
+      -> logA slope kept: -0.66
+  + dist/Rg                    logA -0.0114 [-0.0170,-0.0054]; dist/Rg +0.3337 [+0.3276,+0.3402]
+      -> logA slope kept: 0.42
+  + Rg/sqrt(A/pi)              logA -0.0270 [-0.0334,-0.0214]; Rg/sqrt(A/pi) +0.0995 [+0.0250,+0.1716]
+      -> logA slope kept: 0.99
+  + all                        logA -0.0146 [-0.0207,-0.0081]; inward cos -0.0275 [-0.0355,-0.0208]; fwd-box visited +0.7286 [+0.7119,+0.7459]; back-box visited +0.8620 [+0.8463,+0.8777]; roughness P/(2 sqrt(pi A)) +0.0285 [+0.0173,+0.0418]; 21x21 visited -1.7333 [-1.7646,-1.7023]; dist/Rg +0.0759 [+0.0641,+0.0892]; Rg/sqrt(A/pi) -0.0248 [-0.0982,+0.0351]
+      -> logA slope kept: 0.54
+
+P(inward cos > 0) = 0.103;  success | cos>0 0.0138, | cos<=0 0.3282

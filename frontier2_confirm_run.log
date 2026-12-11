@@ -1,0 +1,128 @@
+candidates 14197408, excluded families 9134966, sample families 6577893
+frontier2_confirm_raw_run_0.npz: 31s rows(A>=1000) 60147 groups 376575 overflow 0 edge 0 iv_overflow 0 bbox_fail 0 runs_all 291046 z_fail 0 notz_succ 2 notz 191104 z 99942
+frontier2_confirm_raw_run_1.npz: 30s rows(A>=1000) 59782 groups 372445 overflow 0 edge 0 iv_overflow 0 bbox_fail 0 runs_all 291297 z_fail 0 notz_succ 5 notz 191372 z 99925
+frontier2_confirm_raw_run_2.npz: 82s rows(A>=1000) 60914 groups 382291 overflow 0 edge 0 iv_overflow 0 bbox_fail 0 runs_all 291108 z_fail 0 notz_succ 2 notz 191187 z 99921
+frontier2_confirm_raw_run_3.npz: 32s rows(A>=1000) 60614 groups 380292 overflow 0 edge 0 iv_overflow 0 bbox_fail 0 runs_all 291088 z_fail 0 notz_succ 0 notz 191150 z 99938
+frontier2_confirm_raw_run_4.npz: 30s rows(A>=1000) 60137 groups 375466 overflow 0 edge 0 iv_overflow 0 bbox_fail 0 runs_all 291532 z_fail 0 notz_succ 0 notz 191644 z 99888
+frontier2_confirm_raw_run_5.npz: 30s rows(A>=1000) 60350 groups 379516 overflow 0 edge 0 iv_overflow 0 bbox_fail 0 runs_all 290724 z_fail 0 notz_succ 1 notz 190831 z 99893
+frontier2_confirm_raw_run_6.npz: 30s rows(A>=1000) 60534 groups 379923 overflow 0 edge 0 iv_overflow 0 bbox_fail 0 runs_all 291120 z_fail 0 notz_succ 2 notz 191174 z 99946
+frontier2_confirm_raw_run_7.npz: 30s rows(A>=1000) 59273 groups 369490 overflow 0 edge 0 iv_overflow 0 bbox_fail 0 runs_all 290017 z_fail 0 notz_succ 2 notz 190142 z 99875
+frontier2_confirm_raw_run_8.npz: 35s rows(A>=1000) 60060 groups 377427 overflow 0 edge 0 iv_overflow 0 bbox_fail 0 runs_all 290499 z_fail 0 notz_succ 2 notz 190636 z 99863
+frontier2_confirm_raw_run_9.npz: 30s rows(A>=1000) 60222 groups 381369 overflow 0 edge 0 iv_overflow 0 bbox_fail 0 runs_all 290760 z_fail 0 notz_succ 4 notz 190845 z 99915
+frontier2_confirm_raw_run_10.npz: 31s rows(A>=1000) 59781 groups 377331 overflow 0 edge 0 iv_overflow 0 bbox_fail 0 runs_all 290399 z_fail 0 notz_succ 3 notz 190475 z 99924
+frontier2_confirm_raw_run_11.npz: 32s rows(A>=1000) 59080 groups 371468 overflow 0 edge 0 iv_overflow 0 bbox_fail 0 runs_all 290413 z_fail 0 notz_succ 0 notz 190529 z 99884
+frontier2_confirm_raw_run_12.npz: 31s rows(A>=1000) 59848 groups 376500 overflow 0 edge 0 iv_overflow 0 bbox_fail 0 runs_all 289746 z_fail 0 notz_succ 2 notz 189842 z 99904
+frontier2_confirm_raw_run_13.npz: 31s rows(A>=1000) 60050 groups 379691 overflow 0 edge 0 iv_overflow 0 bbox_fail 0 runs_all 290215 z_fail 0 notz_succ 1 notz 190313 z 99902
+frontier2_confirm_raw_run_14.npz: 31s rows(A>=1000) 59903 groups 375084 overflow 0 edge 0 iv_overflow 0 bbox_fail 0 runs_all 290897 z_fail 0 notz_succ 1 notz 190996 z 99901
+frontier2_confirm_raw_run_15.npz: 31s rows(A>=1000) 60066 groups 374291 overflow 0 edge 0 iv_overflow 0 bbox_fail 0 runs_all 291109 z_fail 0 notz_succ 2 notz 191188 z 99921
+frontier2_confirm_raw_run_16.npz: 31s rows(A>=1000) 59927 groups 373700 overflow 0 edge 0 iv_overflow 0 bbox_fail 0 runs_all 290739 z_fail 0 notz_succ 1 notz 190868 z 99871
+frontier2_confirm_raw_run_17.npz: 31s rows(A>=1000) 59938 groups 374874 overflow 0 edge 0 iv_overflow 0 bbox_fail 0 runs_all 291612 z_fail 0 notz_succ 3 notz 191709 z 99903
+frontier2_confirm_raw_run_18.npz: 31s rows(A>=1000) 59298 groups 369431 overflow 0 edge 0 iv_overflow 0 bbox_fail 0 runs_all 290101 z_fail 0 notz_succ 1 notz 190183 z 99918
+frontier2_confirm_raw_run_19.npz: 31s rows(A>=1000) 59630 groups 375131 overflow 0 edge 0 iv_overflow 0 bbox_fail 0 runs_all 290671 z_fail 0 notz_succ 1 notz 190778 z 99893
+frontier2_confirm_raw_run_20.npz: 31s rows(A>=1000) 60587 groups 379212 overflow 0 edge 0 iv_overflow 0 bbox_fail 0 runs_all 291810 z_fail 0 notz_succ 2 notz 191898 z 99912
+frontier2_confirm_raw_run_21.npz: 32s rows(A>=1000) 59944 groups 375908 overflow 0 edge 0 iv_overflow 0 bbox_fail 0 runs_all 289817 z_fail 0 notz_succ 2 notz 189907 z 99910
+frontier2_confirm_raw_run_22.npz: 31s rows(A>=1000) 60150 groups 378386 overflow 0 edge 0 iv_overflow 0 bbox_fail 0 runs_all 290808 z_fail 0 notz_succ 5 notz 190886 z 99922
+frontier2_confirm_raw_run_23.npz: 32s rows(A>=1000) 59441 groups 370515 overflow 0 edge 0 iv_overflow 0 bbox_fail 0 runs_all 290201 z_fail 0 notz_succ 1 notz 190282 z 99919
+frontier2_confirm_raw_run_24.npz: 31s rows(A>=1000) 60546 groups 378203 overflow 0 edge 0 iv_overflow 0 bbox_fail 0 runs_all 291656 z_fail 0 notz_succ 3 notz 191742 z 99914
+frontier2_confirm_raw_run_25.npz: 32s rows(A>=1000) 60200 groups 376148 overflow 0 edge 0 iv_overflow 0 bbox_fail 0 runs_all 291654 z_fail 0 notz_succ 1 notz 191732 z 99922
+frontier2_confirm_raw_run_26.npz: 31s rows(A>=1000) 60369 groups 377727 overflow 0 edge 0 iv_overflow 0 bbox_fail 0 runs_all 291316 z_fail 0 notz_succ 3 notz 191412 z 99904
+frontier2_confirm_raw_run_27.npz: 32s rows(A>=1000) 60052 groups 376538 overflow 0 edge 0 iv_overflow 0 bbox_fail 0 runs_all 289906 z_fail 0 notz_succ 2 notz 189984 z 99922
+frontier2_confirm_raw_run_28.npz: 31s rows(A>=1000) 58557 groups 362948 overflow 0 edge 0 iv_overflow 0 bbox_fail 0 runs_all 288908 z_fail 0 notz_succ 0 notz 188999 z 99909
+frontier2_confirm_raw_run_29.npz: 31s rows(A>=1000) 58940 groups 367184 overflow 0 edge 0 iv_overflow 0 bbox_fail 0 runs_all 289795 z_fail 0 notz_succ 2 notz 189878 z 99917
+frontier2_confirm_raw_run_30.npz: 31s rows(A>=1000) 59939 groups 376233 overflow 0 edge 0 iv_overflow 0 bbox_fail 0 runs_all 290657 z_fail 0 notz_succ 1 notz 190775 z 99882
+frontier2_confirm_raw_run_31.npz: 32s rows(A>=1000) 60306 groups 378653 overflow 0 edge 0 iv_overflow 0 bbox_fail 0 runs_all 290744 z_fail 0 notz_succ 2 notz 190829 z 99915
+frontier2_confirm_raw_run_32.npz: 31s rows(A>=1000) 60810 groups 378636 overflow 0 edge 0 iv_overflow 0 bbox_fail 0 runs_all 291762 z_fail 0 notz_succ 2 notz 191819 z 99943
+frontier2_confirm_raw_run_33.npz: 31s rows(A>=1000) 60696 groups 381514 overflow 0 edge 0 iv_overflow 0 bbox_fail 0 runs_all 291385 z_fail 0 notz_succ 3 notz 191481 z 99904
+frontier2_confirm_raw_run_34.npz: 31s rows(A>=1000) 59585 groups 374957 overflow 0 edge 0 iv_overflow 0 bbox_fail 0 runs_all 289531 z_fail 0 notz_succ 5 notz 189630 z 99901
+frontier2_confirm_raw_run_35.npz: 32s rows(A>=1000) 59282 groups 371823 overflow 0 edge 0 iv_overflow 0 bbox_fail 0 runs_all 289569 z_fail 0 notz_succ 1 notz 189668 z 99901
+frontier2_confirm_raw_run_36.npz: 32s rows(A>=1000) 60248 groups 373532 overflow 0 edge 0 iv_overflow 0 bbox_fail 0 runs_all 290879 z_fail 0 notz_succ 5 notz 190957 z 99922
+frontier2_confirm_raw_run_37.npz: 32s rows(A>=1000) 60118 groups 378888 overflow 0 edge 0 iv_overflow 0 bbox_fail 0 runs_all 290123 z_fail 0 notz_succ 1 notz 190221 z 99902
+frontier2_confirm_raw_run_38.npz: 31s rows(A>=1000) 59352 groups 372575 overflow 0 edge 0 iv_overflow 0 bbox_fail 0 runs_all 289753 z_fail 0 notz_succ 1 notz 189855 z 99898
+frontier2_confirm_raw_run_39.npz: 31s rows(A>=1000) 60126 groups 373957 overflow 0 edge 0 iv_overflow 0 bbox_fail 0 runs_all 290814 z_fail 0 notz_succ 3 notz 190926 z 99888
+frontier2_confirm_raw_run_40.npz: 32s rows(A>=1000) 60175 groups 377828 overflow 0 edge 0 iv_overflow 0 bbox_fail 0 runs_all 290391 z_fail 0 notz_succ 1 notz 190493 z 99898
+frontier2_confirm_raw_run_41.npz: 32s rows(A>=1000) 59957 groups 375909 overflow 0 edge 0 iv_overflow 0 bbox_fail 0 runs_all 291119 z_fail 0 notz_succ 1 notz 191238 z 99881
+frontier2_confirm_raw_run_42.npz: 32s rows(A>=1000) 59480 groups 370890 overflow 0 edge 0 iv_overflow 0 bbox_fail 0 runs_all 290081 z_fail 0 notz_succ 0 notz 190178 z 99903
+frontier2_confirm_raw_run_43.npz: 32s rows(A>=1000) 60868 groups 377624 overflow 0 edge 0 iv_overflow 0 bbox_fail 0 runs_all 291795 z_fail 0 notz_succ 1 notz 191905 z 99890
+frontier2_confirm_raw_run_44.npz: 32s rows(A>=1000) 59535 groups 366272 overflow 0 edge 0 iv_overflow 0 bbox_fail 0 runs_all 290204 z_fail 0 notz_succ 2 notz 190322 z 99882
+frontier2_confirm_raw_run_45.npz: 32s rows(A>=1000) 60820 groups 378580 overflow 0 edge 0 iv_overflow 0 bbox_fail 0 runs_all 291111 z_fail 0 notz_succ 1 notz 191199 z 99912
+frontier2_confirm_raw_run_46.npz: 32s rows(A>=1000) 58841 groups 366782 overflow 0 edge 0 iv_overflow 0 bbox_fail 0 runs_all 289825 z_fail 0 notz_succ 1 notz 189922 z 99903
+frontier2_confirm_raw_run_47.npz: 32s rows(A>=1000) 60736 groups 378896 overflow 0 edge 0 iv_overflow 0 bbox_fail 0 runs_all 291301 z_fail 0 notz_succ 1 notz 191401 z 99900
+frontier2_confirm_raw_run_48.npz: 32s rows(A>=1000) 60178 groups 373992 overflow 0 edge 0 iv_overflow 0 bbox_fail 0 runs_all 290619 z_fail 0 notz_succ 3 notz 190670 z 99949
+frontier2_confirm_raw_run_49.npz: 32s rows(A>=1000) 59153 groups 372612 overflow 0 edge 0 iv_overflow 0 bbox_fail 0 runs_all 289570 z_fail 0 notz_succ 0 notz 189653 z 99917
+frontier2_confirm_raw_run_50.npz: 32s rows(A>=1000) 60615 groups 377313 overflow 0 edge 0 iv_overflow 0 bbox_fail 0 runs_all 291063 z_fail 0 notz_succ 0 notz 191140 z 99923
+frontier2_confirm_raw_run_51.npz: 31s rows(A>=1000) 59160 groups 370972 overflow 0 edge 0 iv_overflow 0 bbox_fail 0 runs_all 289752 z_fail 0 notz_succ 4 notz 189836 z 99916
+frontier2_confirm_raw_run_52.npz: 31s rows(A>=1000) 60198 groups 376808 overflow 0 edge 0 iv_overflow 0 bbox_fail 0 runs_all 290007 z_fail 0 notz_succ 1 notz 190119 z 99888
+frontier2_confirm_raw_run_53.npz: 31s rows(A>=1000) 60683 groups 380801 overflow 0 edge 0 iv_overflow 0 bbox_fail 0 runs_all 290962 z_fail 0 notz_succ 3 notz 191021 z 99941
+frontier2_confirm_raw_run_54.npz: 31s rows(A>=1000) 60528 groups 379604 overflow 0 edge 0 iv_overflow 0 bbox_fail 0 runs_all 290983 z_fail 0 notz_succ 3 notz 191090 z 99893
+frontier2_confirm_raw_run_55.npz: 31s rows(A>=1000) 60438 groups 381219 overflow 0 edge 0 iv_overflow 0 bbox_fail 0 runs_all 291661 z_fail 0 notz_succ 2 notz 191724 z 99937
+frontier2_confirm_raw_run_56.npz: 32s rows(A>=1000) 59767 groups 373482 overflow 0 edge 0 iv_overflow 0 bbox_fail 0 runs_all 290134 z_fail 0 notz_succ 0 notz 190236 z 99898
+frontier2_confirm_raw_run_57.npz: 31s rows(A>=1000) 59888 groups 374728 overflow 0 edge 0 iv_overflow 0 bbox_fail 0 runs_all 290650 z_fail 0 notz_succ 2 notz 190756 z 99894
+frontier2_confirm_raw_run_58.npz: 32s rows(A>=1000) 60422 groups 381475 overflow 0 edge 0 iv_overflow 0 bbox_fail 0 runs_all 292038 z_fail 0 notz_succ 2 notz 192041 z 99997
+frontier2_confirm_raw_run_59.npz: 32s rows(A>=1000) 60098 groups 376331 overflow 0 edge 0 iv_overflow 0 bbox_fail 0 runs_all 289863 z_fail 0 notz_succ 1 notz 189937 z 99926
+frontier2_confirm_raw_run_60.npz: 31s rows(A>=1000) 59990 groups 376535 overflow 0 edge 0 iv_overflow 0 bbox_fail 0 runs_all 291612 z_fail 0 notz_succ 2 notz 191731 z 99881
+frontier2_confirm_raw_run_61.npz: 31s rows(A>=1000) 60334 groups 379005 overflow 0 edge 0 iv_overflow 0 bbox_fail 0 runs_all 290571 z_fail 0 notz_succ 1 notz 190657 z 99914
+frontier2_confirm_raw_run_62.npz: 31s rows(A>=1000) 59908 groups 375083 overflow 0 edge 0 iv_overflow 0 bbox_fail 0 runs_all 290356 z_fail 0 notz_succ 1 notz 190481 z 99875
+frontier2_confirm_raw_run_63.npz: 32s rows(A>=1000) 59689 groups 374294 overflow 0 edge 0 iv_overflow 0 bbox_fail 0 runs_all 289556 z_fail 0 notz_succ 2 notz 189629 z 99927
+frontier2_confirm_raw_run_64.npz: 31s rows(A>=1000) 59625 groups 372080 overflow 0 edge 0 iv_overflow 0 bbox_fail 0 runs_all 289993 z_fail 0 notz_succ 0 notz 190118 z 99875
+frontier2_confirm_raw_run_65.npz: 32s rows(A>=1000) 59348 groups 370507 overflow 0 edge 0 iv_overflow 0 bbox_fail 0 runs_all 289538 z_fail 0 notz_succ 1 notz 189636 z 99902
+frontier2_confirm_raw_run_66.npz: 32s rows(A>=1000) 60258 groups 376707 overflow 0 edge 0 iv_overflow 0 bbox_fail 0 runs_all 290916 z_fail 0 notz_succ 2 notz 191010 z 99906
+frontier2_confirm_raw_run_67.npz: 32s rows(A>=1000) 60637 groups 377808 overflow 0 edge 0 iv_overflow 0 bbox_fail 0 runs_all 291128 z_fail 0 notz_succ 2 notz 191184 z 99944
+frontier2_confirm_raw_run_68.npz: 31s rows(A>=1000) 59486 groups 372127 overflow 0 edge 0 iv_overflow 0 bbox_fail 0 runs_all 290518 z_fail 0 notz_succ 3 notz 190610 z 99908
+frontier2_confirm_raw_run_69.npz: 31s rows(A>=1000) 60617 groups 381962 overflow 0 edge 0 iv_overflow 0 bbox_fail 0 runs_all 291918 z_fail 0 notz_succ 0 notz 191998 z 99920
+frontier2_confirm_raw_run_70.npz: 31s rows(A>=1000) 59181 groups 371953 overflow 0 edge 0 iv_overflow 0 bbox_fail 0 runs_all 290615 z_fail 0 notz_succ 4 notz 190723 z 99892
+frontier2_confirm_raw_run_71.npz: 31s rows(A>=1000) 61651 groups 384924 overflow 0 edge 0 iv_overflow 0 bbox_fail 0 runs_all 291992 z_fail 0 notz_succ 2 notz 192063 z 99929
+frontier2_confirm_raw_run_72.npz: 31s rows(A>=1000) 60282 groups 378736 overflow 0 edge 0 iv_overflow 0 bbox_fail 0 runs_all 291382 z_fail 0 notz_succ 1 notz 191468 z 99914
+frontier2_confirm_raw_run_73.npz: 31s rows(A>=1000) 60207 groups 377080 overflow 0 edge 0 iv_overflow 0 bbox_fail 0 runs_all 291097 z_fail 0 notz_succ 0 notz 191190 z 99907
+frontier2_confirm_raw_run_74.npz: 31s rows(A>=1000) 59891 groups 376202 overflow 0 edge 0 iv_overflow 0 bbox_fail 0 runs_all 291068 z_fail 0 notz_succ 2 notz 191172 z 99896
+frontier2_confirm_raw_run_75.npz: 31s rows(A>=1000) 60148 groups 375223 overflow 0 edge 0 iv_overflow 0 bbox_fail 0 runs_all 290212 z_fail 0 notz_succ 1 notz 190283 z 99929
+frontier2_confirm_raw_run_76.npz: 31s rows(A>=1000) 60410 groups 375007 overflow 0 edge 0 iv_overflow 0 bbox_fail 0 runs_all 291404 z_fail 0 notz_succ 2 notz 191499 z 99905
+frontier2_confirm_raw_run_77.npz: 31s rows(A>=1000) 59430 groups 370289 overflow 0 edge 0 iv_overflow 0 bbox_fail 0 runs_all 289950 z_fail 0 notz_succ 2 notz 190028 z 99922
+frontier2_confirm_raw_run_78.npz: 32s rows(A>=1000) 60717 groups 380448 overflow 0 edge 0 iv_overflow 0 bbox_fail 0 runs_all 291705 z_fail 0 notz_succ 2 notz 191783 z 99922
+frontier2_confirm_raw_run_79.npz: 31s rows(A>=1000) 59777 groups 371522 overflow 0 edge 0 iv_overflow 0 bbox_fail 0 runs_all 290275 z_fail 0 notz_succ 2 notz 190368 z 99907
+  main bootstrap 111s
+{
+ "overflow": 0,
+ "edge": 0,
+ "iv_overflow": 0,
+ "bbox_fail": 0,
+ "valid": true,
+ "n": {
+  "target_runs_all": 23255116,
+  "in_window": 4794157,
+  "C_in_window": 4177375,
+  "Z_in_window": 1424410,
+  "groups_in_window": 30032909,
+  "orbits_with_groups_in_window": 1324639,
+  "families_bootstrap": 1163696
+ },
+ "identity": {
+  "z_fail": 0,
+  "notz_succ": 141,
+  "notz": 15262359,
+  "z": 7992757,
+  "notz_succ_rate": 9.238414585844823e-06
+ },
+ "F1": {
+  "est": -0.007528560787880055,
+  "lo": -0.008884467955747728,
+  "hi": -0.0062168700865211715
+ },
+ "F2": {
+  "est": 0.030125432785620798,
+  "lo": 0.029702572181961595,
+  "hi": 0.03051971400227242
+ },
+ "Z2": {
+  "est": 0.015210202822358986,
+  "lo": 0.014934079238018995,
+  "hi": 0.015485525900849142
+ },
+ "verdict": {
+  "Z1": "支持",
+  "F1": "下がらない",
+  "F2": "下がらない",
+  "Z2": "下がらない"
+ },
+ "joint_C": "区間ごとの機会に A に依らない下限があることと（この範囲で）整合する"
+}
+valid: True

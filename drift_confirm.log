@@ -1,0 +1,12 @@
+candidates 27979291, excluded families 2351857
+chunk 1: 30s, edge 0, overflow 0
+chunk 2: 30s, edge 0, overflow 0
+chunk 3: 30s, edge 0, overflow 0
+chunk 4: 30s, edge 0, overflow 0
+chunk 5: 30s, edge 0, overflow 0
+chunk 6: 30s, edge 0, overflow 0
+chunk 7: 30s, edge 0, overflow 0
+chunk 8: 30s, edge 0, overflow 0
+chunk 9: 30s, edge 0, overflow 0
+{"orbits": 1000000, "good_runs_22": 2986345, "in_1000_6000": 629637, "reached114": 999219, "unfinished": 0, "overflow": 0, "edge": 0, "max_runs": 39}
+{"gap_min": 1000, "thr": 30, "n_runs": 86940, "orbits_ge2": 18380, "reached114": 476, "b_pool": 0.07788682554995771, "b_within": 0.07907212894716746, "rho": 1.0152182784295076, "P_e_by_bin": [0.27834950744334985, 0.3085338154174199, 0.32373973691180363, 0.3518088284102224, 0.35303296274624535, 0.37714863498483314], "n_by_bin": [40909, 21573, 11327, 6026, 5127, 1978], "b_pool_ci": [0.06895792647288351, 0.08681763228799824], "b_within_ci": [0.06600283492651005, 0.09265813157047563], "rho_ci": [0.8858289311372062, 1.1525623511247833], "verdict": "\u74b0\u5883"}

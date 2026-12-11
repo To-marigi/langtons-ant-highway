@@ -1,0 +1,30 @@
+candidates 25785233, excluded families 3329446
+cf_confirm_raw_run_B_2.npz: 29s, edge 0, run/target/flip overflow 0/0/0
+cf_confirm_raw_run_B_3.npz: 29s, edge 0, run/target/flip overflow 0/0/0
+cf_confirm_raw_run_B_4.npz: 29s, edge 0, run/target/flip overflow 0/0/0
+cf_confirm_raw_run_B_5.npz: 29s, edge 0, run/target/flip overflow 0/0/0
+cf_confirm_raw_run_B_6.npz: 28s, edge 0, run/target/flip overflow 0/0/0
+cf_confirm_raw_run_B_7.npz: 28s, edge 0, run/target/flip overflow 0/0/0
+cf_confirm_raw_run_B_8.npz: 28s, edge 0, run/target/flip overflow 0/0/0
+cf_confirm_raw_run_B_9.npz: 28s, edge 0, run/target/flip overflow 0/0/0
+cf_confirm_raw_run_B_10.npz: 29s, edge 0, run/target/flip overflow 0/0/0
+cf_confirm_raw_run_B_11.npz: 28s, edge 0, run/target/flip overflow 0/0/0
+cf_confirm_raw_run_B_12.npz: 29s, edge 0, run/target/flip overflow 0/0/0
+cf_confirm_raw_run_B_13.npz: 28s, edge 0, run/target/flip overflow 0/0/0
+cf_confirm_raw_run_B_14.npz: 29s, edge 0, run/target/flip overflow 0/0/0
+cf_confirm_raw_run_B_15.npz: 28s, edge 0, run/target/flip overflow 0/0/0
+cf_confirm_raw_run_B_16.npz: 28s, edge 0, run/target/flip overflow 0/0/0
+cf_confirm_raw_run_B_17.npz: 28s, edge 0, run/target/flip overflow 0/0/0
+cf_confirm_raw_run_B_18.npz: 29s, edge 0, run/target/flip overflow 0/0/0
+cf_confirm_raw_run_B_19.npz: 28s, edge 0, run/target/flip overflow 0/0/0
+cf_confirm_raw_run_G_0.npz: 6s, edge 0, run/target/flip overflow 0/0/0
+cf_confirm_raw_run_G_1.npz: 6s, edge 0, run/target/flip overflow 0/0/0
+cf_confirm_raw_run_G_2.npz: 6s, edge 0, run/target/flip overflow 0/0/0
+cf_confirm_raw_run_G_3.npz: 6s, edge 0, run/target/flip overflow 0/0/0
+cf_confirm_raw_run_G_4.npz: 6s, edge 0, run/target/flip overflow 0/0/0
+cf_confirm_raw_run_G_5.npz: 6s, edge 0, run/target/flip overflow 0/0/0
+cf_confirm_raw_run_G_6.npz: 6s, edge 0, run/target/flip overflow 0/0/0
+cf_confirm_raw_run_G_7.npz: 6s, edge 0, run/target/flip overflow 0/0/0
+cf_confirm_raw_run_G_8.npz: 6s, edge 0, run/target/flip overflow 0/0/0
+cf_confirm_raw_run_G_9.npz: 6s, edge 0, run/target/flip overflow 0/0/0
+{"n_target": 48685, "families": 46981, "H1": {"estimate": 0.9089247201396734, "ci": [0.9059905475130792, 0.9115254201250605], "verdict": "éxéù"}, "H2": {"estimate": 0.9944490639818415, "ci": [0.9936360796020356, 0.9951042044501558], "verdict": "éxéù", "runs_with_rescue": 44497}, "H3": {"estimate": 0.9789462873575023, "ci": [0.977604617709031, 0.9802541502518548], "verdict": "éxéù"}, "rescuing_failing_cell_D_top": [[13, 0.7131816230141692], [17, 0.09502610110505977], [9, 0.03697091591150482], [21, 0.007909425775688685], [30, 0.006689114370296716], [40, 0.006327540620550948], [141, 0.006078958667600732], [32, 0.004768253824772322]], "rescuing_failing_cell_first_read_step_top": [[107, 0.9107364805315135], [108, 0.061806512847167296], [110, 0.025536146075794897], [109, 0.0016496802332150685], [105, 9.039343743644212e-05], [106, 6.779507807733158e-05]], "legal_to_400": {"n": 44497, "share": 0.9966065127986157}, "min_flips": {"1": 44497, "2": 3163, "3": 982, "3+ unresolved": 43}, "counts": {"single_rescuable": 44497, "pair_found": 3163}}

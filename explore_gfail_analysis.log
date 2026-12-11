@@ -1,0 +1,39 @@
+G runs reaching 22: 148520; fail at steps 22-99: 98462 (0.663); reach 114: 0.336
+early failures on the main path up to the failing step: 0.8847
+   ... of which the failing step is an external read of the main path: 1.0000
+
+concentration per entrance (main-path failures): distinct killing steps / external reads of the main path before 100; top steps
+  LLRLLRRRRLLRLLRRRRLLRRRRLLRLRR: failures 24878, distinct steps 22 / 26; top [(70, 0.329), (91, 0.31), (38, 0.114)]; top-3 share 0.753
+  RLLRLLRRRRLLRLLRRRRLLRRRRLLRLR: failures 15849, distinct steps 22 / 27; top [(93, 0.654), (39, 0.097), (71, 0.061)]; top-3 share 0.812
+  RLRLLRRRRLLRLLRRRRLLRRRRLLRLRR: failures 12473, distinct steps 20 / 26; top [(38, 0.31), (37, 0.281), (91, 0.185)]; top-3 share 0.776
+  LRLRRRRLRLLLLRRRRLRRLRRRRLLLLR: failures 7445, distinct steps 21 / 24; top [(66, 0.3), (69, 0.186), (67, 0.158)]; top-3 share 0.644
+  LRLRLLRRRRLLRLLRRRRLLRRRRLLRLR: failures 5393, distinct steps 22 / 27; top [(92, 0.432), (39, 0.148), (71, 0.084)]; top-3 share 0.664
+  RRLLRLLRRRRLLRLLRRRRLLRRRRLLRL: failures 4024, distinct steps 23 / 28; top [(40, 0.366), (23, 0.121), (93, 0.104)]; top-3 share 0.591
+  RLRRRRLRLLLLRRRRLRRLRRRRLLLLRL: failures 4105, distinct steps 17 / 25; top [(65, 0.306), (68, 0.169), (66, 0.117)]; top-3 share 0.591
+  LRLLLLRRRRLRRLRRRRLLLLRLRRRRLR: failures 3441, distinct steps 19 / 24; top [(59, 0.36), (38, 0.217), (62, 0.136)]; top-3 share 0.713
+  LLRLLRRRRLLRLRRRRLRLLLLRRRRLRR: failures 2921, distinct steps 18 / 26; top [(28, 0.734), (23, 0.128), (55, 0.062)]; top-3 share 0.925
+  RLLRLRLLRRRRLLRLLRRRRLLRRRRLLR: failures 2123, distinct steps 21 / 28; top [(94, 0.313), (41, 0.227), (67, 0.093)]; top-3 share 0.633
+  RRLLRLLRRRRLLRRRRLLRLLRRRRLLRL: failures 917, distinct steps 16 / 30; top [(23, 0.399), (24, 0.182), (25, 0.147)]; top-3 share 0.728
+  LRLLRLRLLRRRRLLRLLRRRRLLRRRRLL: failures 1886, distinct steps 20 / 28; top [(95, 0.471), (74, 0.186), (42, 0.131)]; top-3 share 0.788
+  LLRLRLLRRRRLLRLLRRRRLLRRRRLLRL: failures 1079, distinct steps 16 / 28; top [(23, 0.301), (24, 0.222), (27, 0.101)]; top-3 share 0.624
+  LLRLLRLRLLRRRRLLRLLRRRRLLRRRRL: failures 364, distinct steps 14 / 28; top [(96, 0.368), (43, 0.143), (26, 0.135)]; top-3 share 0.646
+  RLLRLLRLRLLRRRRLLRLLRRRRLLRRRR: failures 213, distinct steps 18 / 28; top [(44, 0.277), (97, 0.225), (28, 0.089)]; top-3 share 0.592
+
+failing cell, by its previous read: {'older debris (rel < -60)': 0.8044, 'recent track (rel -60..-9)': 0.1558, 'fresh': 0.0271, 'in word (rel >= -8)': 0.0127}
+age (steps) of non-fresh failing cells: quantiles 10/25/50/75/90 %: [104, 180, 356, 960, 2468]  share > 1000: 0.242
+
+by explored cells at the run start (bins 1000-1500, 1500-2000, 2000-3000, 3000-6000):
+   P(early failure | reach 22): [0.71, 0.713, 0.732, 0.721]  n: [15743, 7787, 5788, 1881]
+   share of early failures with failing cell 'fresh': [0.026, 0.024, 0.025, 0.025]
+   share of early failures with failing cell 'recent track (rel -60..-9)': [0.145, 0.15, 0.146, 0.141]
+   share of early failures with failing cell 'older debris (rel < -60)': [0.814, 0.81, 0.812, 0.817]
+   share of early failures with failing cell 'in word (rel >= -8)': [0.015, 0.015, 0.016, 0.016]
+   median age of non-fresh failing cells: [792, 884, 1084, 1576]
+
+node hazard P(fail at s | reached s), by explored cells at the run start (same 4 bins)
+  LLRLLRRRRLLRLLRRRRLLRRRRLLRLRR step 70: [0.202, 0.191, 0.172, 0.184]
+  LLRLLRRRRLLRLLRRRRLLRRRRLLRLRR step 91: [0.216, 0.218, 0.204, 0.25]
+  LLRLLRRRRLLRLLRRRRLLRRRRLLRLRR step 38: [0.085, 0.079, 0.068, 0.079]
+  RLLRLLRRRRLLRLLRRRRLLRRRRLLRLR step 93: [0.97, 0.969, 0.969, 0.976]
+  RLLRLLRRRRLLRLLRRRRLLRRRRLLRLR step 39: [0.138, 0.107, 0.113, 0.054]
+  RLLRLLRRRRLLRLLRRRRLLRRRRLLRLR step 71: [0.039, 0.035, 0.025, 0.034]

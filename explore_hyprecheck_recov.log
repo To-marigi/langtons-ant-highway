@@ -1,0 +1,18 @@
+200000 orbits 57s, overflow 0
+orbits without a run reaching 114: 0
+
+natural G failure, length 22-99: n 396411, median 1578, P(<200) 0.219
+   A_birth 0-500: n  206417 median    965  P(<200) 0.236   | F˜19 broken G success median 1454
+   A_birth 500-1000: n  100334 median   2129  P(<200) 0.215   | F˜19 broken G success median 2152
+   A_birth 1000-2000: n   66957 median   3163  P(<200) 0.191   | F˜19 broken G success median 3013
+   A_birth 2000-4000: n   21098 median   4524  P(<200) 0.170   | F˜19 broken G success median 3829
+   A_birth 4000-1000000000: n    1605 median   5752  P(<200) 0.160   | F˜19 broken G success median 4574
+
+natural G failure, length 100-113: n 448, median 800, P(<200) 0.250
+   A_birth 0-500: n     247 median    571  P(<200) 0.275   | F˜19 broken G success median 1454
+   A_birth 500-1000: n     110 median   1040  P(<200) 0.255   | F˜19 broken G success median 2152
+   A_birth 1000-2000: n      60 median   3214  P(<200) 0.183   | F˜19 broken G success median 3013
+   A_birth 2000-4000: n      28 median   4406  P(<200) 0.143   | F˜19 broken G success median 3829
+   A_birth 4000-1000000000: n       3 median    321  P(<200) 0.333   | F˜19 broken G success median 4574
+
+F˜19 broken G success overall: median 1,828, P(<200) 0.2418

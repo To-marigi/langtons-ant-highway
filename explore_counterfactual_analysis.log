@@ -1,0 +1,43 @@
+G targets: 29727  replay mismatches: 0  flip records 980473
+== G, failures 22-29: runs 2773, rescuable by one flip 0.0335
+   flips 40984, rescuing 93
+   rescuers that change the entrance (first read at step <= 21): 5  keep it (>= 22): 88
+   first-read step of rescuers (top): [(22, 73), (25, 11), (6, 5), (23, 2), (26, 2)]
+   change entrance: D of rescuers (top; -1 fresh, 999 = >=999): [(58, np.float64(0.4)), (22, np.float64(0.2)), (62, np.float64(0.2)), (74, np.float64(0.2))]  failing cell share 0.000, median distance 3
+   keep entrance: D of rescuers (top; -1 fresh, 999 = >=999): [(-1, np.float64(0.795)), (999, np.float64(0.068)), (194, np.float64(0.011)), (122, np.float64(0.011)), (211, np.float64(0.011)), (227, np.float64(0.011))]  failing cell share 0.170, median distance 1
+   flipping the failing cell: rescue rate 0.0054, mean extra length 12.8; failing cell D (top): [(999, np.float64(0.358)), (-1, np.float64(0.165)), (481, np.float64(0.004)), (112, np.float64(0.004))]
+   first rescuing flip checked to length 400: still legal at 400 0.9355 (n 93)
+== G, failures 30-99: runs 16940, rescuable by one flip 0.1785
+   flips 514560, rescuing 3024
+   rescuers that change the entrance (first read at step <= 21): 2  keep it (>= 22): 3022
+   first-read step of rescuers (top): [(93, 2119), (69, 292), (68, 200), (94, 78), (95, 58), (92, 52), (67, 46), (91, 35)]
+   change entrance: D of rescuers (top; -1 fresh, 999 = >=999): [(119, np.float64(0.5)), (999, np.float64(0.5))]  failing cell share 0.000, median distance 2
+   keep entrance: D of rescuers (top; -1 fresh, 999 = >=999): [(11, np.float64(0.69)), (999, np.float64(0.057)), (55, np.float64(0.036)), (37, np.float64(0.015)), (13, np.float64(0.008)), (59, np.float64(0.007))]  failing cell share 1.000, median distance 2
+   flipping the failing cell: rescue rate 0.1784, mean extra length 8.3; failing cell D (top): [(999, np.float64(0.207)), (11, np.float64(0.123)), (110, np.float64(0.011)), (55, np.float64(0.011))]
+   first rescuing flip checked to length 400: still legal at 400 0.9924 (n 3024)
+== G, failures 100-112: runs 25, rescuable by one flip 0.9200
+   flips 1141, rescuing 23
+   rescuers that change the entrance (first read at step <= 21): 0  keep it (>= 22): 23
+   first-read step of rescuers (top): [(22, 22), (113, 1)]
+   keep entrance: D of rescuers (top; -1 fresh, 999 = >=999): [(-1, np.float64(0.957)), (999, np.float64(0.043))]  failing cell share 0.043, median distance 1
+   flipping the failing cell: rescue rate 0.0400, mean extra length -94.8; failing cell D (top): [(1, np.float64(0.88)), (558, np.float64(0.04)), (568, np.float64(0.04)), (999, np.float64(0.04))]
+   first rescuing flip checked to length 400: still legal at 400 0.9565 (n 23)
+early failures, flip failing cell: flips 2773, P(end >= 30) 0.6318, P(114) 0.0054
+early failures, flip other cells first read at 22-29: flips 5622, P(end >= 30) 0.0726, P(114) 0.0130
+early failures, flip cells first read at 1-21 (entrance changes): flips 32589, P(end >= 30) 0.0143, P(114) 0.0002
+early failures with at least one entrance-keeping flip that reaches >= 30: 0.6506 of 2773
+
+B targets (reached 100): 10158  replay mismatches: 0  succeeded: 527  flip records 447269
+== B, failures 100-112: runs 9631, rescuable by one flip 0.9143
+   flips 424078, rescuing 8806
+   rescuers that change the entrance (first read at step <= 21): 33  keep it (>= 22): 8773
+   first-read step of rescuers (top): [(107, 8002), (108, 532), (110, 223), (20, 32), (109, 14), (106, 2), (21, 1)]
+   change entrance: D of rescuers (top; -1 fresh, 999 = >=999): [(-1, np.float64(1.0))]  failing cell share 0.000, median distance 2
+   keep entrance: D of rescuers (top; -1 fresh, 999 = >=999): [(13, np.float64(0.71)), (17, np.float64(0.1)), (9, np.float64(0.036)), (999, np.float64(0.018)), (141, np.float64(0.008)), (30, np.float64(0.007))]  failing cell share 1.000, median distance 1
+   flipping the failing cell: rescue rate 0.9106, mean extra length 7.0; failing cell D (top): [(13, np.float64(0.647)), (17, np.float64(0.092)), (9, np.float64(0.054)), (999, np.float64(0.02))]
+   first rescuing flip checked to length 400: still legal at 400 0.9967 (n 8806)
+greedy k (k=1 exact; 2,3 greedy upper bounds; 99 greedy found none within 4): {1: 8806, 2: 555, 3: 166, 99: 104}
+not rescued by one flip: 825; exhaustive pair found: 652, none: 173
+   greedy 2: n 555, exhaustive pair found 1.000
+   greedy 3: n 166, exhaustive pair found 0.000
+   greedy 99: n 104, exhaustive pair found 0.933

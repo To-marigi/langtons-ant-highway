@@ -1,0 +1,5 @@
+failed G runs in orbits with >= 3 failed G runs: 269096
+  #mines vs log A, within orbit: -0.2326 [-0.2614,-0.2086]
+  #mines vs log A, within orbit x entrance: -0.0145 [-0.0647,+0.0230]
+  P(>=2 mines) vs log A, within orbit: -0.1235 [-0.1261,-0.1215]
+  P(>=2 mines) vs log A, within orbit x entrance: -0.0671 [-0.0700,-0.0644]

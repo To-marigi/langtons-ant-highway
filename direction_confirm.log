@@ -1,0 +1,80 @@
+candidates 19627552, excluded families 6258697, sample families 975177
+direction_confirm_raw_run_0.npz: 30s, rows 290056, overflow 0, edge 0, max runs 28
+direction_confirm_raw_run_1.npz: 29s, rows 291309, overflow 0, edge 0, max runs 39
+direction_confirm_raw_run_2.npz: 29s, rows 291271, overflow 0, edge 0, max runs 38
+direction_confirm_raw_run_3.npz: 29s, rows 291319, overflow 0, edge 0, max runs 31
+direction_confirm_raw_run_4.npz: 29s, rows 291005, overflow 0, edge 0, max runs 29
+direction_confirm_raw_run_5.npz: 28s, rows 291120, overflow 0, edge 0, max runs 32
+direction_confirm_raw_run_6.npz: 29s, rows 290508, overflow 0, edge 0, max runs 27
+direction_confirm_raw_run_7.npz: 30s, rows 290980, overflow 0, edge 0, max runs 34
+direction_confirm_raw_run_8.npz: 29s, rows 292376, overflow 0, edge 0, max runs 35
+direction_confirm_raw_run_9.npz: 29s, rows 291174, overflow 0, edge 0, max runs 31
+  main bootstrap 195s
+{
+ "overflow": {
+  "overflow": 0,
+  "edge": 0,
+  "max_runs": 39
+ },
+ "valid": true,
+ "n": {
+  "target_runs": 2911118,
+  "in_S": 598856,
+  "inward_in_S": 61965,
+  "orbits_with_target_runs": 998741,
+  "orbits_without_capture_run": 1783,
+  "H5_runs": 79244
+ },
+ "direction_check": {
+  "captured": {
+   "0": 0,
+   "1": 996948,
+   "2": 0,
+   "3": 0
+  },
+  "reached114_not_captured": {
+   "0": 1576,
+   "1": 517,
+   "2": 0,
+   "3": 98
+  },
+  "not_reached114": 1911979
+ },
+ "H": {
+  "H1": {
+   "est": 0.014411361252319859,
+   "lo": 0.013429130581846964,
+   "hi": 0.015376415099462469
+  },
+  "H2": {
+   "est": 0.060564086074540974,
+   "lo": 0.057840150459220585,
+   "hi": 0.06311486660743851
+  },
+  "H3": {
+   "est": 0.6258683024759377,
+   "lo": 0.5590456516311375,
+   "hi": 0.7141414625955247
+  },
+  "H4": {
+   "est": -0.010623647897355913,
+   "lo": -0.013935554990261832,
+   "hi": -0.007495371642486302
+  },
+  "H5": {
+   "est": 0.08108361344335241,
+   "lo": 0.0686927985839083,
+   "hi": 0.09378482064513612
+  }
+ },
+ "verdict": {
+  "H1": "éxéù",
+  "H2": "éxéù",
+  "H3": "éxéù",
+  "H4": "éxéù",
+  "H5": "éxéù"
+ }
+}
+C_std {'est': np.float64(0.7264826006189489), 'lo': 0.6280135611944727, 'hi': 0.8497687575669814} C_base4 0.5476425368515464
+matched {'raw_difference': 0.3149422691866333, 'matched_difference': 0.02759809165110297, 'cells': 252, 'inward_covered': 61433, 'inward_total': 61965}
+valid: True

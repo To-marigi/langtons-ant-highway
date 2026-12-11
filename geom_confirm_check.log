@@ -1,0 +1,80 @@
+geom_confirm_raw_check_B_0.npz: 16s, runs>=100 2446, overflow orbits 0
+geom_confirm_raw_check_B_1.npz: 14s, runs>=100 2595, overflow orbits 0
+geom_confirm_raw_check_B_2.npz: 15s, runs>=100 2583, overflow orbits 0
+geom_confirm_raw_check_B_3.npz: 15s, runs>=100 2527, overflow orbits 0
+geom_confirm_raw_check_G_0.npz: 3s, runs>=100 10014, overflow orbits 0
+geom_confirm_raw_check_G_1.npz: 3s, runs>=100 10006, overflow orbits 0
+expected (exploratory, B cap 8 there): H1_B 0.876 (10,150 runs), H1_G 0/20,020, H2a 0.811 (8,177), H2b 407/407
+{
+ "code": {
+  "inconsistent_rereads": 0,
+  "rereads": 3132734
+ },
+ "n_reach100": {
+  "B": 10151,
+  "G": 20020
+ },
+ "success_reach100": {
+  "B": 0.05191606738252389,
+  "G": 0.9977022977022977
+ },
+ "H1_B": {
+  "est": 0.8758742980987095,
+  "lo": 0.869037824433767,
+  "hi": 0.8816696485456084,
+  "verdict": "éxéù"
+ },
+ "H1_G": {
+  "est": 0.0,
+  "lo": 0.0,
+  "hi": 0.00018424273821437964,
+  "count": 0,
+  "verdict": "éxéù"
+ },
+ "H1": "éxéù",
+ "H2a": {
+  "est": 0.811299987770576,
+  "lo": 0.8023698504200585,
+  "hi": 0.819385563991325,
+  "n": 8177,
+  "verdict": "éxéù"
+ },
+ "H2b": {
+  "est": 1.0,
+  "lo": 0.9909773645993881,
+  "hi": 1.0,
+  "n": 407,
+  "verdict": "éxéù"
+ },
+ "H2_identity_L_fail_at_107": {
+  "n": 6227,
+  "fail_at_107": 6227
+ },
+ "report": {
+  "E1_R_at_-13_share": {
+   "reach22": 0.27064029871387085,
+   "reach107": 0.11165464106640577,
+   "returners": 0.06135061802833886
+  },
+  "E1_no_return_success": 0.06416072585871678,
+  "E1_reach22": 14462,
+  "E1_reach22_R_at_-13": 3914,
+  "B_overflow_orbits": 0,
+  "G_overflow_orbits": 0,
+  "unfinished": 0,
+  "B_failed_reach100_failing_read_exposed": 0.871571072319202,
+  "LLRLLRRRRLLRRRRLLRLLRRRRLLRLLR": {
+   "n_reach100": 395,
+   "success": 0,
+   "return107_to_-9": 320,
+   "letter_-9_R": 0
+  },
+  "LLRLLRRRRLLRRRRLLRLLRRRRLLRLRR": {
+   "n_reach100": 206,
+   "success": 0,
+   "return107_to_-9": 200,
+   "letter_-9_R": 0
+  }
+ },
+ "condition_zero_overflow_and_unfinished": true
+}

@@ -1,0 +1,7 @@
+explore_sparse_401_0.01_4242.npz orbits 2000 captured 2000 overflow 0 runs 217927
+ identity: Z&fail 0 notZ&succ 1674 of notZ 180708
+ A [2000,8000): runs 40028 C 32808 | F1 slope (C, entrance FE) -0.0201 [-0.0305, -0.0086] | all-runs slope -0.0280 [-0.0372, -0.0192] | C-share slope -0.0460 [-0.0563, -0.0368]
+ A [8000,64000): runs 174203 C 125214 | F1 slope (C, entrance FE) +0.0007 [-0.0030, +0.0051] | all-runs slope -0.0140 [-0.0173, -0.0108] | C-share slope -0.0625 [-0.0676, -0.0579]
+ A [2000,64000): runs 214231 C 158022 | F1 slope (C, entrance FE) -0.0025 [-0.0047, -0.0001] | all-runs slope -0.0158 [-0.0176, -0.0134] | C-share slope -0.0573 [-0.0599, -0.0545]
+ A [16000,64000): runs 124578 C 87421 | F1 slope (C, entrance FE) +0.0034 [-0.0049, +0.0106] | all-runs slope -0.0149 [-0.0205, -0.0089] | C-share slope -0.0735 [-0.0822, -0.0628]
+ by bin: [2000,4000) n 11463 succ|C 0.2573 Cshare 0.846; [4000,8000) n 21345 succ|C 0.2406 Cshare 0.806; [8000,16000) n 37793 succ|C 0.2386 Cshare 0.762; [16000,32000) n 53882 succ|C 0.2422 Cshare 0.724; [32000,64000) n 33539 succ|C 0.2411 Cshare 0.669

@@ -1,0 +1,25 @@
+  ... 250 orbits
+  ... 500 orbits
+  ... 750 orbits
+  ... 1000 orbits
+  ... 1250 orbits
+  ... 1500 orbits
+  ... 1750 orbits
+  ... 2000 orbits
+orbits: 2000 (grid-edge exits 0), reconstructed data (no stored trajectories)
+
+(a) flow conservation v - a = [start] - [current]: violations 0 / 2000;  colour = init XOR (v mod 2): violations 0 / 2000
+
+(b1) orbits with a loop (same position, heading, 5x5 window; t1<t2<=T; t2-t1<=5000): 741 / 2000
+     loop length t2-t1: min 24 median 24 max 2004; multiple of 4: 1.0000
+     checked 300: full board equal at t1 and t2: 0; naive removal (revert odd-departure cells to t1) gives exactly the t1 board: 300
+
+(b2) cycle length 2: n = 0
+     stack model, Cor. 5 (all entries used, same endpoint, length tend-2): 0 / 0
+     ant-consistent to the end: 0 / 0
+     first inconsistency - time of first removed entry: min -1 median -1 max -1; share == 0: 0.0000; share <= 10: 1.0000
+
+(b2) cycle length 4: n = 40000
+     stack model, Cor. 5 (all entries used, same endpoint, length tend-4): 40000 / 40000
+     ant-consistent to the end: 0 / 40000
+     first inconsistency - time of first removed entry: min 0 median 0 max 27413; share == 0: 0.5108; share <= 10: 0.7305

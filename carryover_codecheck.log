@@ -1,0 +1,3 @@
+0.003 K0==A_c all points: True nseg equal: False chaos steps per real (should be 1e5): [100000] full: 1 gamma_c: 0.847
+0.01 K0==A_c all points: True nseg equal: False chaos steps per real (should be 1e5): [100000] full: 1 gamma_c: 0.8157
+0.03 K0==A_c all points: True nseg equal: False chaos steps per real (should be 1e5): [100000] full: 1 gamma_c: 0.8006

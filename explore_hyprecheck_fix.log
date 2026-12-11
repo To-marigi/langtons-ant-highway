@@ -1,0 +1,22 @@
+(a) failed G runs, gap >= 1000, A in [1000,6000)
+  #mines | within orbit                                   n   16102: +0.3809 [+0.0933,+0.7121]
+  #mines | within orbit x entrance                        n   16102: +0.4349 [-0.0094,+0.8584]
+  #mines | entrance FE (pooled)                           n   16102: +0.4033 [+0.2214,+0.5829]
+  P(>=2 mines) | within orbit                             n   16102: -0.0015 [-0.0131,+0.0090]
+  P(>=2 mines) | within orbit x entrance                  n   16102: -0.0047 [-0.0229,+0.0113]
+  P(>=2 mines) | entrance FE (pooled)                     n   16102: +0.0049 [-0.0026,+0.0129]
+  # white-needed old-debris cells ahead (nRo) | within orbit n   16102: +1.1111 [+0.6517,+1.5735]
+  # white-needed old-debris cells ahead (nRo) | within orbit x entrance n   16102: +0.8928 [+0.2919,+1.5593]
+  # white-needed old-debris cells ahead (nRo) | entrance FE (pooled) n   16102: +0.9584 [+0.6706,+1.2309]
+(b) entrance-FE log-A slope of success, split by the inward cosine
+  cos <= 0 (outward)                                      n  108303: -0.0124 [-0.0191,-0.0054]
+  cos > 0 (inward)                                        n   12428: +0.0183 [+0.0119,+0.0245]
+  all                                                     n  120731: -0.0271 [-0.0325,-0.0212]
+  P(cos>0) by bin: [0.0863, 0.105, 0.1285, 0.154]
+  success | cos<=0 by bin: [0.3326, 0.3288, 0.3181, 0.3171]
+  success | cos>0 by bin: [0.0083, 0.0135, 0.0176, 0.0299]
+  cos in [-1.0,-0.5) share 0.725 succ 0.374               n   87483: -0.0254 [-0.0333,-0.0186]
+  cos in [-0.5,0.0) share 0.172 succ 0.137                n   20793: +0.0737 [+0.0608,+0.0853]
+  cos in [0.0,0.5) share 0.059 succ 0.023                 n    7118: +0.0313 [+0.0214,+0.0409]
+  cos in [0.5,1.0) share 0.044 succ 0.002                 n    5337: +0.0046 [+0.0009,+0.0095]
+2-2: B-fail R-layer rescues 39768, of which Delta=13: 31540 (0.793)

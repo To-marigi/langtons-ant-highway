@@ -1,0 +1,40 @@
+== words ==
+OK   W (appendix) is a cyclic phase of the simulated standard word
+OK   B has length 102, B0 = R
+OK   A = L B75..B101 (length 28)
+OK   A is a cyclic phase of U
+OK   A: displacement (0, -4), heading change 0 (paper (0,-4), h=0)
+OK   B: displacement (1, 11), heading change 2 (paper (1,11), h=2)
+OK   A^3 and B are themselves feasible
+== Lemma 1: B A^n B A^m B infeasible ==
+OK   A has -3 <= x <= 0
+OK   A column x=0 list [(0, 0, 'L'), (7, -1, 'R'), (8, -2, 'R'), (15, -3, 'L'), (16, -2, 'L'), (27, -5, 'L')]
+OK   B visits (0,2): [(32, 'R')]
+OK   B visits at x=0 have y <= 2
+OK   B visits (1,9): [(82, 'R'), (90, 'L')]
+OK   B visits (1,4): [(45, 'L'), (53, 'R')]
+OK   B visits (1,8): [(73, 'L'), (81, 'R')]
+OK   B max height on x=1 is 12
+OK   every B A^n B A^m B infeasible for 0<=n,m<=80 (6561 words, 5s)
+OK   the paper's conflict (cell, earlier, later) is a consecutive R/R pair for all 0<=n,m<=80
+OK   block boundary poses (0,0)N; (1,11)S; (1,11+4n)S; (0,4n)N; (0,4(n-m))N for n,m<6
+== Sec 3.2: label-preserving homomorphism H -> two-loop graph ==
+OK   found the 366-vertex component H
+OK   H has 370 internal edges (paper 370)
+OK   label-preserving homomorphisms found: 1 (labels = appended letter)
+OK   image covers all 103 edges of the two-loop graph (103)
+== Lemma 2: L - 12 b_j(L) <= 5 for all L (24-mode T) ==
+OK   T restores heading, drift (0, -2)
+OK   T^4 passes per-cell alternation
+OK   every phase reaches the 24-periodic regime of first reads within the horizon (all-length argument)
+OK   first-L read times and per-phase maxima equal the Appendix C table for all 24 phases (horizon 1440)
+OK   max over phases and L of L - 12 b_j(L) = 5 (paper 5)
+ALL OK
+(1) time reversal on 2000 s5 orbits (T + 300 steps): not restored 0, letters not rc 0
+(2) W is a cyclic phase of the simulated word: True
+    rc(W) cyclic phase of W: False; of W/T/U: []
+    rc(T) cyclic phase of T: False; of W/T/U: []
+    rc(U) cyclic phase of U: False; of W/T/U: []
+    L10: 84 windows; closed under rc: False; rc-image inside L10: 31
+(3) rc of the 15 G entrances: in G 0, in B 0, in the 54 known 0
+(3) rc of the 9 B entrances: in G 0, in B 0, in the 54 known 0

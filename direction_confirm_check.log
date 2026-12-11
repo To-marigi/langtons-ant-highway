@@ -1,0 +1,91 @@
+direction_confirm_raw_check_0.npz: 34s, rows 290113, overflow 0, edge 0, max runs 36
+direction_confirm_raw_check_1.npz: 29s, rows 292831, overflow 0, edge 0, max runs 31
+  main bootstrap 29s
+{
+ "overflow": {
+  "overflow": 0,
+  "edge": 0,
+  "max_runs": 36
+ },
+ "vs_explore_hyp_geom": {
+  "rows_new": 582944,
+  "rows_old": 582944,
+  "identical": true
+ },
+ "vs_explore_mines": {
+  "rows_mines": 582944,
+  "identical": true
+ },
+ "direction_valid_captured": true,
+ "n": {
+  "target_runs": 582944,
+  "in_S": 120731,
+  "inward_in_S": 12428,
+  "orbits_with_target_runs": 199726,
+  "orbits_without_capture_run": 362,
+  "H5_runs": 16102
+ },
+ "direction_check": {
+  "captured": {
+   "0": 0,
+   "1": 199360,
+   "2": 0,
+   "3": 0
+  },
+  "reached114_not_captured": {
+   "0": 307,
+   "1": 113,
+   "2": 0,
+   "3": 20
+  },
+  "not_reached114": 383144
+ },
+ "H": {
+  "H1": {
+   "est": 0.013839716768587062,
+   "lo": 0.011793392496950857,
+   "hi": 0.015915597718737715
+  },
+  "H2": {
+   "est": 0.059833367639084464,
+   "lo": 0.05442075801213083,
+   "hi": 0.06467716080236464
+  },
+  "H3": {
+   "est": 0.6909642416289493,
+   "lo": 0.5357542200790313,
+   "hi": 0.9629311739827282
+  },
+  "H4": {
+   "est": -0.01239510576255983,
+   "lo": -0.018596082452953223,
+   "hi": -0.006018356464173788
+  },
+  "H5": {
+   "est": 0.08192855654412165,
+   "lo": 0.05687534705897723,
+   "hi": 0.10642028147374563
+  }
+ },
+ "verdict": {
+  "H1": "éxéù",
+  "H2": "éxéù",
+  "H3": "éxéù",
+  "H4": "éxéù",
+  "H5": "éxéù"
+ },
+ "preanalysis_values": {
+  "H1": 0.0138,
+  "H2": 0.0598,
+  "H3": 0.691,
+  "C_std": 0.808,
+  "H4": -0.0124,
+  "H5": 0.082,
+  "in_S": 120731,
+  "inward_in_S": 12428,
+  "matched_raw": 0.314,
+  "matched": 0.025
+ }
+}
+C_std {'est': np.float64(0.808236022914935), 'lo': 0.5912939419170661, 'hi': 1.1162600733111774} C_base4 0.6118232074832701
+matched {'raw_difference': 0.314341404714659, 'matched_difference': 0.02521889241572314, 'cells': 147, 'inward_covered': 11956, 'inward_total': 12428}

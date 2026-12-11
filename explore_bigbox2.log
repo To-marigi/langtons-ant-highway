@@ -1,0 +1,29 @@
+d51 (L=51, rho=0.5, seed=4242, 3s): orbits 200 captured 200 TMAX 0 edge 0 overflow 0 | T median 11964 | A_cap pct(10,50,90) [931, 2576, 4797] max 8929
+   A [2000,6000): runs 528 orbits 135 success 0.2538 | C share 0.795 succ|C 0.3190 succ|notC 0.0000 | zero-mine 0.254 outside box 0.843
+   A [6000,10000): runs 36 orbits 4 success 0.1389 | C share 0.667 succ|C 0.2083 succ|notC 0.0000 | zero-mine 0.139 outside box 0.861
+d101 (L=101, rho=0.5, seed=4242, 1s): orbits 200 captured 200 TMAX 0 edge 0 overflow 0 | T median 25217 | A_cap pct(10,50,90) [1837, 6085, 10487] max 13337
+   A [2000,6000): runs 474 orbits 163 success 0.1603 | C share 0.743 succ|C 0.2159 succ|notC 0.0000 | zero-mine 0.160 outside box 0.599
+   A [6000,10000): runs 380 orbits 102 success 0.1974 | C share 0.711 succ|C 0.2778 succ|notC 0.0000 | zero-mine 0.197 outside box 0.684
+   A [10000,20000): runs 91 orbits 28 success 0.3297 | C share 0.758 succ|C 0.4348 succ|notC 0.0000 | zero-mine 0.330 outside box 0.769
+d201 (L=201, rho=0.5, seed=4242, 1s): orbits 100 captured 100 TMAX 0 edge 0 overflow 0 | T median 45584 | A_cap pct(10,50,90) [4849, 12384, 24027] max 42613
+   A [2000,6000): runs 164 orbits 75 success 0.0976 | C share 0.707 succ|C 0.1379 succ|notC 0.0000 | zero-mine 0.098 outside box 0.335
+   A [6000,10000): runs 147 orbits 58 success 0.1565 | C share 0.714 succ|C 0.2190 succ|notC 0.0000 | zero-mine 0.156 outside box 0.571
+   A [10000,20000): runs 259 orbits 59 success 0.1313 | C share 0.610 succ|C 0.2152 succ|notC 0.0000 | zero-mine 0.131 outside box 0.390
+   A [20000,40000): runs 137 orbits 25 success 0.1752 | C share 0.577 succ|C 0.3038 succ|notC 0.0000 | zero-mine 0.175 outside box 0.526
+   A [40000,1000000000): runs 10 orbits 1 success 0.1000 | C share 0.600 succ|C 0.1667 succ|notC 0.0000 | zero-mine 0.100 outside box 0.600
+s201a (L=201, rho=0.01, seed=4242, 1s): orbits 200 captured 200 TMAX 0 edge 0 overflow 0 | T median 95508 | A_cap pct(10,50,90) [3510, 9325, 17109] max 32194
+   A [2000,6000): runs 2527 orbits 193 success 0.1979 | C share 0.828 succ|C 0.2389 succ|notC 0.0000 | zero-mine 0.190 outside box 0.018
+   A [6000,10000): runs 1902 orbits 152 success 0.1872 | C share 0.775 succ|C 0.2415 succ|notC 0.0000 | zero-mine 0.179 outside box 0.048
+   A [10000,20000): runs 1670 orbits 90 success 0.1844 | C share 0.722 succ|C 0.2548 succ|notC 0.0022 | zero-mine 0.176 outside box 0.093
+   A [20000,40000): runs 176 orbits 10 success 0.1307 | C share 0.688 succ|C 0.1901 succ|notC 0.0000 | zero-mine 0.131 outside box 0.148
+s201b (L=201, rho=0.05, seed=4242, 1s): orbits 200 captured 200 TMAX 0 edge 0 overflow 0 | T median 148164 | A_cap pct(10,50,90) [8340, 14929, 22838] max 33252
+   A [2000,6000): runs 1561 orbits 199 success 0.0480 | C share 0.689 succ|C 0.0697 succ|notC 0.0000 | zero-mine 0.045 outside box 0.012
+   A [6000,10000): runs 1538 orbits 193 success 0.0553 | C share 0.667 succ|C 0.0828 succ|notC 0.0000 | zero-mine 0.053 outside box 0.053
+   A [10000,20000): runs 2484 orbits 167 success 0.0765 | C share 0.605 succ|C 0.1263 succ|notC 0.0000 | zero-mine 0.076 outside box 0.135
+   A [20000,40000): runs 475 orbits 52 success 0.1263 | C share 0.629 succ|C 0.2007 succ|notC 0.0000 | zero-mine 0.126 outside box 0.312
+s401a (L=401, rho=0.01, seed=4242, 1s): orbits 100 captured 100 TMAX 0 edge 0 overflow 0 | T median 291854 | A_cap pct(10,50,90) [9818, 24689, 53308] max 84096
+   A [2000,6000): runs 1353 orbits 97 success 0.2092 | C share 0.820 succ|C 0.2550 succ|notC 0.0000 | zero-mine 0.200 outside box 0.000
+   A [6000,10000): runs 1373 orbits 94 success 0.1857 | C share 0.790 succ|C 0.2341 succ|notC 0.0035 | zero-mine 0.181 outside box 0.000
+   A [10000,20000): runs 2898 orbits 89 success 0.1822 | C share 0.762 succ|C 0.2387 succ|notC 0.0014 | zero-mine 0.175 outside box 0.011
+   A [20000,40000): runs 3083 orbits 67 success 0.1839 | C share 0.717 succ|C 0.2548 succ|notC 0.0046 | zero-mine 0.175 outside box 0.021
+   A [40000,1000000000): runs 1584 orbits 20 success 0.1370 | C share 0.629 succ|C 0.2156 succ|notC 0.0034 | zero-mine 0.128 outside box 0.015

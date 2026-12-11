@@ -1,0 +1,53 @@
+candidates 17715776, excluded families 7233874, sample families 1901092
+frontier_confirm_raw_run_0.npz: 33s rows 291307 groups 379162 overflow 0 edge 0 iv_overflow 0 bbox_fail 0
+frontier_confirm_raw_run_1.npz: 32s rows 290163 groups 372520 overflow 0 edge 0 iv_overflow 0 bbox_fail 0
+frontier_confirm_raw_run_2.npz: 32s rows 290909 groups 380351 overflow 0 edge 0 iv_overflow 0 bbox_fail 0
+frontier_confirm_raw_run_3.npz: 32s rows 290076 groups 378103 overflow 0 edge 0 iv_overflow 0 bbox_fail 0
+frontier_confirm_raw_run_4.npz: 34s rows 291786 groups 383758 overflow 0 edge 0 iv_overflow 0 bbox_fail 0
+frontier_confirm_raw_run_5.npz: 34s rows 291784 groups 379360 overflow 0 edge 0 iv_overflow 0 bbox_fail 0
+frontier_confirm_raw_run_6.npz: 34s rows 291652 groups 378060 overflow 0 edge 0 iv_overflow 0 bbox_fail 0
+frontier_confirm_raw_run_7.npz: 34s rows 290959 groups 375826 overflow 0 edge 0 iv_overflow 0 bbox_fail 0
+frontier_confirm_raw_run_8.npz: 34s rows 291730 groups 382570 overflow 0 edge 0 iv_overflow 0 bbox_fail 0
+frontier_confirm_raw_run_9.npz: 34s rows 291248 groups 377417 overflow 0 edge 0 iv_overflow 0 bbox_fail 0
+frontier_confirm_raw_run_10.npz: 32s rows 289637 groups 378049 overflow 0 edge 0 iv_overflow 0 bbox_fail 0
+frontier_confirm_raw_run_11.npz: 31s rows 290379 groups 378623 overflow 0 edge 0 iv_overflow 0 bbox_fail 0
+frontier_confirm_raw_run_12.npz: 30s rows 289312 groups 372516 overflow 0 edge 0 iv_overflow 0 bbox_fail 0
+frontier_confirm_raw_run_13.npz: 30s rows 290522 groups 374626 overflow 0 edge 0 iv_overflow 0 bbox_fail 0
+frontier_confirm_raw_run_14.npz: 30s rows 292285 groups 381636 overflow 0 edge 0 iv_overflow 0 bbox_fail 0
+frontier_confirm_raw_run_15.npz: 30s rows 290827 groups 375097 overflow 0 edge 0 iv_overflow 0 bbox_fail 0
+frontier_confirm_raw_run_16.npz: 30s rows 290498 groups 372276 overflow 0 edge 0 iv_overflow 0 bbox_fail 0
+frontier_confirm_raw_run_17.npz: 31s rows 290369 groups 374201 overflow 0 edge 0 iv_overflow 0 bbox_fail 0
+frontier_confirm_raw_run_18.npz: 31s rows 290728 groups 381338 overflow 0 edge 0 iv_overflow 0 bbox_fail 0
+frontier_confirm_raw_run_19.npz: 30s rows 290260 groups 373368 overflow 0 edge 0 iv_overflow 0 bbox_fail 0
+  main bootstrap 347s
+{
+ "overflow": 0,
+ "edge": 0,
+ "iv_overflow": 0,
+ "bbox_fail": 0,
+ "valid": true,
+ "n": {
+  "target_runs": 5816431,
+  "in_window": 1200093,
+  "C_in_window": 1045317,
+  "groups_in_window": 7543871,
+  "orbits_with_groups_in_window": 331253,
+  "raw_intervals_in_window": 7999506
+ },
+ "F1": {
+  "est": -0.008353418609542357,
+  "lo": -0.010489998927389119,
+  "hi": -0.005979736066937392
+ },
+ "F2": {
+  "est": 0.029830842647799016,
+  "lo": 0.02916944155830578,
+  "hi": 0.030554375809931682
+ },
+ "verdict": {
+  "F1": "決まらない",
+  "F2": "下がらない"
+ },
+ "joint": "決まらない"
+}
+valid: True

@@ -1,0 +1,24 @@
+target runs 52504; G 50056 B 2448
+== code checks ==
+replay end == pass-0 end mismatches: 0
+successful runs with tau_base != 0: 0
+failed runs with tau_base == 0: 0 ; censored/edge baseline: 0
+flips with no re-read and tau != tau_base: 0 of 1295316
+flips re-read after the run end with end != base end: 0 of 1322539
+flip censored 0 edge 0 max steps 194740
+== indicators ==
+-- G success: runs 49934, flips 1741530; layer E/R/P/N [259987, 229418, 1, 1252124]
+   E: tau==0 0.000; tau median 2184 p90 12911; delta<0 0.000 =0 0.000 >0 1.000; censored 0.0000
+   R: tau==0 0.000; tau median 1872 p90 12424; delta<0 0.000 =0 0.000 >0 1.000; censored 0.0000
+   R not broken (end 114): 1
+   recovery (tau - end) median 1817, p10 3, p90 12370; share < 200: 0.243
+-- B fail 100-112: runs 2298, flips 85439; layer E/R/P/N [16741, 3823, 26042, 38833]
+   E: tau==0 0.000; tau median 2193 p90 12716; delta<0 0.214 =0 0.026 >0 0.760; censored 0.0000
+   R: tau==0 0.484; tau median 171 p90 9103; delta<0 0.653 =0 0.020 >0 0.327; censored 0.0000
+   tau==0 cells by delta: {9: 76, 13: 1484, 17: 205, 18: 1, 20: 3, 21: 10, 24: 2, 25: 6, 28: 4, 29: 5, 30: 16, 32: 6, 40: 12, 44: 2, 45: 1, 46: 2, 48: 2, 49: 1, 50: 1, 52: 2, 53: 3, 54: 1, 56: 1, 57: 3, 60: 3}
+== recovery vs natural failure (time from the failing read to the start of the next 114 run), by A_birth ==
+   A_birth [0,500): broken G n=132201 med 1445; natural n=1397 med 145
+   A_birth [500,1000): broken G n=55566 med 2115; natural n=587 med 301
+   A_birth [1000,2000): broken G n=31705 med 3085; natural n=352 med 438
+   A_birth [2000,4000): broken G n=9410 med 4344; natural n=96 med 791
+   A_birth [4000,1000000000): broken G n=535 med 5960; natural n=4 med 145

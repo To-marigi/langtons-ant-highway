@@ -1,0 +1,8 @@
+chunk 0: 4194304 cfgs 40s; word mismatch 0, edge 0, distinct entrances 69
+chunk 4194304: 4194304 cfgs 37s; word mismatch 0, edge 0, distinct entrances 72
+chunk 8388608: 4194304 cfgs 37s; word mismatch 0, edge 0, distinct entrances 77
+chunk 12582912: 4194304 cfgs 39s; word mismatch 0, edge 0, distinct entrances 76
+chunk 16777216: 4194304 cfgs 41s; word mismatch 0, edge 0, distinct entrances 72
+chunk 20971520: 4194304 cfgs 42s; word mismatch 0, edge 0, distinct entrances 72
+chunk 25165824: 4194304 cfgs 40s; word mismatch 0, edge 0, distinct entrances 76
+chunk 29360128: 4194304 cfgs 37s; word mismatch 0, edge 0, distinct entrances 72

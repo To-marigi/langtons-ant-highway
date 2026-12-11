@@ -1,0 +1,8 @@
+letter at -13 = R: runs 3913, reach 107 read 0.233, success 0.1107
+   end length bands: {'100-105': 19, '106': 479, '107-113': 1, '114': 433, '22-29': 1377, '30-99': 1604}
+   failures before step 107: failing read step (top) [(23, 1377), (36, 459), (53, 351), (37, 198), (40, 132), (78, 105)]
+   ... previous visit of the failing cell, rel (top; None = fresh or outside window) [(None, 2848), (np.int64(14), 39), (np.int64(-36), 12), (np.int64(-32), 11), (np.int64(-35), 10), (np.int64(-31), 9), (np.int64(-48), 9), (np.int64(-49), 8)]
+letter at -13 = L: runs 10547, reach 107 read 0.689, success 0.0069
+   end length bands: {'100-105': 55, '106': 7191, '114': 73, '22-29': 1146, '30-99': 2082}
+   failures before step 107: failing read step (top) [(23, 1146), (36, 400), (85, 370), (37, 342), (53, 282), (78, 154)]
+   ... previous visit of the failing cell, rel (top; None = fresh or outside window) [(None, 2921), (np.int64(-59), 174), (np.int64(14), 28), (np.int64(-47), 20), (np.int64(-50), 17), (np.int64(-22), 15), (np.int64(-55), 10), (np.int64(-44), 9)]

@@ -1,0 +1,47 @@
+entrance | used word = highway continuation | #success words | external reads on the used word: total, L (black), at 100-113 | L steps
+G LLRLLRLRLLRRRRLLRLLRRRRLLRRRRL | True | 46 | 28, 8, [] | [31, 42, 48, 74, 75, 78, 96, 97]
+G LLRLLRRRRLLRLLRRRRLLRRRRLLRLRR | False | 7 | 29, 8, [(110, 'R'), (111, 'R'), (112, 'R')] | [26, 37, 43, 69, 70, 73, 91, 92]
+G LLRLLRRRRLLRLRRRRLRLLLLRRRRLRR | False | 8 | 30, 8, [(109, 'R'), (110, 'R'), (111, 'R'), (114, 'R')] | [22, 28, 54, 55, 58, 59, 76, 77]
+G LLRLRLLRRRRLLRLLRRRRLLRRRRLLRL | True | 46 | 31, 8, [(112, 'R'), (113, 'R'), (114, 'R')] | [28, 39, 45, 71, 72, 75, 93, 94]
+G LRLLLLRRRRLRRLRRRRLLLLRLRRRRLR | True | 18 | 28, 9, [(103, 'R'), (110, 'R'), (111, 'R'), (112, 'R')] | [37, 38, 41, 42, 59, 60, 62, 63, 77]
+G LRLLRLRLLRRRRLLRLLRRRRLLRRRRLL | True | 44 | 29, 8, [(114, 'R')] | [30, 41, 47, 73, 74, 77, 95, 96]
+G LRLRLLRRRRLLRLLRRRRLLRRRRLLRLR | True | 7 | 30, 8, [(111, 'R'), (112, 'R'), (113, 'R')] | [27, 38, 44, 70, 71, 74, 92, 93]
+G LRLRRRRLRLLLLRRRRLRRLRRRRLLLLR | True | 12 | 28, 8, [(100, 'R'), (101, 'R'), (104, 'R'), (110, 'R')] | [44, 45, 48, 49, 66, 67, 69, 70]
+G RLLRLLRLRLLRRRRLLRLLRRRRLLRRRR | True | 44 | 28, 8, [] | [32, 43, 49, 75, 76, 79, 97, 98]
+G RLLRLLRRRRLLRLLRRRRLLRRRRLLRLR | False | 7 | 30, 8, [(111, 'R'), (112, 'R'), (113, 'R')] | [27, 38, 44, 70, 71, 74, 92, 93]
+G RLLRLRLLRRRRLLRLLRRRRLLRRRRLLR | True | 46 | 30, 8, [(113, 'R'), (114, 'R')] | [29, 40, 46, 72, 73, 76, 94, 95]
+G RLRLLRRRRLLRLLRRRRLLRRRRLLRLRR | True | 7 | 29, 8, [(110, 'R'), (111, 'R'), (112, 'R')] | [26, 37, 43, 69, 70, 73, 91, 92]
+G RLRRRRLRLLLLRRRRLRRLRRRRLLLLRL | True | 13 | 28, 8, [(100, 'R'), (103, 'R'), (109, 'R')] | [43, 44, 47, 48, 65, 66, 68, 69]
+G RRLLRLLRRRRLLRLLRRRRLLRRRRLLRL | False | 46 | 31, 8, [(112, 'R'), (113, 'R'), (114, 'R')] | [28, 39, 45, 71, 72, 75, 93, 94]
+G RRLLRLLRRRRLLRRRRLLRLLRRRRLLRL | False | 44 | 30, 7, [] | [22, 43, 54, 60, 86, 87, 90]
+B LLRLLRRRRLLRRRRLLRLLRRRRLLRLLR | (no recorded success) | 34
+B LLRLLRRRRLLRRRRLLRLLRRRRLLRLRR | (no recorded success) | 14
+B LLRLRLLRRRRLLRRRRLLRLLRRRRLLRL | False | 44 | 32, 9, [(108, 'L'), (109, 'L')] | [22, 43, 54, 60, 86, 87, 90, 108, 109]
+B LRLLRLRLLRRRRLLRRRRLLRLLRRRRLL | (no recorded success) | 40
+B LRLRLLRRRRLLRRRRLLRLLRRRRLLRLL | False | 33 | 31, 8, [(107, 'L'), (108, 'L')] | [42, 53, 59, 85, 86, 89, 107, 108]
+B LRLRLLRRRRLLRRRRLLRLLRRRRLLRLR | (no recorded success) | 13
+B RLLRLRLLRRRRLLRRRRLLRLLRRRRLLR | False | 41 | 32, 9, [(100, 'R'), (109, 'L'), (110, 'L')] | [23, 44, 55, 61, 87, 88, 91, 109, 110]
+B RLRLLRRRRLLRRRRLLRLLRRRRLLRLLR | False | 33 | 30, 8, [(106, 'L'), (107, 'L')] | [41, 52, 58, 84, 85, 88, 106, 107]
+B RLRLLRRRRLLRRRRLLRLLRRRRLLRLRR | False | 13 | 33, 11, [(110, 'R'), (111, 'R'), (112, 'R')] | [26, 27, 28, 37, 43, 69, 70, 73, 74, 91, 92]
+
+shortest prefix to drop (letters from rel -8) so that the rest of the used word is a substring of the highway word:
+  B RLRLLRRRRLLRRRRLLRLLRRRRLLRLLR: drop 16 letters -> highway from rel 8
+  B LRLRLLRRRRLLRRRRLLRLLRRRRLLRLL: drop 17 letters -> highway from rel 9
+  B RLLRLRLLRRRRLLRRRRLLRLLRRRRLLR: drop 19 letters -> highway from rel 11
+  B LLRLRLLRRRRLLRRRRLLRLLRRRRLLRL: drop 18 letters -> highway from rel 10
+  B RLRLLRRRRLLRRRRLLRLLRRRRLLRLRR: drop 17 letters -> highway from rel 9
+  G LLRLLRRRRLLRLLRRRRLLRRRRLLRLRR: drop 1 letters -> highway from rel -7
+  G LRLLRLRLLRRRRLLRLLRRRRLLRRRRLL: drop 0 letters -> highway from rel -8
+  G RLRLLRRRRLLRLLRRRRLLRRRRLLRLRR: drop 0 letters -> highway from rel -8
+  G LRLRLLRRRRLLRLLRRRRLLRRRRLLRLR: drop 0 letters -> highway from rel -8
+  G LRLRRRRLRLLLLRRRRLRRLRRRRLLLLR: drop 0 letters -> highway from rel -8
+  G RLLRLRLLRRRRLLRLLRRRRLLRRRRLLR: drop 0 letters -> highway from rel -8
+  G RRLLRLLRRRRLLRRRRLLRLLRRRRLLRL: drop 18 letters -> highway from rel 10
+  G RLRRRRLRLLLLRRRRLRRLRRRRLLLLRL: drop 0 letters -> highway from rel -8
+  G RLLRLLRLRLLRRRRLLRLLRRRRLLRRRR: drop 0 letters -> highway from rel -8
+  G LLRLLRRRRLLRLRRRRLRLLLLRRRRLRR: drop 2 letters -> highway from rel -6
+  G LLRLLRLRLLRRRRLLRLLRRRRLLRRRRL: drop 0 letters -> highway from rel -8
+  G RLLRLLRRRRLLRLLRRRRLLRRRRLLRLR: drop 2 letters -> highway from rel -6
+  G LRLLLLRRRRLRRLRRRRLLLLRLRRRRLR: drop 0 letters -> highway from rel -8
+  G RRLLRLLRRRRLLRLLRRRRLLRRRRLLRL: drop 3 letters -> highway from rel -5
+  G LLRLRLLRRRRLLRLLRRRRLLRRRRLLRL: drop 0 letters -> highway from rel -8

@@ -1,0 +1,55 @@
+chunks with target overflow: [97]
+chunk 97: orbits [5229], ntg [5]
+cfg 33484163: target runs 4 -> 5
+{
+ "overflow": {
+  "edge": 0,
+  "run_over": 0,
+  "tgt_over": 0,
+  "flip_edge": 0
+ },
+ "condition_zero_overflow_edge_censor": true,
+ "n_runs": {
+  "G_success": 999044,
+  "B_fail_100_112": 49033,
+  "B_success": 2662,
+  "G_fail": 2057
+ },
+ "H1": {
+  "est": 0.241785111368799,
+  "lo": 0.24147219799184522,
+  "hi": 0.24210516516892477,
+  "num": 1111557,
+  "den": 4597293,
+  "verdict": "支持"
+ },
+ "H2": {
+  "est": 0.9421394085697042,
+  "lo": 0.9398129544680479,
+  "hi": 0.9445000251113934,
+  "num": 37467,
+  "den": 39768,
+  "verdict": "支持"
+ },
+ "H3": {
+  "est": 0.0026896137682609566,
+  "lo": 0.002610862716224812,
+  "hi": 0.002765106566922361,
+  "num": 8736,
+  "den": 3248050,
+  "verdict": "支持"
+ },
+ "code": {
+  "replay_end_mismatch": 0,
+  "success_tau_base_nonzero": 0,
+  "failure_tau_base_zero": 0,
+  "baseline_censored_or_edge": 0,
+  "no_reread_tau_ne_tau_base": 0,
+  "no_reread_n": 25949602,
+  "late_end_ne_base": 0,
+  "late_n": 26514204,
+  "flip_censored": 0,
+  "flip_edge": 0,
+  "G_success_R_not_broken": 7
+ }
+}

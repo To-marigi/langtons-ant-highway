@@ -1,0 +1,5 @@
+explore_echo_0_10000.npz: 4s; edge 0, run overflow 0, targets 10506, target overflow 0
+explore_echo_10000_10000.npz: 3s; edge 0, run overflow 0, targets 10513, target overflow 0
+explore_echo_20000_10000.npz: 3s; edge 0, run overflow 0, targets 10484, target overflow 0
+explore_echo_30000_10000.npz: 3s; edge 0, run overflow 0, targets 10503, target overflow 0
+explore_echo_40000_10000.npz: 3s; edge 0, run overflow 0, targets 10498, target overflow 0

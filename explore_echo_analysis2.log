@@ -1,0 +1,45 @@
+(a) failing-cell flips compared 1992, mismatches 0; failing cell not a candidate 306
+(b) G success: Delta -> candidates, share E, share R, share N
+   Delta [0,9): 419016, E 0.495, R 0.223, N 0.282
+   Delta [9,14): 162185, E 0.126, R 0.003, N 0.871
+   Delta [14,21): 218364, E 0.005, R 0.086, N 0.909
+   Delta [21,31): 258238, E 0.010, R 0.018, N 0.972
+   Delta [31,46): 352482, E 0.025, R 0.144, N 0.831
+   Delta [46,61): 331245, E 0.058, R 0.185, N 0.757
+(c) B fail: Delta -> R-layer flips, tau==0 share
+   Delta 9: 120, tau==0 0.633
+   Delta 11: 32, tau==0 0.000
+   Delta 12: 32, tau==0 0.000
+   Delta 13: 1487, tau==0 0.998
+   Delta 16: 32, tau==0 0.000
+   Delta 17: 240, tau==0 0.854
+   Delta 22: 40, tau==0 0.000
+   Delta 27: 36, tau==0 0.000
+   Delta 28: 40, tau==0 0.100
+   Delta 30: 101, tau==0 0.158
+   Delta 34: 62, tau==0 0.000
+   Delta 35: 91, tau==0 0.000
+   Delta 36: 100, tau==0 0.000
+   Delta 38: 41, tau==0 0.000
+   Delta 39: 41, tau==0 0.000
+   Delta 40: 104, tau==0 0.115
+   Delta 41: 91, tau==0 0.000
+   Delta 43: 33, tau==0 0.000
+   Delta 44: 43, tau==0 0.047
+   Delta 46: 86, tau==0 0.023
+   Delta 48: 46, tau==0 0.043
+   Delta 49: 50, tau==0 0.020
+   Delta 50: 75, tau==0 0.013
+   Delta 51: 108, tau==0 0.000
+   Delta 52: 97, tau==0 0.021
+   Delta 53: 54, tau==0 0.056
+   Delta 54: 39, tau==0 0.026
+   Delta 55: 47, tau==0 0.000
+   Delta 56: 47, tau==0 0.021
+   Delta 58: 93, tau==0 0.000
+   Delta 59: 55, tau==0 0.000
+   Delta 60: 32, tau==0 0.094
+== hypothesis statistics (flips) ==
+H1 broken G success, recovery < 200: 55715 / 229417 = 0.2429
+H2 B fail R-layer tau==0 flips with Delta in 9,13,17: 1765 / 1852 = 0.9530
+H3 G success Delta 9-13 candidates in R layer: 412 / 162185 = 0.0025; E 0.1262

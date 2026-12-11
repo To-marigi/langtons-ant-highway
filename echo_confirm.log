@@ -1,0 +1,165 @@
+candidates 21610251, excluded families 5282866
+echo_confirm_raw_run_0.npz: 4s, edge 0, run/target overflow 0/0, flip edge 0
+echo_confirm_raw_run_1.npz: 3s, edge 0, run/target overflow 0/0, flip edge 0
+echo_confirm_raw_run_2.npz: 3s, edge 0, run/target overflow 0/0, flip edge 0
+echo_confirm_raw_run_3.npz: 3s, edge 0, run/target overflow 0/0, flip edge 0
+echo_confirm_raw_run_4.npz: 3s, edge 0, run/target overflow 0/0, flip edge 0
+echo_confirm_raw_run_5.npz: 3s, edge 0, run/target overflow 0/0, flip edge 0
+echo_confirm_raw_run_6.npz: 3s, edge 0, run/target overflow 0/0, flip edge 0
+echo_confirm_raw_run_7.npz: 3s, edge 0, run/target overflow 0/0, flip edge 0
+echo_confirm_raw_run_8.npz: 3s, edge 0, run/target overflow 0/0, flip edge 0
+echo_confirm_raw_run_9.npz: 3s, edge 0, run/target overflow 0/0, flip edge 0
+echo_confirm_raw_run_10.npz: 3s, edge 0, run/target overflow 0/0, flip edge 0
+echo_confirm_raw_run_11.npz: 3s, edge 0, run/target overflow 0/0, flip edge 0
+echo_confirm_raw_run_12.npz: 3s, edge 0, run/target overflow 0/0, flip edge 0
+echo_confirm_raw_run_13.npz: 3s, edge 0, run/target overflow 0/0, flip edge 0
+echo_confirm_raw_run_14.npz: 3s, edge 0, run/target overflow 0/0, flip edge 0
+echo_confirm_raw_run_15.npz: 3s, edge 0, run/target overflow 0/0, flip edge 0
+echo_confirm_raw_run_16.npz: 3s, edge 0, run/target overflow 0/0, flip edge 0
+echo_confirm_raw_run_17.npz: 3s, edge 0, run/target overflow 0/0, flip edge 0
+echo_confirm_raw_run_18.npz: 3s, edge 0, run/target overflow 0/0, flip edge 0
+echo_confirm_raw_run_19.npz: 3s, edge 0, run/target overflow 0/0, flip edge 0
+echo_confirm_raw_run_20.npz: 3s, edge 0, run/target overflow 0/0, flip edge 0
+echo_confirm_raw_run_21.npz: 3s, edge 0, run/target overflow 0/0, flip edge 0
+echo_confirm_raw_run_22.npz: 3s, edge 0, run/target overflow 0/0, flip edge 0
+echo_confirm_raw_run_23.npz: 3s, edge 0, run/target overflow 0/0, flip edge 0
+echo_confirm_raw_run_24.npz: 3s, edge 0, run/target overflow 0/0, flip edge 0
+echo_confirm_raw_run_25.npz: 3s, edge 0, run/target overflow 0/0, flip edge 0
+echo_confirm_raw_run_26.npz: 3s, edge 0, run/target overflow 0/0, flip edge 0
+echo_confirm_raw_run_27.npz: 3s, edge 0, run/target overflow 0/0, flip edge 0
+echo_confirm_raw_run_28.npz: 3s, edge 0, run/target overflow 0/0, flip edge 0
+echo_confirm_raw_run_29.npz: 3s, edge 0, run/target overflow 0/0, flip edge 0
+echo_confirm_raw_run_30.npz: 3s, edge 0, run/target overflow 0/0, flip edge 0
+echo_confirm_raw_run_31.npz: 3s, edge 0, run/target overflow 0/0, flip edge 0
+echo_confirm_raw_run_32.npz: 3s, edge 0, run/target overflow 0/0, flip edge 0
+echo_confirm_raw_run_33.npz: 3s, edge 0, run/target overflow 0/0, flip edge 0
+echo_confirm_raw_run_34.npz: 3s, edge 0, run/target overflow 0/0, flip edge 0
+echo_confirm_raw_run_35.npz: 3s, edge 0, run/target overflow 0/0, flip edge 0
+echo_confirm_raw_run_36.npz: 3s, edge 0, run/target overflow 0/0, flip edge 0
+echo_confirm_raw_run_37.npz: 3s, edge 0, run/target overflow 0/0, flip edge 0
+echo_confirm_raw_run_38.npz: 3s, edge 0, run/target overflow 0/0, flip edge 0
+echo_confirm_raw_run_39.npz: 3s, edge 0, run/target overflow 0/0, flip edge 0
+echo_confirm_raw_run_40.npz: 3s, edge 0, run/target overflow 0/0, flip edge 0
+echo_confirm_raw_run_41.npz: 3s, edge 0, run/target overflow 0/0, flip edge 0
+echo_confirm_raw_run_42.npz: 3s, edge 0, run/target overflow 0/0, flip edge 0
+echo_confirm_raw_run_43.npz: 3s, edge 0, run/target overflow 0/0, flip edge 0
+echo_confirm_raw_run_44.npz: 3s, edge 0, run/target overflow 0/0, flip edge 0
+echo_confirm_raw_run_45.npz: 3s, edge 0, run/target overflow 0/0, flip edge 0
+echo_confirm_raw_run_46.npz: 3s, edge 0, run/target overflow 0/0, flip edge 0
+echo_confirm_raw_run_47.npz: 3s, edge 0, run/target overflow 0/0, flip edge 0
+echo_confirm_raw_run_48.npz: 3s, edge 0, run/target overflow 0/0, flip edge 0
+echo_confirm_raw_run_49.npz: 3s, edge 0, run/target overflow 0/0, flip edge 0
+echo_confirm_raw_run_50.npz: 3s, edge 0, run/target overflow 0/0, flip edge 0
+echo_confirm_raw_run_51.npz: 3s, edge 0, run/target overflow 0/0, flip edge 0
+echo_confirm_raw_run_52.npz: 3s, edge 0, run/target overflow 0/0, flip edge 0
+echo_confirm_raw_run_53.npz: 3s, edge 0, run/target overflow 0/0, flip edge 0
+echo_confirm_raw_run_54.npz: 3s, edge 0, run/target overflow 0/0, flip edge 0
+echo_confirm_raw_run_55.npz: 3s, edge 0, run/target overflow 0/0, flip edge 0
+echo_confirm_raw_run_56.npz: 3s, edge 0, run/target overflow 0/0, flip edge 0
+echo_confirm_raw_run_57.npz: 3s, edge 0, run/target overflow 0/0, flip edge 0
+echo_confirm_raw_run_58.npz: 3s, edge 0, run/target overflow 0/0, flip edge 0
+echo_confirm_raw_run_59.npz: 3s, edge 0, run/target overflow 0/0, flip edge 0
+echo_confirm_raw_run_60.npz: 3s, edge 0, run/target overflow 0/0, flip edge 0
+echo_confirm_raw_run_61.npz: 3s, edge 0, run/target overflow 0/0, flip edge 0
+echo_confirm_raw_run_62.npz: 3s, edge 0, run/target overflow 0/0, flip edge 0
+echo_confirm_raw_run_63.npz: 3s, edge 0, run/target overflow 0/0, flip edge 0
+echo_confirm_raw_run_64.npz: 3s, edge 0, run/target overflow 0/0, flip edge 0
+echo_confirm_raw_run_65.npz: 3s, edge 0, run/target overflow 0/0, flip edge 0
+echo_confirm_raw_run_66.npz: 3s, edge 0, run/target overflow 0/0, flip edge 0
+echo_confirm_raw_run_67.npz: 3s, edge 0, run/target overflow 0/0, flip edge 0
+echo_confirm_raw_run_68.npz: 3s, edge 0, run/target overflow 0/0, flip edge 0
+echo_confirm_raw_run_69.npz: 3s, edge 0, run/target overflow 0/0, flip edge 0
+echo_confirm_raw_run_70.npz: 3s, edge 0, run/target overflow 0/0, flip edge 0
+echo_confirm_raw_run_71.npz: 3s, edge 0, run/target overflow 0/0, flip edge 0
+echo_confirm_raw_run_72.npz: 3s, edge 0, run/target overflow 0/0, flip edge 0
+echo_confirm_raw_run_73.npz: 3s, edge 0, run/target overflow 0/0, flip edge 0
+echo_confirm_raw_run_74.npz: 3s, edge 0, run/target overflow 0/0, flip edge 0
+echo_confirm_raw_run_75.npz: 3s, edge 0, run/target overflow 0/0, flip edge 0
+echo_confirm_raw_run_76.npz: 3s, edge 0, run/target overflow 0/0, flip edge 0
+echo_confirm_raw_run_77.npz: 3s, edge 0, run/target overflow 0/0, flip edge 0
+echo_confirm_raw_run_78.npz: 3s, edge 0, run/target overflow 0/0, flip edge 0
+echo_confirm_raw_run_79.npz: 3s, edge 0, run/target overflow 0/0, flip edge 0
+echo_confirm_raw_run_80.npz: 3s, edge 0, run/target overflow 0/0, flip edge 0
+echo_confirm_raw_run_81.npz: 3s, edge 0, run/target overflow 0/0, flip edge 0
+echo_confirm_raw_run_82.npz: 3s, edge 0, run/target overflow 0/0, flip edge 0
+echo_confirm_raw_run_83.npz: 3s, edge 0, run/target overflow 0/0, flip edge 0
+echo_confirm_raw_run_84.npz: 3s, edge 0, run/target overflow 0/0, flip edge 0
+echo_confirm_raw_run_85.npz: 3s, edge 0, run/target overflow 0/0, flip edge 0
+echo_confirm_raw_run_86.npz: 3s, edge 0, run/target overflow 0/0, flip edge 0
+echo_confirm_raw_run_87.npz: 3s, edge 0, run/target overflow 0/0, flip edge 0
+echo_confirm_raw_run_88.npz: 3s, edge 0, run/target overflow 0/0, flip edge 0
+echo_confirm_raw_run_89.npz: 3s, edge 0, run/target overflow 0/0, flip edge 0
+echo_confirm_raw_run_90.npz: 3s, edge 0, run/target overflow 0/0, flip edge 0
+echo_confirm_raw_run_91.npz: 3s, edge 0, run/target overflow 0/0, flip edge 0
+echo_confirm_raw_run_92.npz: 3s, edge 0, run/target overflow 0/0, flip edge 0
+echo_confirm_raw_run_93.npz: 3s, edge 0, run/target overflow 0/0, flip edge 0
+echo_confirm_raw_run_94.npz: 3s, edge 0, run/target overflow 0/0, flip edge 0
+echo_confirm_raw_run_95.npz: 3s, edge 0, run/target overflow 0/0, flip edge 0
+echo_confirm_raw_run_96.npz: 3s, edge 0, run/target overflow 0/0, flip edge 0
+echo_confirm_raw_run_97.npz: 3s, edge 0, run/target overflow 0/1, flip edge 0
+echo_confirm_raw_run_98.npz: 3s, edge 0, run/target overflow 0/0, flip edge 0
+echo_confirm_raw_run_99.npz: 3s, edge 0, run/target overflow 0/0, flip edge 0
+{
+ "code": {
+  "replay_end_mismatch": 0,
+  "success_tau_base_nonzero": 0,
+  "failure_tau_base_zero": 0,
+  "baseline_censored_or_edge": 0,
+  "no_reread_tau_ne_tau_base": 0,
+  "no_reread_n": 25949577,
+  "late_end_ne_base": 0,
+  "late_n": 26514179,
+  "flip_censored": 0,
+  "flip_edge": 0,
+  "G_success_R_not_broken": 7
+ },
+ "overflow": {
+  "edge": 0,
+  "run_over": 0,
+  "tgt_over": 1,
+  "flip_edge": 0
+ },
+ "condition_zero_overflow_edge_censor": false,
+ "n_runs": {
+  "G_success": 999043,
+  "B_fail_100_112": 49033,
+  "B_success": 2662,
+  "G_fail": 2057
+ },
+ "failed_at_113_reach100": {
+  "other": 3,
+  "G": 5,
+  "B": 1
+ },
+ "H1": {
+  "est": 0.24178505162824185,
+  "lo": 0.24147213812660476,
+  "hi": 0.24210516516892477,
+  "num": 1111556,
+  "den": 4597290,
+  "verdict": "支持"
+ },
+ "H2": {
+  "est": 0.9421394085697042,
+  "lo": 0.9398129544680479,
+  "hi": 0.9445000251113934,
+  "num": 37467,
+  "den": 39768,
+  "verdict": "支持"
+ },
+ "H3": {
+  "est": 0.002689617908618877,
+  "lo": 0.0026108666350046633,
+  "hi": 0.0027651236976640858,
+  "num": 8736,
+  "den": 3248045,
+  "verdict": "支持"
+ },
+ "H3_E_share": 0.12476828369065084,
+ "runs_families": 975339,
+ "seed": 20261218,
+ "M": 1000000,
+ "n_candidates": 21610251,
+ "excluded_families": 5282866,
+ "families": 975831
+}

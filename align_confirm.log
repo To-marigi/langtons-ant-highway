@@ -1,0 +1,23 @@
+align_confirm_raw_s13_0.npz: 2s, edge 0, overflow 0
+align_confirm_raw_s13_1.npz: 2s, edge 0, overflow 0
+align_confirm_raw_s13_2.npz: 2s, edge 0, overflow 0
+align_confirm_raw_s13_3.npz: 2s, edge 0, overflow 0
+align_confirm_raw_s13_4.npz: 2s, edge 0, overflow 0
+align_confirm_raw_s13_5.npz: 2s, edge 0, overflow 0
+align_confirm_raw_s13_6.npz: 2s, edge 0, overflow 0
+align_confirm_raw_s13_7.npz: 2s, edge 0, overflow 0
+align_confirm_raw_s13_8.npz: 2s, edge 0, overflow 0
+align_confirm_raw_s13_9.npz: 2s, edge 0, overflow 0
+align_confirm_raw_s17_0.npz: 2s, edge 0, overflow 0
+align_confirm_raw_s17_1.npz: 2s, edge 0, overflow 0
+align_confirm_raw_s17_2.npz: 2s, edge 0, overflow 0
+align_confirm_raw_s17_3.npz: 2s, edge 0, overflow 0
+align_confirm_raw_s17_4.npz: 2s, edge 0, overflow 0
+align_confirm_raw_s17_5.npz: 2s, edge 0, overflow 0
+align_confirm_raw_s17_6.npz: 2s, edge 0, overflow 0
+align_confirm_raw_s17_7.npz: 2s, edge 0, overflow 0
+align_confirm_raw_s17_8.npz: 2s, edge 0, overflow 0
+align_confirm_raw_s17_9.npz: 2s, edge 0, overflow 0
+pooled {"M": 2000000, "edge": 0, "overflow_orbits": 0, "final_aligned_ge_104": 2000000, "final_a_le_l": true, "H1": [0.9975923109575041, 0.9975290019951594, 0.9976641072863611], "H1_failures": 4827, "H1_verdict": "支持", "H2": [-0.017987756923848935, -0.019299635672145144, -0.0165836209553773], "H2_verdict": "支持"}
+s13 {"M": 1000000, "edge": 0, "overflow_orbits": 0, "final_aligned_ge_104": 1000000, "final_a_le_l": true, "H1": [0.9975579780696854, 0.9974571513908512, 0.9976551691398008], "H1_failures": 2448, "H1_verdict": "支持", "H2": [-0.01772898412587425, -0.019633182331883277, -0.01588586932260267], "H2_verdict": "支持"}
+s17 {"M": 1000000, "edge": 0, "overflow_orbits": 0, "final_aligned_ge_104": 1000000, "final_a_le_l": true, "H1": [0.9976266462086696, 0.9975274497951345, 0.9977203469793757], "H1_failures": 2379, "H1_verdict": "支持", "H2": [-0.01827000943520261, -0.020262845333421695, -0.01641012747043789], "H2_verdict": "支持"}

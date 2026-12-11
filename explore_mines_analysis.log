@@ -1,0 +1,36 @@
+G runs reaching 21: 148891; letter at rel 22 off the main path: 3692 (excluded)
+runs 145199; success 0.3439
+exactness: P(114 | no mine) = 1.0000 (n 49933); P(114 | >= 1 mine) = 0.000010; failing step = first mine 0.9166; fails before the first mine 0.0000; otherwise leaves the main path at the first mine with a legal letter and dies later
+external reads ahead (steps 23-114) per run: 28.4 = must be white 20.5 + must be black 8.0
+   must be white: visited 3.52 (old debris 3.24); must be black: visited 7.81 (old debris 6.37)
+
+killing (first) mine, by required colour x previous read:
+   must be white (is black): 0.358; {'old': 0.971, 'recent': 0.017, 'word': 0.0, 'fresh': 0.011}
+   must be black (is white): 0.642; {'old': 0.667, 'recent': 0.236, 'word': 0.0, 'fresh': 0.097}
+   all: {'old': 0.776, 'recent': 0.158, 'word': 0.0, 'fresh': 0.067}
+   age (steps before the run start) of visited killing cells: quantiles 10/25/50/75/90 %: [12, 111, 289, 886, 2374]
+
+per entrance (runs >= 3000): runs, success, P(clean), success|clean, success|not clean; killing mine of clean failures (white-needed old / black-needed recent / other)
+   entrance  1:  48297  0.421  0.112  0.912  0.3596   0.00 / 0.19 / 0.81
+   entrance 11:  18697  0.291  0.011  0.030  0.2933   0.00 / 0.07 / 0.93
+   entrance  9:  16747  0.018  0.316  0.029  0.0127   0.00 / 0.97 / 0.03
+   entrance  5:  11741  0.813  0.756  0.956  0.3692   0.00 / 0.68 / 0.32
+   entrance  6:   9768  0.392  0.101  0.846  0.3411   0.00 / 0.14 / 0.86
+   entrance  7:   9104  0.136  0.266  0.277  0.0844   0.01 / 0.26 / 0.73
+   entrance 10:   6894  0.560  0.015  0.360  0.5627   0.00 / 0.34 / 0.66
+   entrance 12:   5285  0.171  0.029  0.434  0.1631   0.00 / 0.10 / 0.90
+   entrance 13:   4871  0.086  0.012  0.000  0.0872   0.00 / 0.18 / 0.82
+   entrance  4:   3758  0.019  0.243  0.042  0.0119   0.00 / 0.33 / 0.67
+   entrance 14:   3449  0.714  0.055  0.817  0.7075   0.00 / 0.14 / 0.86
+   entrance  2:   3199  0.037  0.018  0.000  0.0375   0.00 / 0.00 / 1.00
+pooled: P(clean) 0.177; success|clean 0.635; success|not clean 0.2813
+
+by explored cells at the run start, bins [0, 1000, 1500, 2000, 3000, 6000] (runs: [115329, 15166, 7401, 5502, 1758]):
+   success: [0.356, 0.301, 0.302, 0.281, 0.297]
+   P(clean): [0.179, 0.164, 0.184, 0.172, 0.17]
+   success | clean: [0.639, 0.619, 0.625, 0.6, 0.654]
+   old-debris white-needed cells ahead: [2.83, 4.619, 4.743, 5.34, 5.598]
+within-entrance difference, explored 2000-6000 minus 1000-1500 (orbit bootstrap, 200 reps, presence approximation):
+   P(clean): +0.0000 [-0.0060, +0.0070]
+   success|clean: +0.0002 [-0.0080, +0.0141]
+   success: -0.0154 [-0.0232, -0.0064]

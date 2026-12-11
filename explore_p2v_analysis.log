@@ -1,0 +1,62 @@
+target runs 582944 p+2v visited 35644 success | visited 0.00039 | not 0.365
+== does the main path read p+2v? (by entrance, rule-only: same for every run of an entrance)
+  entrance 0: runs 4694  path reads p+2v at rel [26] needs [1] reads [2]
+  entrance 1: runs 193608  path reads p+2v at rel [-1] needs [-1] reads [0]
+  entrance 2: runs 13049  path reads p+2v at rel [34] needs [1] reads [1]
+  entrance 3: runs 4906  path reads p+2v at rel [-1] needs [-1] reads [0]
+  entrance 4: runs 15379  path reads p+2v at rel [-1] needs [-1] reads [0]
+  entrance 5: runs 47955  path reads p+2v at rel [114] needs [1] reads [1]
+  entrance 6: runs 38692  path reads p+2v at rel [-1] needs [-1] reads [0]
+  entrance 7: runs 36317  path reads p+2v at rel [-1] needs [-1] reads [0]
+  entrance 8: runs 3606  path reads p+2v at rel [26] needs [1] reads [4]
+  entrance 9: runs 68114  path reads p+2v at rel [-1] needs [-1] reads [0]
+  entrance 10: runs 27016  path reads p+2v at rel [114] needs [1] reads [1]
+  entrance 11: runs 75683  path reads p+2v at rel [-1] needs [-1] reads [0]
+  entrance 12: runs 21143  path reads p+2v at rel [-1] needs [-1] reads [0]
+  entrance 13: runs 19097  path reads p+2v at rel [-1] needs [-1] reads [0]
+  entrance 14: runs 13685  path reads p+2v at rel [38] needs [1] reads [1]
+== visited p+2v: is it a mine at the main-path read?
+  share in own window (last visit >= lastv-8): 0.0
+  among visited and outside the window: mine at p+2v 0.1321 n 35644
+  among visited and inside the window (not counted as mine by definition): 0 success nan
+  colour of visited p+2v now (1 = black):  [17256, 18388]  needed letter (1 = R = white): [0, 9221]
+  first mine at the rel where the path reads p+2v: 0.0123
+== unvisited p+2v (C): success 0.365  mines>0 share 0.635
+== exceptions: visited p+2v and success: 14
+   ent 12 A 1705 age 1880 in_window 0 colour 1 path_rel -1 need -1 qmine 0 nb_old 5 in_initial_box 0
+   ent 1 A 532 age 1444 in_window 0 colour 1 path_rel -1 need -1 qmine 0 nb_old 5 in_initial_box 0
+   ent 1 A 810 age 1844 in_window 0 colour 1 path_rel -1 need -1 qmine 0 nb_old 4 in_initial_box 0
+   ent 12 A 2571 age 13060 in_window 0 colour 1 path_rel -1 need -1 qmine 0 nb_old 6 in_initial_box 0
+   ent 1 A 1261 age 2628 in_window 0 colour 1 path_rel -1 need -1 qmine 0 nb_old 6 in_initial_box 0
+   ent 9 A 1520 age 884 in_window 0 colour 1 path_rel -1 need -1 qmine 0 nb_old 6 in_initial_box 0
+   ent 1 A 1266 age 344 in_window 0 colour 1 path_rel -1 need -1 qmine 0 nb_old 5 in_initial_box 0
+   ent 12 A 3363 age 4900 in_window 0 colour 1 path_rel -1 need -1 qmine 0 nb_old 5 in_initial_box 0
+   ent 1 A 2234 age 11336 in_window 0 colour 1 path_rel -1 need -1 qmine 0 nb_old 5 in_initial_box 0
+   ent 12 A 4207 age 11108 in_window 0 colour 1 path_rel -1 need -1 qmine 0 nb_old 8 in_initial_box 0
+   ent 0 A 386 age 1576 in_window 0 colour 0 path_rel 26 need 1 qmine 0 nb_old 6 in_initial_box 0
+   ent 14 A 707 age 740 in_window 0 colour 0 path_rel 38 need 1 qmine 0 nb_old 6 in_initial_box 0
+   ent 11 A 1083 age 6156 in_window 0 colour 1 path_rel -1 need -1 qmine 0 nb_old 6 in_initial_box 0
+   ent 1 A 3265 age 19128 in_window 0 colour 1 path_rel -1 need -1 qmine 0 nb_old 5 in_initial_box 0
+== C-share decline: why is p+2v visited? (A_birth bins)
+  [0,1000): runs 462042  visited 0.0434  = in own window 0.0000 + older 0.0434;  older age median 632
+  [1000,1500): runs 61304  visited 0.1104  = in own window 0.0000 + older 0.1104;  older age median 1580
+  [1500,2000): runs 29555  visited 0.1295  = in own window 0.0000 + older 0.1295;  older age median 1948
+  [2000,3000): runs 22059  visited 0.1584  = in own window 0.0000 + older 0.1584;  older age median 2640
+  [3000,6000): runs 7813  visited 0.1857  = in own window 0.0000 + older 0.1857;  older age median 3740
+== visited p+2v as a marker: old cells on the main path (explore_frontier column n_old: path cells last visited before lastv-8)
+  entrance 0: n_old median not-visited 9 / visited 28;  mean mines 1.52 / 12.90;  success 0.674 / 0.0012
+  entrance 1: n_old median not-visited 9 / visited 28;  mean mines 2.14 / 12.42;  success 0.432 / 0.0010
+  entrance 2: n_old median not-visited 11 / visited 22;  mean mines 5.76 / 11.71;  success 0.039 / 0.0000
+  entrance 3: n_old median not-visited 14 / visited 30;  mean mines 7.17 / 14.20;  success 0.069 / 0.0000
+  entrance 4: n_old median not-visited 11 / visited 27;  mean mines 5.03 / 13.24;  success 0.019 / 0.0000
+  entrance 5: n_old median not-visited 9 / visited 29;  mean mines 0.61 / 13.39;  success 0.838 / 0.0000
+  entrance 6: n_old median not-visited 9 / visited 29;  mean mines 2.61 / 13.48;  success 0.429 / 0.0000
+  entrance 7: n_old median not-visited 9 / visited 28;  mean mines 2.39 / 12.64;  success 0.140 / 0.0000
+  entrance 8: n_old median not-visited 9 / visited 28;  mean mines 1.02 / 12.70;  success 0.783 / 0.0000
+  entrance 9: n_old median not-visited 9 / visited 29;  mean mines 2.71 / 13.27;  success 0.019 / 0.0003
+  entrance 10: n_old median not-visited 9 / visited 29;  mean mines 2.11 / 14.14;  success 0.645 / 0.0000
+  entrance 11: n_old median not-visited 10 / visited 28;  mean mines 5.10 / 12.53;  success 0.306 / 0.0002
+  entrance 12: n_old median not-visited 9 / visited 25;  mean mines 2.50 / 10.68;  success 0.186 / 0.0020
+  entrance 13: n_old median not-visited 14 / visited 30;  mean mines 5.78 / 13.70;  success 0.101 / 0.0000
+  entrance 14: n_old median not-visited 7 / visited 29;  mean mines 0.63 / 12.29;  success 0.873 / 0.0004
+  success gap (not visited - visited) matched on entrance x n_old: 0.004  (covers 24692 of 35644 visited runs)

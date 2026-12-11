@@ -1,0 +1,109 @@
+candidates 23662553, excluded families 4306358
+geom_confirm_raw_run_B_0.npz: 15s, runs>=100 2571, overflow orbits 0
+geom_confirm_raw_run_B_1.npz: 14s, runs>=100 2542, overflow orbits 0
+geom_confirm_raw_run_B_2.npz: 14s, runs>=100 2566, overflow orbits 0
+geom_confirm_raw_run_B_3.npz: 14s, runs>=100 2563, overflow orbits 0
+geom_confirm_raw_run_B_4.npz: 14s, runs>=100 2641, overflow orbits 0
+geom_confirm_raw_run_B_5.npz: 14s, runs>=100 2592, overflow orbits 0
+geom_confirm_raw_run_B_6.npz: 14s, runs>=100 2575, overflow orbits 0
+geom_confirm_raw_run_B_7.npz: 14s, runs>=100 2546, overflow orbits 0
+geom_confirm_raw_run_B_8.npz: 14s, runs>=100 2680, overflow orbits 0
+geom_confirm_raw_run_B_9.npz: 14s, runs>=100 2511, overflow orbits 0
+geom_confirm_raw_run_B_10.npz: 14s, runs>=100 2579, overflow orbits 0
+geom_confirm_raw_run_B_11.npz: 14s, runs>=100 2557, overflow orbits 0
+geom_confirm_raw_run_B_12.npz: 14s, runs>=100 2615, overflow orbits 0
+geom_confirm_raw_run_B_13.npz: 14s, runs>=100 2600, overflow orbits 0
+geom_confirm_raw_run_B_14.npz: 14s, runs>=100 2522, overflow orbits 0
+geom_confirm_raw_run_B_15.npz: 14s, runs>=100 2615, overflow orbits 0
+geom_confirm_raw_run_B_16.npz: 14s, runs>=100 2528, overflow orbits 0
+geom_confirm_raw_run_B_17.npz: 14s, runs>=100 2554, overflow orbits 0
+geom_confirm_raw_run_B_18.npz: 14s, runs>=100 2605, overflow orbits 0
+geom_confirm_raw_run_B_19.npz: 14s, runs>=100 2602, overflow orbits 0
+geom_confirm_raw_run_G_0.npz: 3s, runs>=100 10011, overflow orbits 0
+geom_confirm_raw_run_G_1.npz: 3s, runs>=100 10007, overflow orbits 0
+geom_confirm_raw_run_G_2.npz: 3s, runs>=100 10007, overflow orbits 0
+geom_confirm_raw_run_G_3.npz: 3s, runs>=100 10018, overflow orbits 0
+geom_confirm_raw_run_G_4.npz: 3s, runs>=100 10012, overflow orbits 0
+geom_confirm_raw_run_G_5.npz: 3s, runs>=100 10022, overflow orbits 1
+geom_confirm_raw_run_G_6.npz: 3s, runs>=100 10004, overflow orbits 1
+geom_confirm_raw_run_G_7.npz: 3s, runs>=100 10004, overflow orbits 0
+geom_confirm_raw_run_G_8.npz: 3s, runs>=100 10002, overflow orbits 0
+geom_confirm_raw_run_G_9.npz: 3s, runs>=100 10008, overflow orbits 0
+{
+ "code": {
+  "inconsistent_rereads": 0,
+  "rereads": 15743421
+ },
+ "n_reach100": {
+  "B": 51564,
+  "G": 100095
+ },
+ "success_reach100": {
+  "B": 0.05189667209681173,
+  "G": 0.9979219741245816
+ },
+ "H1_B": {
+  "est": 0.874563649057482,
+  "lo": 0.8716848405146873,
+  "hi": 0.8775390068772232,
+  "verdict": "支持"
+ },
+ "H1_G": {
+  "est": 7.99240721314751e-05,
+  "lo": 2.997360823823821e-05,
+  "hi": 0.00013983946431675594,
+  "count": 8,
+  "verdict": "支持"
+ },
+ "H1": "支持",
+ "H2a": {
+  "est": 0.8186581037688018,
+  "lo": 0.8148006826429192,
+  "hi": 0.8222060436906522,
+  "n": 41419,
+  "verdict": "支持"
+ },
+ "H2b": {
+  "est": 1.0,
+  "lo": 0.9983077331089327,
+  "hi": 1.0,
+  "n": 2178,
+  "verdict": "支持"
+ },
+ "H2_identity_L_fail_at_107": {
+  "n": 31730,
+  "fail_at_107": 31730
+ },
+ "report": {
+  "E1_R_at_-13_share": {
+   "reach22": 0.2683437869902992,
+   "reach107": 0.11149472464327966,
+   "returners": 0.06423262946797216
+  },
+  "E1_no_return_success": 0.05312208760484623,
+  "E1_reach22": 73499,
+  "E1_reach22_R_at_-13": 19723,
+  "B_overflow_orbits": 0,
+  "G_overflow_orbits": 2,
+  "unfinished": 0,
+  "B_failed_reach100_failing_read_exposed": 0.8685567010309279,
+  "LLRLLRRRRLLRRRRLLRLLRRRRLLRLLR": {
+   "n_reach100": 1979,
+   "success": 1,
+   "return107_to_-9": 1648,
+   "letter_-9_R": 0
+  },
+  "LLRLLRRRRLLRRRRLLRLLRRRRLLRLRR": {
+   "n_reach100": 1021,
+   "success": 1,
+   "return107_to_-9": 987,
+   "letter_-9_R": 0
+  }
+ },
+ "condition_zero_overflow_and_unfinished": false,
+ "seed": 20261217,
+ "M": 1000000,
+ "n_candidates": 23662553,
+ "excluded_families": 4306358,
+ "families": 976508
+}
