@@ -2,7 +2,7 @@
 
 *Kenichi Osaki (ORCID 0009-0003-9256-7089)*
 
-*Version 1.0.0, 2026-12-XX. Every number is taken from the result files named in each section. The section numbers in brackets, such as [F§7], refer to the working notes `FINDINGS_2.md`, which hold the full tables. The measurements of §3, §§4.2–4.6, §§4.8–4.10 and §§5–8 were preregistered; §4.1 and §4.7 are exploratory, §§4.3, 4.5 and 4.9 contain exploratory and post-hoc paragraphs, so marked, and §4.6 combines an exact enumeration, an exploratory observation and a preregistered recomputation; §2.3 summarises the companion note. §3 and §4.1 restate results first reported in the companion note's public data package; the new measurements of this paper are those of §§4.2–8. Post-hoc analyses are labelled as such.*
+*Version 1.0.0, 2026-12-11. Every number is taken from the result files named in each section. The section numbers in brackets, such as [F§7], refer to the working notes `FINDINGS_2.md`, which hold the full tables. The measurements of §3, §§4.2–4.6, §§4.8–4.10 and §§5–8 were preregistered; §4.1 and §4.7 are exploratory, §§4.3, 4.5 and 4.9 contain exploratory and post-hoc paragraphs, so marked, and §4.6 combines an exact enumeration, an exploratory observation and a preregistered recomputation; §2.3 summarises the companion note. §3 and §4.1 restate results first reported in the companion note's public data package; the new measurements of this paper are those of §§4.2–8. Post-hoc analyses are labelled as such.*
 
 ## Abstract
 
