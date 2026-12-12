@@ -2,7 +2,7 @@
 
 Code, preregistrations, result files and figures for the paper
 *Capture is not arrival: the exit stage and debris statistics of Langton's ant* (K. Osaki, ORCID 0009-0003-9256-7089).
-DOI: to be added on publication (Zenodo; PDF and supplementary archive with the working notes).
+DOI: [10.5281/zenodo.25131742](https://doi.org/10.5281/zenodo.25131742) (version 1.0.0, 2026-12-13; PDF and supplementary archive with the working notes). All versions: [10.5281/zenodo.25131741](https://doi.org/10.5281/zenodo.25131741).
 
 This paper continues paper2 (`paper2/`, doi:10.5281/zenodo.25093213) and cites the note in `docs/NOTE.md`
 (doi:10.5281/zenodo.25009120). None of this proves the highway conjecture.
