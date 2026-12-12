@@ -1,0 +1,98 @@
+{
+ "code_check_vs_F29": [
+  true,
+  true,
+  true,
+  true
+ ],
+ "n": {
+  "orbits": 2000,
+  "captured": 2000,
+  "overflow": 0,
+  "target_runs": 231280,
+  "reached114": 41965,
+  "captures_among": 1888,
+  "not_captured": 40077,
+  "not_captured_without_break_found": 0
+ },
+ "break_class": {
+  "visited_before": 4883,
+  "untouched_initial_black": 35194,
+  "never_visited_white": 0
+ },
+ "visited_before": {
+  "own_highway_trail": 0,
+  "older": 4883,
+  "age_first_pct_10_50_90": [
+   248.0,
+   8544.0,
+   145926.40000000002
+  ],
+  "inside_box": 0.9981568707761622
+ },
+ "final_length_pct_10_50_90": [
+  151.0,
+  364.0,
+  1004.0
+ ],
+ "break_rel_pct_10_50_90": [
+  151.0,
+  364.0,
+  1004.0
+ ],
+ "break_before_illegal_all": true,
+ "break_distance_from_birth_pct_10_50_90": [
+  5.0,
+  10.0,
+  23.0
+ ],
+ "inside_box_share_all_breaks": 0.9997754322928363,
+ "by_A_birth": {
+  "0-2000": {
+   "reached114": 3072,
+   "captured": 50,
+   "not_captured": 3022,
+   "untouched_black": 2855,
+   "visited": 167,
+   "white_new": 0
+  },
+  "2000-8000": {
+   "reached114": 8104,
+   "captured": 129,
+   "not_captured": 7975,
+   "untouched_black": 7216,
+   "visited": 759,
+   "white_new": 0
+  },
+  "8000-16000": {
+   "reached114": 9033,
+   "captured": 261,
+   "not_captured": 8772,
+   "untouched_black": 7706,
+   "visited": 1066,
+   "white_new": 0
+  },
+  "16000-32000": {
+   "reached114": 13088,
+   "captured": 642,
+   "not_captured": 12446,
+   "untouched_black": 10774,
+   "visited": 1672,
+   "white_new": 0
+  },
+  "32000-1000000000": {
+   "reached114": 8668,
+   "captured": 806,
+   "not_captured": 7862,
+   "untouched_black": 6643,
+   "visited": 1219,
+   "white_new": 0
+  }
+ },
+ "born_outside_box": {
+  "n": 27,
+  "visited": 10,
+  "untouched_black": 17,
+  "white_new": 0
+ }
+}

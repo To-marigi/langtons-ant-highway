@@ -1,0 +1,73 @@
+{
+ "longest": {
+  "cells": [
+   103,
+   91,
+   70,
+   57,
+   6,
+   2
+  ],
+  "rank": 1477290965,
+  "T_census": 312897,
+  "T_recorder": 312897,
+  "lastv_final": 312904,
+  "lastv_minus_T": 7,
+  "target_runs": 69,
+  "runs21": 830,
+  "bbox_identity": true,
+  "over": {
+   "runs": 0,
+   "allruns": 0,
+   "iv": 0,
+   "fv": 0,
+   "edge": 0
+  },
+  "seconds": 0.7
+ },
+ "blank": {
+  "cells": [],
+  "rank": 0,
+  "T_census": 9978,
+  "T_recorder": 9978,
+  "lastv_final": 9984,
+  "lastv_minus_T": 6,
+  "target_runs": 4,
+  "runs21": 72,
+  "bbox_identity": true,
+  "over": {
+   "runs": 0,
+   "allruns": 0,
+   "iv": 0,
+   "fv": 0,
+   "edge": 0
+  },
+  "seconds": 0.1
+ },
+ "median": {
+  "cells": [
+   98,
+   96,
+   88,
+   84,
+   56,
+   16
+  ],
+  "rank": 1116171186,
+  "T_census": 2477,
+  "T_recorder": 2477,
+  "lastv_final": 2484,
+  "lastv_minus_T": 7,
+  "target_runs": 1,
+  "runs21": 19,
+  "bbox_identity": true,
+  "over": {
+   "runs": 0,
+   "allruns": 0,
+   "iv": 0,
+   "fv": 0,
+   "edge": 0
+  },
+  "seconds": 0.1
+ }
+}

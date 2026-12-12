@@ -1,0 +1,14 @@
+== sparse: detour runs (entrance 4, first mine 77 on never-visited white, reached 114, before capture): 1816; final length 165: 1600; most common other final lengths: [(126, 41), (139, 24), (135, 23), (120, 21), (136, 18)]
+   traced runs 1600 in 1020 orbits
+   break cell visited during the detour (steps 77..88): {False: 1600}
+   run steps at which the ant visits the break cell (pattern: runs): {(2, 66, 74, 166): 1600}
+   a main-path ant from step 77 on reads the same cell at step 166: {True: 1600}
+   steps in 77..165 at which that main-path ant visits the cell (pattern: runs): {(86,): 1600}
+   steps where the actual letters differ from the main path, 23..166 (pattern: runs): {(77, 81, 82, 83, 86, 87, 166): 1600}
+== k6s: detour runs (entrance 4, first mine 77 on never-visited white, reached 114, before capture): 11; final length 165: 11; most common other final lengths: []
+   traced runs 11 in 11 orbits
+   break cell visited during the detour (steps 77..88): {False: 11}
+   run steps at which the ant visits the break cell (pattern: runs): {(2, 66, 74, 166): 11}
+   a main-path ant from step 77 on reads the same cell at step 166: {True: 11}
+   steps in 77..165 at which that main-path ant visits the cell (pattern: runs): {(86,): 11}
+   steps where the actual letters differ from the main path, 23..166 (pattern: runs): {(77, 81, 82, 83, 86, 87, 166): 11}

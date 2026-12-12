@@ -1,0 +1,27 @@
+boards 582944; pooled band black shares [0.7879, 0.6211, 0.552, 0.5219, 0.504]
+  f: mean 0.5182, within-entrance sd (window) 0.0142, corr with log A (window) -0.234
+  f_comp: mean 0.5134, within-entrance sd (window) 0.0044, corr with log A (window) -0.752
+  f_exc: mean 0.0048, within-entrance sd (window) 0.0143, corr with log A (window) +0.004
+  y300: mean 0.0254, within-entrance sd (window) 0.0156, corr with log A (window) -0.534
+  corr(f_comp, f_exc) window -0.173; corr(f_comp, y300) +0.855
+
+success ~ f_comp + f_exc  (per within-entrance sd; [95% orbit bootstrap]); and the log A slope with these regressors
+  all, FE entrance: f_comp +0.0209 [+0.0187,+0.0229]; f_exc +0.0242 [+0.0218,+0.0263]; log A slope +0.0454 [+0.0358,+0.0561]
+  all, FE entrance x A bin: f_comp +0.0373 [+0.0339,+0.0410]; f_exc +0.0265 [+0.0240,+0.0286]
+  C only, FE entrance: f_comp +0.0005 [-0.0021,+0.0029]; f_exc +0.0243 [+0.0215,+0.0265]; log A slope -0.0139 [-0.0237,-0.0036]
+  all, FE entrance, + 21x21 share: f_comp -0.0145 [-0.0168,-0.0124]; f_exc +0.0198 [+0.0174,+0.0219]; log A slope -0.0324 [-0.0418,-0.0235]
+  C only, FE entrance, + 21x21 share: f_comp -0.0164 [-0.0188,-0.0141]; f_exc +0.0191 [+0.0164,+0.0212]; log A slope -0.0371 [-0.0467,-0.0270]
+
+success ~ y300 + f_exc  (per within-entrance sd; [95% orbit bootstrap]); and the log A slope with these regressors
+  all, FE entrance: y300 +0.0329 [+0.0306,+0.0352]; f_exc +0.0260 [+0.0236,+0.0281]; log A slope +0.0334 [+0.0266,+0.0416]
+  all, FE entrance x A bin: y300 +0.0409 [+0.0385,+0.0436]; f_exc +0.0270 [+0.0244,+0.0291]
+  C only, FE entrance: y300 +0.0111 [+0.0085,+0.0138]; f_exc +0.0259 [+0.0232,+0.0282]; log A slope +0.0166 [+0.0092,+0.0249]
+  all, FE entrance, + 21x21 share: y300 -0.0050 [-0.0071,-0.0022]; f_exc +0.0214 [+0.0190,+0.0235]; log A slope +0.0150 [+0.0082,+0.0220]
+  C only, FE entrance, + 21x21 share: y300 -0.0077 [-0.0101,-0.0044]; f_exc +0.0206 [+0.0179,+0.0227]; log A slope +0.0148 [+0.0077,+0.0235]
+
+success ~ f (reference)  (per within-entrance sd; [95% orbit bootstrap]); and the log A slope with these regressors
+  all, FE entrance: f +0.0260 [+0.0236,+0.0280]; log A slope -0.0106 [-0.0161,-0.0030]
+  all, FE entrance x A bin: f +0.0252 [+0.0227,+0.0272]
+  C only, FE entrance: f +0.0232 [+0.0205,+0.0254]; log A slope +0.0101 [+0.0030,+0.0175]
+  all, FE entrance, + 21x21 share: f +0.0171 [+0.0149,+0.0191]; log A slope +0.0306 [+0.0249,+0.0376]
+  C only, FE entrance, + 21x21 share: f +0.0161 [+0.0135,+0.0183]; log A slope +0.0348 [+0.0282,+0.0424]

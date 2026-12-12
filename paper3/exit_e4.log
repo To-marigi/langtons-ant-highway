@@ -1,0 +1,23 @@
+entrance 4: LRLLLLRRRRLRRLRRRRLLLLRLRRRRLR | required letter at s=77: L
+== s5: entrance-4 target runs 15379; no mine before s=77: 886; first mine at s=77: 425 (P = 0.480)
+   visited: 425 | reached 114 0, final length 165: 0, captured 0 | colour [0] | visits {2: 247, 4: 178} | first visit rel. to run start pct10/50/90 [-4728.8, -600.0, -215.99999999999955]
+   never visited (white): 0
+   untouched initial black: 0
+   cell position relative to the birth position (dx*100+dy): {-200: 105, -2: 131, 2: 99, 200: 90}
+   entrance-4 runs reaching 114: 268; with a mine at s=77 (decoy): 0; captured 263
+== k6s: entrance-4 target runs 4274; no mine before s=77: 212; first mine at s=77: 108 (P = 0.509)
+   visited: 96 | reached 114 1, final length 165: 1, captured 0 | colour [0] | visits {2: 39, 4: 56, 6: 1} | first visit rel. to run start pct10/50/90 [-4222.0, -708.0, -92.0]
+   never visited (white): 12 | reached 114 11, final length 165: 11, captured 0 | colour [0] | visits {0: 12}
+   untouched initial black: 0
+   cell position relative to the birth position (dx*100+dy): {-200: 27, -2: 27, 2: 22, 200: 32}
+   entrance-4 runs reaching 114: 74; with a mine at s=77 (decoy): 12; captured 62
+== sparse: entrance-4 target runs 13458; no mine before s=77: 2550; first mine at s=77: 2281 (P = 0.895)
+   visited: 216 | reached 114 0, final length 165: 0, captured 0 | colour [0] | visits {2: 52, 3: 1, 4: 162, 6: 1} | first visit rel. to run start pct10/50/90 [-73218.0, -1810.0, -144.0]
+   never visited (white): 2065 | reached 114 1816, final length 165: 1600, captured 0 | colour [0] | visits {0: 2065}
+   untouched initial black: 0
+   cell position relative to the birth position (dx*100+dy): {-200: 561, -2: 567, 2: 607, 200: 546}
+   entrance-4 runs reaching 114: 1935; with a mine at s=77 (decoy): 1816; captured 4
+== runs reaching 114 with a mine in 23..114 (decoys), by entrance and first-mine step
+   s5: 3 decoys; (entrance, s): (1,54):3; captured 0
+   k6s: 12 decoys; (entrance, s): (4,77):12; captured 0
+   sparse: 1817 decoys; (entrance, s): (4,77):1816, (3,56):1; captured 0

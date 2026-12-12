@@ -1,0 +1,62 @@
+reached 114: 41965, captured 1888 (length censored at 2000)
+all
+ length       at_risk  haz_black  haz_debris  surv
+ [ 114, 218)    41965   0.186      0.068     0.747
+ [ 218, 322)    31327   0.189      0.023     0.589
+ [ 322, 426)    24705   0.192      0.018     0.465
+ [ 426, 530)    19524   0.187      0.015     0.371
+ [ 530, 738)    15579   0.328      0.019     0.242
+ [ 738,1050)    10170   0.422      0.019     0.135
+ [1050,1466)     5685   0.459      0.014     0.071
+ [1466,2000)     2999   0.364      0.007     0.045
+A_birth [0,8000)
+ length       at_risk  haz_black  haz_debris  surv
+ [ 114, 218)    11176   0.186      0.058     0.757
+ [ 218, 322)     8455   0.199      0.012     0.597
+ [ 322, 426)     6675   0.199      0.009     0.473
+ [ 426, 530)     5282   0.196      0.009     0.376
+ [ 530, 738)     4199   0.357      0.010     0.238
+ [ 738,1050)     2662   0.473      0.009     0.123
+ [1050,1466)     1380   0.605      0.005     0.048
+ [1466,2000)      538   0.667      0.000     0.016
+A_birth [8000,32000)
+ length       at_risk  haz_black  haz_debris  surv
+ [ 114, 218)    22121   0.189      0.071     0.741
+ [ 218, 322)    16385   0.188      0.025     0.583
+ [ 322, 426)    12899   0.195      0.019     0.458
+ [ 426, 530)    10134   0.190      0.015     0.364
+ [ 530, 738)     8055   0.332      0.022     0.235
+ [ 738,1050)     5204   0.433      0.023     0.128
+ [1050,1466)     2832   0.461      0.016     0.067
+ [1466,2000)     1482   0.382      0.009     0.041
+A_birth [32000,1000000000)
+ length       at_risk  haz_black  haz_debris  surv
+ [ 114, 218)     8668   0.177      0.074     0.748
+ [ 218, 322)     6487   0.179      0.030     0.592
+ [ 322, 426)     5131   0.175      0.025     0.474
+ [ 426, 530)     4108   0.169      0.021     0.384
+ [ 530, 738)     3325   0.282      0.025     0.266
+ [ 738,1050)     2304   0.339      0.021     0.170
+ [1050,1466)     1473   0.318      0.018     0.113
+ [1466,2000)      979   0.170      0.007     0.093
+old-debris breaks: length pct 10/50/90 [152.0, 167.0, 573.0] share < 218 0.584 < 322 0.729 | displacement pct [1.0, 7.0, 15.0]
+initial-black breaks: length pct [151.0, 380.0, 1064.0] displacement pct [6.0, 11.0, 23.0]
+most common old-debris break lengths: [(165, 1600), (167, 180), (168, 90), (157, 86), (271, 86), (152, 74)]
+per entrance (sparse 401): reached 114 / captured / old-debris break / old-debris break at length 165
+  0 LLRLLRLRLLRRRRLLRLLRRRRLLRRRRL    525    30    47     0
+  1 LLRLLRRRRLLRLLRRRRLLRRRRLLRLRR  13859   583  1410     0
+  2 LLRLLRRRRLLRLRRRRLRLLLLRRRRLRR     66     4    12     0
+  3 LLRLRLLRRRRLLRLLRRRRLLRRRRLLRL     44     1     8     0
+  4 LRLLLLRRRRLRRLRRRRLLLLRLRRRRLR   1935     6  1645  1600
+  5 LRLLRLRLLRRRRLLRLLRRRRLLRRRRLL   7949   440   533     0
+  6 LRLRLLRRRRLLRLLRRRRLLRRRRLLRLR   4198   194   275     0
+  7 LRLRRRRLRLLLLRRRRLRRLRRRRLLLLR   1415    45   133     0
+  8 RLLRLLRLRLLRRRRLLRLLRRRRLLRRRR   1609    75    77     0
+  9 RLLRLLRRRRLLRLLRRRRLLRRRRLLRLR    294    12    27     0
+ 10 RLLRLRLLRRRRLLRLLRRRRLLRRRRLLR   2346   130   149     0
+ 11 RLRLLRRRRLLRLLRRRRLLRRRRLLRLRR   4538   210   341     0
+ 12 RLRRRRLRLLLLRRRRLRRLRRRRLLLLRL   1155    67    94     0
+ 13 RRLLRLLRRRRLLRLLRRRRLLRRRRLLRL    408    17    31     0
+ 14 RRLLRLLRRRRLLRRRRLLRLLRRRRLLRL   1624    74   101     0
+entrance 4 at 165: displacement [1.0, 1.0, 1.0] age since last read [92.0, 92.0, 92.0] age since first visit [248.0, 248.0, 372.40000000000055]
+5x5 s5 (explore_frontier): reached 114 199800, broke after 114 440; entrance 4: 5 of 268

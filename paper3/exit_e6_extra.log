@@ -1,0 +1,14 @@
+== s5: 200000 orbits
+   Z_520 not captured (or stand-in broke later) by A_birth: 0-1000: 0/163951; 1000-2000: 1/27231; 2000-4000: 5/7639; 4000-8000: 0/540; 8000-16000: 1/6
+== k6s: 50001 orbits
+   Z_520 not captured (or stand-in broke later) by A_birth: 0-1000: 0/39677; 1000-2000: 0/7884; 2000-4000: 1/2109; 4000-8000: 0/134; 8000-16000: 0/2
+== sparse: 2000 orbits
+sparse: stand-in capture broke later in 548 orbits; capture rows found 501 (rest: capture run not a target run); break length pct 0/50/100 [2001.0, 2331.0, 4190.0]; class (0 visited, 1 untouched black, 2 white) {0: 5, 1: 496}
+   Z_520 not captured (or stand-in broke later) by A_birth: 0-1000: 461/461; 1000-2000: 477/479; 2000-4000: 876/877; 4000-8000: 1543/1552; 8000-16000: 2520/2650; 16000-1000000000: 5285/6530
+== n5long: 6760 orbits
+   Z_520 not captured (or stand-in broke later) by A_birth: 1000-2000: 3/3; 2000-4000: 34/34; 4000-8000: 83/6205; 8000-16000: 5/617
+== k6long: 27938 orbits
+k6long: stand-in capture broke later in 11 orbits; capture rows found 11 (rest: capture run not a target run); break length pct 0/50/100 [2032.0, 2238.0, 3278.0]; class (0 visited, 1 untouched black, 2 white) {0: 11}
+   Z_520 not captured (or stand-in broke later) by A_birth: 1000-2000: 6/6; 2000-4000: 83/83; 4000-8000: 660/1515; 8000-16000: 446/27367; 16000-1000000000: 0/5
+k6long: Z_520 failed runs 1195 in 1159 of 27938 orbits; final length pct 10/50/90 [678.0, 827.0, 1304.0]; break class {0: 1195}; entrances {0: 13, 1: 541, 2: 8, 3: 3, 4: 4, 5: 189, 6: 92, 7: 37, 8: 14, 9: 7, 10: 71, 11: 152, 12: 28, 13: 6, 14: 30}
+n5long: Z_520 failed runs 125 in 124 of 6760 orbits; final length pct 10/50/90 [687.0, 766.0, 1200.0]; break class {0: 125}; entrances {0: 3, 1: 75, 4: 2, 5: 19, 6: 5, 7: 5, 9: 2, 10: 4, 11: 6, 12: 2, 14: 2}

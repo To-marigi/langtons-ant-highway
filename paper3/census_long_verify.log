@@ -1,0 +1,19 @@
+total: equal
+certified: equal
+edge: equal
+cap: equal
+max_transient: equal
+argmax_rank: equal
+log2_hist: equal
+sample_every: equal
+n_long 27938 listed 27938 unique 27938 expected (hist 2^17 + 2^18) 27938; T>=2^17 all: True; 2^18 count 27
+  cpu 3277439001 140910 140910
+  cpu 301073925 142155 142155
+  cpu 69792986 135976 135976
+  cpu 2009169917 137690 137690
+  cpu 1224955935 156368 156368
+  cpu 1077381542 136119 136119
+  cpu 162692935 150365 150365
+  cpu 2470596454 131403 131403
+  cpu 1477290965 312897 312897
+CPU mismatches: 0

@@ -1,0 +1,683 @@
+{
+ "s5": {
+  "orbits": 200000,
+  "status": {
+   "1": 200000
+  },
+  "overflow": 0,
+  "bbox_fail": 0,
+  "E1": {
+   "lcap_runs_per_orbit": {
+    "1": 200000
+   },
+   "inline_T_mismatch": 0,
+   "capture_start_minus_T": {
+    "-33": 1,
+    "-19": 1,
+    "-18": 9,
+    "-17": 3,
+    "-11": 3,
+    "-10": 9583,
+    "-9": 17,
+    "-8": 506,
+    "-1": 1,
+    "4": 1,
+    "5": 1629,
+    "6": 1694,
+    "7": 80858,
+    "8": 105694
+   },
+   "offset_outside_5x5_set": 106206,
+   "capture_is_target_run": 199360
+  },
+  "E2": {
+   "target_runs": 582944,
+   "reached114": 199800,
+   "captured": 199360,
+   "not_captured": 440,
+   "not_captured_per_target_run": 0.0007547894823516496,
+   "not_captured_per_114": 0.0022022022022022024,
+   "break_class": {
+    "visited": 440,
+    "untouched_initial_black": 0,
+    "never_visited_white": 0,
+    "no_break_found": 0
+   },
+   "break_length_pct_10_50_90": [
+    150.40000000000003,
+    168.0,
+    375.0
+   ],
+   "break_displacement_pct_10_50_90": [
+    6.0,
+    8.0,
+    12.0
+   ],
+   "break_length_top": [
+    [
+     167,
+     76
+    ],
+    [
+     271,
+     35
+    ],
+    [
+     160,
+     26
+    ],
+    [
+     168,
+     24
+    ],
+    [
+     158,
+     19
+    ],
+    [
+     185,
+     17
+    ]
+   ],
+   "by_entrance_not_captured": {
+    "0": 5,
+    "1": 278,
+    "2": 3,
+    "3": 2,
+    "4": 5,
+    "5": 34,
+    "6": 32,
+    "7": 6,
+    "8": 3,
+    "9": 6,
+    "10": 12,
+    "11": 24,
+    "12": 10,
+    "13": 3,
+    "14": 17
+   },
+   "by_A_birth": {
+    "0-1000": {
+     "reached114": 164045,
+     "not_captured": 94,
+     "share": 0.0005730135023926362,
+     "visited": 94,
+     "untouched_black": 0
+    },
+    "1000-2000": {
+     "reached114": 27417,
+     "not_captured": 187,
+     "share": 0.006820585767954189,
+     "visited": 187,
+     "untouched_black": 0
+    },
+    "2000-4000": {
+     "reached114": 7778,
+     "not_captured": 144,
+     "share": 0.01851375674980715,
+     "visited": 144,
+     "untouched_black": 0
+    },
+    "4000-8000": {
+     "reached114": 554,
+     "not_captured": 14,
+     "share": 0.02527075812274368,
+     "visited": 14,
+     "untouched_black": 0
+    },
+    "8000-16000": {
+     "reached114": 6,
+     "not_captured": 1,
+     "share": 0.16666666666666666,
+     "visited": 1,
+     "untouched_black": 0
+    }
+   }
+  },
+  "E3": {
+   "K=0": {
+    "Z": 199797,
+    "Z_not_captured": 437,
+    "notZ_captured": 0,
+    "Z_not_captured_by_class": {
+     "visited": 437,
+     "untouched_black": 0
+    },
+    "Z_failed_before_114": 0
+   },
+   "K=104": {
+    "Z": 199522,
+    "Z_not_captured": 162,
+    "notZ_captured": 0,
+    "Z_not_captured_by_class": {
+     "visited": 162,
+     "untouched_black": 0
+    },
+    "Z_failed_before_114": 0
+   },
+   "K=208": {
+    "Z": 199426,
+    "Z_not_captured": 66,
+    "notZ_captured": 0,
+    "Z_not_captured_by_class": {
+     "visited": 66,
+     "untouched_black": 0
+    },
+    "Z_failed_before_114": 0
+   },
+   "K=312": {
+    "Z": 199385,
+    "Z_not_captured": 25,
+    "notZ_captured": 0,
+    "Z_not_captured_by_class": {
+     "visited": 25,
+     "untouched_black": 0
+    },
+    "Z_failed_before_114": 0
+   },
+   "K=416": {
+    "Z": 199372,
+    "Z_not_captured": 12,
+    "notZ_captured": 0,
+    "Z_not_captured_by_class": {
+     "visited": 12,
+     "untouched_black": 0
+    },
+    "Z_failed_before_114": 0
+   },
+   "K=520": {
+    "Z": 199367,
+    "Z_not_captured": 7,
+    "notZ_captured": 0,
+    "Z_not_captured_by_class": {
+     "visited": 7,
+     "untouched_black": 0
+    },
+    "Z_failed_before_114": 0
+   },
+   "not_captured_first_K_with_a_mine": {
+    "none": 7,
+    "0": 3,
+    "104": 275,
+    "208": 96,
+    "312": 41,
+    "416": 13,
+    "520": 5
+   },
+   "predicted_by_K520_visited": 0.9840909090909091,
+   "predicted_by_K520_untouched_black": null,
+   "first_ext_mine_at_break_step": 379,
+   "first_ext_mine_before_break_or_at": 433
+  }
+ },
+ "k6s": {
+  "orbits": 50001,
+  "status": {
+   "1": 50001
+  },
+  "overflow": 0,
+  "bbox_fail": 0,
+  "E1": {
+   "lcap_runs_per_orbit": {
+    "1": 50001
+   },
+   "inline_T_mismatch": 0,
+   "capture_start_minus_T": {
+    "-33": 1,
+    "-24": 1,
+    "-19": 1,
+    "-18": 1,
+    "-17": 3,
+    "-11": 2,
+    "-10": 2203,
+    "-9": 4,
+    "-8": 116,
+    "5": 436,
+    "6": 398,
+    "7": 19032,
+    "8": 27803
+   },
+   "offset_outside_5x5_set": 27925,
+   "capture_is_target_run": 49805
+  },
+  "E2": {
+   "target_runs": 149845,
+   "reached114": 49943,
+   "captured": 49805,
+   "not_captured": 138,
+   "not_captured_per_target_run": 0.000920951650038373,
+   "not_captured_per_114": 0.002763149990989728,
+   "break_class": {
+    "visited": 133,
+    "untouched_initial_black": 5,
+    "never_visited_white": 0,
+    "no_break_found": 0
+   },
+   "break_length_pct_10_50_90": [
+    141.7,
+    167.0,
+    368.0
+   ],
+   "break_displacement_pct_10_50_90": [
+    3.700000000000001,
+    8.0,
+    11.0
+   ],
+   "break_length_top": [
+    [
+     167,
+     22
+    ],
+    [
+     165,
+     12
+    ],
+    [
+     271,
+     10
+    ],
+    [
+     160,
+     9
+    ],
+    [
+     168,
+     7
+    ],
+    [
+     185,
+     6
+    ]
+   ],
+   "by_entrance_not_captured": {
+    "1": 73,
+    "4": 12,
+    "5": 9,
+    "6": 10,
+    "7": 6,
+    "9": 5,
+    "10": 5,
+    "11": 10,
+    "12": 4,
+    "14": 4
+   },
+   "by_A_birth": {
+    "0-1000": {
+     "reached114": 39721,
+     "not_captured": 44,
+     "share": 0.0011077263915812794,
+     "visited": 39,
+     "untouched_black": 5
+    },
+    "1000-2000": {
+     "reached114": 7938,
+     "not_captured": 54,
+     "share": 0.006802721088435374,
+     "visited": 54,
+     "untouched_black": 0
+    },
+    "2000-4000": {
+     "reached114": 2141,
+     "not_captured": 33,
+     "share": 0.015413358243811303,
+     "visited": 33,
+     "untouched_black": 0
+    },
+    "4000-8000": {
+     "reached114": 141,
+     "not_captured": 7,
+     "share": 0.04964539007092199,
+     "visited": 7,
+     "untouched_black": 0
+    },
+    "8000-16000": {
+     "reached114": 2,
+     "not_captured": 0,
+     "share": 0.0,
+     "visited": 0,
+     "untouched_black": 0
+    }
+   }
+  },
+  "E3": {
+   "K=0": {
+    "Z": 49931,
+    "Z_not_captured": 126,
+    "notZ_captured": 0,
+    "Z_not_captured_by_class": {
+     "visited": 121,
+     "untouched_black": 5
+    },
+    "Z_failed_before_114": 0
+   },
+   "K=104": {
+    "Z": 49852,
+    "Z_not_captured": 47,
+    "notZ_captured": 0,
+    "Z_not_captured_by_class": {
+     "visited": 47,
+     "untouched_black": 0
+    },
+    "Z_failed_before_114": 0
+   },
+   "K=208": {
+    "Z": 49824,
+    "Z_not_captured": 19,
+    "notZ_captured": 0,
+    "Z_not_captured_by_class": {
+     "visited": 19,
+     "untouched_black": 0
+    },
+    "Z_failed_before_114": 0
+   },
+   "K=312": {
+    "Z": 49815,
+    "Z_not_captured": 10,
+    "notZ_captured": 0,
+    "Z_not_captured_by_class": {
+     "visited": 10,
+     "untouched_black": 0
+    },
+    "Z_failed_before_114": 0
+   },
+   "K=416": {
+    "Z": 49808,
+    "Z_not_captured": 3,
+    "notZ_captured": 0,
+    "Z_not_captured_by_class": {
+     "visited": 3,
+     "untouched_black": 0
+    },
+    "Z_failed_before_114": 0
+   },
+   "K=520": {
+    "Z": 49806,
+    "Z_not_captured": 1,
+    "notZ_captured": 0,
+    "Z_not_captured_by_class": {
+     "visited": 1,
+     "untouched_black": 0
+    },
+    "Z_failed_before_114": 0
+   },
+   "not_captured_first_K_with_a_mine": {
+    "none": 1,
+    "0": 12,
+    "104": 79,
+    "208": 28,
+    "312": 9,
+    "416": 7,
+    "520": 2
+   },
+   "predicted_by_K520_visited": 0.9924812030075187,
+   "predicted_by_K520_untouched_black": 1.0,
+   "first_ext_mine_at_break_step": 102,
+   "first_ext_mine_before_break_or_at": 137
+  }
+ },
+ "sparse": {
+  "orbits": 2000,
+  "status": {
+   "1": 2000
+  },
+  "overflow": 0,
+  "bbox_fail": 0,
+  "E1": {
+   "lcap_runs_per_orbit": {
+    "1": 2000
+   },
+   "capture_start_minus_T": {
+    "-4098": 241,
+    "-4097": 121,
+    "-4096": 71,
+    "-4095": 37,
+    "-4094": 12,
+    "-4093": 11,
+    "-4092": 8,
+    "-4091": 4,
+    "-4089": 2,
+    "-4085": 1,
+    "-4084": 2,
+    "-4083": 1,
+    "-4082": 1,
+    "-4076": 1,
+    "-4066": 1,
+    "-4065": 1,
+    "-4049": 1,
+    "-4038": 1,
+    "-4012": 1,
+    "-4010": 1,
+    "-4006": 1,
+    "-3918": 1,
+    "-3896": 1,
+    "-3893": 1,
+    "-3784": 1,
+    "-3776": 1,
+    "-3758": 1,
+    "-3706": 1,
+    "-3687": 1,
+    "-3682": 1,
+    "-3556": 1,
+    "-3440": 1,
+    "-3435": 1,
+    "-3427": 1,
+    "-3424": 1,
+    "-3422": 1,
+    "-3368": 1,
+    "-3291": 1,
+    "-3289": 1,
+    "-3275": 1,
+    "-3243": 1,
+    "-3219": 1,
+    "-2803": 1,
+    "-2710": 1,
+    "-2704": 1,
+    "-2532": 1,
+    "-2513": 1,
+    "-2510": 1,
+    "-2302": 1,
+    "-10": 60,
+    "-8": 4,
+    "5": 15,
+    "6": 7,
+    "7": 413,
+    "8": 953
+   },
+   "offset_outside_5x5_set": 1505,
+   "capture_is_target_run": 1385
+  },
+  "E2": {
+   "target_runs": 231280,
+   "reached114": 41965,
+   "captured": 1387,
+   "not_captured": 40578,
+   "not_captured_per_target_run": 0.17544967139398132,
+   "not_captured_per_114": 0.9669486476825926,
+   "break_class": {
+    "visited": 4888,
+    "untouched_initial_black": 35690,
+    "never_visited_white": 0,
+    "no_break_found": 0
+   },
+   "break_length_pct_10_50_90": [
+    151.0,
+    365.0,
+    1068.0
+   ],
+   "break_displacement_pct_10_50_90": [
+    5.0,
+    10.0,
+    23.0
+   ],
+   "break_length_top": [
+    [
+     165,
+     1601
+    ],
+    [
+     125,
+     463
+    ],
+    [
+     158,
+     400
+    ],
+    [
+     128,
+     360
+    ],
+    [
+     167,
+     358
+    ],
+    [
+     229,
+     354
+    ]
+   ],
+   "by_entrance_not_captured": {
+    "0": 501,
+    "1": 13446,
+    "2": 64,
+    "3": 44,
+    "4": 1931,
+    "5": 7603,
+    "6": 4057,
+    "7": 1384,
+    "8": 1559,
+    "9": 289,
+    "10": 2244,
+    "11": 4394,
+    "12": 1105,
+    "13": 393,
+    "14": 1564
+   },
+   "by_A_birth": {
+    "0-1000": {
+     "reached114": 1538,
+     "not_captured": 1538,
+     "share": 1.0,
+     "visited": 63,
+     "untouched_black": 1475
+    },
+    "1000-2000": {
+     "reached114": 1534,
+     "not_captured": 1532,
+     "share": 0.9986962190352021,
+     "visited": 104,
+     "untouched_black": 1428
+    },
+    "2000-4000": {
+     "reached114": 2954,
+     "not_captured": 2953,
+     "share": 0.9996614759647935,
+     "visited": 254,
+     "untouched_black": 2699
+    },
+    "4000-8000": {
+     "reached114": 5150,
+     "not_captured": 5141,
+     "share": 0.998252427184466,
+     "visited": 505,
+     "untouched_black": 4636
+    },
+    "8000-16000": {
+     "reached114": 9033,
+     "not_captured": 8903,
+     "share": 0.9856083250304439,
+     "visited": 1066,
+     "untouched_black": 7837
+    },
+    "16000-32000": {
+     "reached114": 13088,
+     "not_captured": 12586,
+     "share": 0.9616442542787286,
+     "visited": 1674,
+     "untouched_black": 10912
+    },
+    "32000-1000000000": {
+     "reached114": 8668,
+     "not_captured": 7925,
+     "share": 0.9142824180895247,
+     "visited": 1222,
+     "untouched_black": 6703
+    }
+   }
+  },
+  "E3": {
+   "K=0": {
+    "Z": 40148,
+    "Z_not_captured": 38761,
+    "notZ_captured": 0,
+    "Z_not_captured_by_class": {
+     "visited": 3261,
+     "untouched_black": 35500
+    },
+    "Z_failed_before_114": 0
+   },
+   "K=104": {
+    "Z": 31327,
+    "Z_not_captured": 29940,
+    "notZ_captured": 0,
+    "Z_not_captured_by_class": {
+     "visited": 2035,
+     "untouched_black": 27905
+    },
+    "Z_failed_before_114": 0
+   },
+   "K=208": {
+    "Z": 24705,
+    "Z_not_captured": 23318,
+    "notZ_captured": 0,
+    "Z_not_captured_by_class": {
+     "visited": 1326,
+     "untouched_black": 21992
+    },
+    "Z_failed_before_114": 0
+   },
+   "K=312": {
+    "Z": 19524,
+    "Z_not_captured": 18137,
+    "notZ_captured": 0,
+    "Z_not_captured_by_class": {
+     "visited": 888,
+     "untouched_black": 17249
+    },
+    "Z_failed_before_114": 0
+   },
+   "K=416": {
+    "Z": 15579,
+    "Z_not_captured": 14192,
+    "notZ_captured": 0,
+    "Z_not_captured_by_class": {
+     "visited": 596,
+     "untouched_black": 13596
+    },
+    "Z_failed_before_114": 0
+   },
+   "K=520": {
+    "Z": 12549,
+    "Z_not_captured": 11162,
+    "notZ_captured": 0,
+    "Z_not_captured_by_class": {
+     "visited": 414,
+     "untouched_black": 10748
+    },
+    "Z_failed_before_114": 0
+   },
+   "not_captured_first_K_with_a_mine": {
+    "none": 11162,
+    "0": 1817,
+    "104": 8821,
+    "208": 6622,
+    "312": 5181,
+    "416": 3945,
+    "520": 3030
+   },
+   "predicted_by_K520_visited": 0.9153027823240589,
+   "predicted_by_K520_untouched_black": 0.6988512188288036,
+   "first_ext_mine_at_break_step": 25001,
+   "first_ext_mine_before_break_or_at": 29416
+  }
+ }
+}

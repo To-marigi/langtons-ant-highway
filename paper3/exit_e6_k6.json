@@ -1,0 +1,144 @@
+{
+ "long": {
+  "orbits": 27938,
+  "T_min": 131072,
+  "T_max": 312897,
+  "inline_T_mismatch": 10,
+  "status": {
+   "1": 27938
+  },
+  "lcap_run_broke_later": 11,
+  "overflow": 0
+ },
+ "baseline": {
+  "population": "k6s",
+  "orbits": 50001
+ },
+ "failed_attempts_by_A": {
+  "long": {
+   "0-1000": {
+    "failed": 61009,
+    "exit_fail": 35,
+    "exit_share": 0.0005736858496287433,
+    "C_share": 0.8655280368470226,
+    "outward": 0.9186513465226442,
+    "mines_median": 6.0,
+    "failed_runs_per_1000_new": 2.1837282554227215
+   },
+   "1000-2000": {
+    "failed": 72725,
+    "exit_fail": 346,
+    "exit_share": 0.004757648676521141,
+    "C_share": 0.761141285665177,
+    "outward": 0.8224269508422138,
+    "mines_median": 8.0,
+    "failed_runs_per_1000_new": 2.603085403393228
+   },
+   "2000-4000": {
+    "failed": 160339,
+    "exit_fail": 1617,
+    "exit_share": 0.010084882654874984,
+    "C_share": 0.6872314284110541,
+    "outward": 0.7630832174330637,
+    "mines_median": 8.0,
+    "failed_runs_per_1000_new": 2.8695504331018684
+   },
+   "4000-8000": {
+    "failed": 364946,
+    "exit_fail": 5555,
+    "exit_share": 0.015221430019783749,
+    "C_share": 0.6093065823436892,
+    "outward": 0.7141522307409863,
+    "mines_median": 9.0,
+    "failed_runs_per_1000_new": 3.2717347252174855
+   },
+   "8000-16000": {
+    "failed": 166833,
+    "exit_fail": 2835,
+    "exit_share": 0.016993040945136755,
+    "C_share": 0.6146325966685248,
+    "outward": 0.7154040267812722,
+    "mines_median": 9.0,
+    "failed_runs_per_1000_new": 3.8457462783916627
+   },
+   "16000-1000000000": {
+    "failed": 20,
+    "exit_fail": 0,
+    "exit_share": 0.0,
+    "C_share": 0.75,
+    "outward": 0.8,
+    "mines_median": 3.5,
+    "failed_runs_per_1000_new": 9.474182851729038
+   }
+  },
+  "baseline": {
+   "0-1000": {
+    "failed": 75924,
+    "exit_fail": 44,
+    "exit_share": 0.000579526895316369,
+    "C_share": 0.9218955797903167,
+    "outward": 0.9553632579948369,
+    "mines_median": 4.0,
+    "failed_runs_per_1000_new": 2.836372528937825
+   },
+   "1000-2000": {
+    "failed": 18237,
+    "exit_fail": 54,
+    "exit_share": 0.0029610133245599607,
+    "C_share": 0.8360475955475133,
+    "outward": 0.8694412458189396,
+    "mines_median": 5.0,
+    "failed_runs_per_1000_new": 3.4716161070651967
+   },
+   "2000-4000": {
+    "failed": 5366,
+    "exit_fail": 33,
+    "exit_share": 0.006149832277301528,
+    "C_share": 0.7808423406634365,
+    "outward": 0.8242638837122624,
+    "mines_median": 6.0,
+    "failed_runs_per_1000_new": 3.5698699252762225
+   },
+   "4000-8000": {
+    "failed": 507,
+    "exit_fail": 7,
+    "exit_share": 0.013806706114398421,
+    "C_share": 0.6804733727810651,
+    "outward": 0.7514792899408284,
+    "mines_median": 8.0,
+    "failed_runs_per_1000_new": 3.9385370704120315
+   },
+   "8000-16000": {
+    "failed": 6,
+    "exit_fail": 0,
+    "exit_share": 0.0,
+    "C_share": 0.8333333333333334,
+    "outward": 0.8333333333333334,
+    "mines_median": 8.5,
+    "failed_runs_per_1000_new": 2.6797677534613666
+   }
+  }
+ },
+ "A_vs_T": {
+  "fit_a": 0.31479139879510204,
+  "fit_b": 0.7461991219948143,
+  "baseline_resid_pct_10_50_90": [
+   -0.10425454019674696,
+   0.0011023067091033845,
+   0.1039080025396264
+  ],
+  "long_resid_pct_10_50_90": [
+   -0.12913867067116697,
+   -0.0389306416495101,
+   0.052102501209030545
+  ],
+  "long_A_over_fit_median": 0.9618174169024788
+ },
+ "long_orbit_totals": {
+  "target_runs": 853653,
+  "reached114": 38169,
+  "exit_failures": 10388,
+  "exit_fail_per_target_run": 0.012168878923871878,
+  "decoys": 2
+ }
+}

@@ -1,0 +1,21 @@
+(a) runs in orbits 0..49,999: new 145199, F§24 145199, identical True
+(b) window: success C 0.3394 (F§26 0.341), not C 0.0006 (F§26 0.0004); C share by A_birth bin: 1000-1500 0.890, 1500-2000 0.871, 2000-3000 0.842, 3000-6000 0.814 (F§26 0.889, 0.867, 0.845, 0.814; F§26 used another seed)
+
+(c) success on the board black share (coefficient per unit share) [95% orbit bootstrap]
+  FE entrance, window (as in the draft): +1.832 [+1.664,+1.973]  (runs 120731)
+  FE entrance x A bin (8 bins), window: +1.776 [+1.601,+1.917]  (runs 120731)
+  C runs only, FE entrance, window: +1.634 [+1.445,+1.786]  (runs 105190)
+  C runs only, FE entrance x A bin, window: +1.698 [+1.502,+1.856]  (runs 105190)
+  FE entrance, window, with 21x21 share: +1.205 [+1.047,+1.345]  (runs 120731)
+  C runs only, FE entrance, window, with 21x21 share: +1.132 [+0.948,+1.287]  (runs 105190)
+    success on log A_birth: alone / with black share
+  FE entrance, window: -0.0271 [-0.0328,-0.0198] / -0.0106 [-0.0161,-0.0030]
+  C runs only, FE entrance, window: -0.0061 [-0.0125,+0.0013] / +0.0101 [+0.0030,+0.0175]
+  FE entrance, window, with 21x21 share: +0.0180 [+0.0123,+0.0252] / +0.0306 [+0.0249,+0.0376]
+
+(d) checklist colour phi, both cells external AND visited, mean over (entrance, s) with >= 200 pairs; same pass = |age difference| <= 200 (= difference of last-visit times)
+  lag 1: same +0.130 (212 cells); diff -0.009 (97 cells); all +0.106 (217 cells)
+  lag 2: same -0.027 (100 cells); diff -0.007 (70 cells); all -0.031 (107 cells)
+  lag 3: same +0.149 (75 cells); diff -0.046 (58 cells); all +0.101 (86 cells)
+  lag 4: same +0.037 (92 cells); diff +0.014 (83 cells); all +0.035 (105 cells)
+  lag 5: same +0.024 (128 cells); diff +0.022 (96 cells); all +0.028 (143 cells)
