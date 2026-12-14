@@ -2,7 +2,7 @@
 
 Code, preregistrations, result reports and result files for the paper
 *Gaps before the highway: a bound for one black cell and the limits of episode-based targets in Langton's ant* (K. Osaki, ORCID 0009-0003-9256-7089).
-DOI: to be added after publication on Zenodo (version 1.0.0; PDF and supplementary archive with the working notes).
+DOI: [10.5281/zenodo.25191878](https://doi.org/10.5281/zenodo.25191878) (version 1.0.0, 2026-12-14; PDF and supplementary archive with the working notes). All versions: [10.5281/zenodo.25191877](https://doi.org/10.5281/zenodo.25191877).
 
 This paper continues paper3 (`paper3/`, doi:10.5281/zenodo.25131742) and paper2 (`paper2/`, doi:10.5281/zenodo.25093213), and corrects two statements of the note in `docs/NOTE.md` (doi:10.5281/zenodo.25009120; see Section 3 of the paper). None of this proves the highway conjecture.
 
