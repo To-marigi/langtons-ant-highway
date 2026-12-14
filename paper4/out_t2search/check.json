@@ -1,0 +1,73 @@
+{
+ "map_M": {
+  "first_reads": true,
+  "read_(-2,0)_white_t60": true,
+  "t182": true,
+  "drift104": true
+ },
+ "anchors": true,
+ "blank": {
+  "lastv": 9984,
+  "V": 4542
+ },
+ "KX_B": [
+  20
+ ],
+ "naive": {
+  "configs": 20,
+  "mismatch": 0,
+  "statuses": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ "naive_tmax3000": {
+  "configs": 20,
+  "mismatch": 0,
+  "statuses": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1
+  ]
+ },
+ "t1search": {
+  "configs": 20,
+  "mismatch": 0
+ },
+ "sigma_bound_violations": 0
+}

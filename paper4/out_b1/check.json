@@ -1,0 +1,71 @@
+{
+ "blank": {
+  "st": 1,
+  "tc": 10136,
+  "gmax": 61,
+  "V": 4542
+ },
+ "blank_cont": {
+  "st": 1,
+  "tc": 10136,
+  "tend": 211661,
+  "viol": 0
+ },
+ "first_periodic": true,
+ "transient_box": [
+  -19,
+  29,
+  -22,
+  22
+ ],
+ "pos_at_60000": [
+  -975,
+  957
+ ],
+ "neg_test": {
+  "inband": [
+   false,
+   false
+  ],
+  "outside": [
+   true,
+   true
+  ],
+  "cells": [
+   [
+    -83,
+    55
+   ],
+   [
+    -77,
+    61
+   ]
+  ]
+ },
+ "naive": "20/20",
+ "route6": {
+  "64": {
+   "cert": 144,
+   "route6_confirmed": 144,
+   "V_equal": 144,
+   "Gmax_equal": 144,
+   "Gmax_max": 100
+  },
+  "128": {
+   "cert": 144,
+   "route6_confirmed": 144,
+   "V_equal": 144,
+   "Gmax_equal": 144,
+   "Gmax_max": 100
+  }
+ },
+ "win35": {
+  "ev_V": [
+   4542,
+   27031,
+   4237
+  ],
+  "leg_V": 0,
+  "V": 35810
+ }
+}

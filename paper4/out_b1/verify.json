@@ -1,0 +1,66 @@
+{
+ "cont": {
+  "n": 4232,
+  "cert": 4232,
+  "viol_nonzero": 0,
+  "viol_max": 0,
+  "tend_min": 202514,
+  "dir_counts": {
+   "0": 1804,
+   "1": 1323,
+   "2": 256,
+   "3": 849
+  }
+ },
+ "neg_dir": {
+  "0": {
+   "q": null,
+   "dir": [
+    -2,
+    2
+   ],
+   "inband": false,
+   "outside": true
+  },
+  "1": {
+   "q": [
+    1,
+    0
+   ],
+   "dir": [
+    -2,
+    -2
+   ],
+   "inband": false,
+   "outside": true
+  },
+  "2": {
+   "q": [
+    -2,
+    0
+   ],
+   "dir": [
+    2,
+    -2
+   ],
+   "inband": false,
+   "outside": true
+  },
+  "3": {
+   "q": [
+    0,
+    0
+   ],
+   "dir": [
+    2,
+    2
+   ],
+   "inband": false,
+   "outside": true
+  }
+ },
+ "bigj": {
+  "n": 66,
+  "ok": 66
+ }
+}

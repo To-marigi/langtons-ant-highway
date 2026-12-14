@@ -1,0 +1,140 @@
+{
+ "map_M": {
+  "first_reads": true,
+  "read_(-2,0)_white_t60": true,
+  "t182": true,
+  "drift104": true
+ },
+ "anchors": true,
+ "blank": {
+  "lastv": 9984,
+  "V": 4542
+ },
+ "KX_B": [
+  20
+ ],
+ "naive": {
+  "configs": 20,
+  "mismatch": 0,
+  "statuses": [
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2
+  ]
+ },
+ "naive_tmax3000": {
+  "configs": 20,
+  "mismatch": 0,
+  "statuses": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "t1search": {
+  "configs": 20,
+  "mismatch": 0
+ },
+ "KX_diag": [
+  {
+   "n": 20,
+   "status": 2,
+   "V": 532,
+   "lastv_minus_e": 782,
+   "G_max": 25,
+   "Σ": 380
+  },
+  {
+   "n": 40,
+   "status": 2,
+   "V": 532,
+   "lastv_minus_e": 782,
+   "G_max": 25,
+   "Σ": 380
+  }
+ ],
+ "halfplane": {
+  "blank_status": 2,
+  "p_e": [
+   -1849,
+   1822
+  ],
+  "s": [
+   -1,
+   1
+  ],
+  "rows": [
+   {
+    "dq": -64,
+    "q": [
+     -1785,
+     1822
+    ],
+    "status": 2,
+    "front": -64,
+    "unread": 1,
+    "same_tend_as_blank": true,
+    "naive_equal": true
+   },
+   {
+    "dq": -63,
+    "q": [
+     -1786,
+     1822
+    ],
+    "status": -1,
+    "front": -63,
+    "unread": 1,
+    "same_tend_as_blank": true,
+    "naive_equal": true
+   },
+   {
+    "dq": -40,
+    "q": [
+     -1799,
+     1832
+    ],
+    "status": -1,
+    "front": -40,
+    "unread": 1,
+    "same_tend_as_blank": true,
+    "naive_equal": true
+   }
+  ]
+ },
+ "sigma_bound_violations": 0
+}

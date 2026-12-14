@@ -1,0 +1,114 @@
+Q0 chunk 0: 9s edge 0 tmax 0 mismatch 0 max r 145 max g25 175
+Q0 chunk 1: 7s edge 0 tmax 0 mismatch 0 max r 152 max g25 212
+Q0 chunk 2: 7s edge 0 tmax 0 mismatch 0 max r 143 max g25 205
+Q0 chunk 3: 7s edge 0 tmax 0 mismatch 0 max r 123 max g25 173
+Q0 chunk 4: 7s edge 0 tmax 0 mismatch 0 max r 130 max g25 189
+Q0 chunk 5: 7s edge 0 tmax 0 mismatch 0 max r 167 max g25 222
+Q0 chunk 6: 7s edge 0 tmax 0 mismatch 0 max r 217 max g25 272
+Q0 chunk 7: 7s edge 0 tmax 0 mismatch 0 max r 117 max g25 184
+Q0 chunk 8: 7s edge 0 tmax 0 mismatch 0 max r 136 max g25 178
+Q0 chunk 9: 7s edge 0 tmax 0 mismatch 0 max r 137 max g25 180
+Q0 chunk 10: 7s edge 0 tmax 0 mismatch 0 max r 168 max g25 212
+Q0 chunk 11: 7s edge 0 tmax 0 mismatch 0 max r 131 max g25 196
+Q0 chunk 12: 7s edge 0 tmax 0 mismatch 0 max r 148 max g25 200
+Q0 chunk 13: 7s edge 0 tmax 0 mismatch 0 max r 127 max g25 192
+Q0 chunk 14: 7s edge 0 tmax 0 mismatch 0 max r 140 max g25 205
+Q0 chunk 15: 7s edge 0 tmax 0 mismatch 0 max r 146 max g25 206
+Q0 chunk 16: 7s edge 0 tmax 0 mismatch 0 max r 130 max g25 185
+Q0 chunk 17: 7s edge 0 tmax 0 mismatch 0 max r 136 max g25 185
+Q0 chunk 18: 7s edge 0 tmax 0 mismatch 0 max r 114 max g25 170
+Q0 chunk 19: 7s edge 0 tmax 0 mismatch 0 max r 112 max g25 192
+Q0 chunk 20: 7s edge 0 tmax 0 mismatch 0 max r 133 max g25 213
+Q0 chunk 21: 7s edge 0 tmax 0 mismatch 0 max r 136 max g25 196
+Q0 chunk 22: 7s edge 0 tmax 0 mismatch 0 max r 128 max g25 190
+Q0 chunk 23: 7s edge 0 tmax 0 mismatch 0 max r 150 max g25 194
+Q0 chunk 24: 7s edge 0 tmax 0 mismatch 0 max r 227 max g25 272
+Q0 chunk 25: 7s edge 0 tmax 0 mismatch 0 max r 135 max g25 187
+Q0 chunk 26: 7s edge 0 tmax 0 mismatch 0 max r 130 max g25 214
+Q0 chunk 27: 7s edge 0 tmax 0 mismatch 0 max r 114 max g25 183
+Q0 chunk 28: 7s edge 0 tmax 0 mismatch 0 max r 132 max g25 207
+Q0 chunk 29: 7s edge 0 tmax 0 mismatch 0 max r 128 max g25 188
+Q0 chunk 30: 7s edge 0 tmax 0 mismatch 0 max r 123 max g25 188
+Q0 chunk 31: 7s edge 0 tmax 0 mismatch 0 max r 137 max g25 202
+Q0 fragment histograms identical to finek: True
+F1 m=1: 1s edge 0 max r 78 (gap 83, K 1) max g25 83
+F1 m=2: 0s edge 0 max r 73 (gap 83, K 2) max g25 83
+F1 m=4: 0s edge 0 max r 61 (gap 81, K 4) max g25 81
+F1 m=8: 0s edge 0 max r 46 (gap 86, K 8) max g25 86
+F1 m=16: 0s edge 0 max r 45 (gap 65, K 4) max g25 95
+F1 m=32: 0s edge 0 max r 45 (gap 65, K 4) max g25 110
+F1 m=64: 0s edge 0 max r 45 (gap 65, K 4) max g25 110
+F1 m=128: 0s edge 0 max r 45 (gap 65, K 4) max g25 110
+F1 m=256: 0s edge 0 max r 45 (gap 65, K 4) max g25 110
+F2 m=1: 0s edge 0 max r 79 (gap 89, K 2) max g25 89
+F2 m=2: 0s edge 0 max r 122 (gap 142, K 4) max g25 142
+F2 m=4: 0s edge 0 max r 66 (gap 106, K 8) max g25 106
+F2 m=8: 0s edge 0 max r 71 (gap 101, K 6) max g25 147
+F2 m=16: 0s edge 0 max r 71 (gap 101, K 6) max g25 146
+F2 m=32: 0s edge 0 max r 71 (gap 101, K 6) max g25 146
+F2 m=64: 0s edge 0 max r 71 (gap 101, K 6) max g25 146
+F2 m=128: 0s edge 0 max r 71 (gap 101, K 6) max g25 146
+F2 m=256: 0s edge 0 max r 71 (gap 101, K 6) max g25 146
+F3 m=1: 0s edge 0 max r 78 (gap 83, K 1) max g25 83
+F3 m=2: 0s edge 0 max r 73 (gap 83, K 2) max g25 83
+F3 m=4: 0s edge 0 max r 58 (gap 98, K 8) max g25 98
+F3 m=8: 0s edge 0 max r 10 (gap 15, K 1) max g25 85
+F3 m=16: 0s edge 0 max r -2 (gap 23, K 5) max g25 71
+F3 m=32: 0s edge 0 max r -26 (gap 39, K 13) max g25 51
+F3 m=64: 0s edge 0 max r -74 (gap 71, K 29) max g25 -1
+F3 m=128: 0s edge 0 max r -170 (gap 135, K 61) max g25 -1
+F3 m=256: 0s edge 0 max r -362 (gap 263, K 125) max g25 -1
+F4a m=1: 0s edge 0 max r 227 (gap 272, K 9) max g25 272
+F4a m=2: 0s edge 0 max r 103 (gap 143, K 8) max g25 143
+F4a m=4: 0s edge 0 max r 103 (gap 143, K 8) max g25 143
+F4a m=8: 0s edge 0 max r 103 (gap 143, K 8) max g25 143
+F4a m=16: 0s edge 0 max r 103 (gap 143, K 8) max g25 143
+F4a m=32: 0s edge 0 max r 103 (gap 143, K 8) max g25 143
+F4a m=64: 0s edge 0 max r 103 (gap 143, K 8) max g25 143
+F4a m=128: 0s edge 71 max r 103 (gap 143, K 8) max g25 143
+F4a m=256: 0s edge 71 max r 103 (gap 143, K 8) max g25 143
+F4b m=1: 0s edge 0 max r 227 (gap 272, K 9) max g25 272
+F4b m=2: 0s edge 0 max r 168 (gap 203, K 7) max g25 222
+F4b m=4: 0s edge 0 max r 168 (gap 203, K 7) max g25 222
+F4b m=8: 0s edge 0 max r 168 (gap 203, K 7) max g25 222
+F4b m=16: 0s edge 0 max r 168 (gap 203, K 7) max g25 222
+F4b m=32: 0s edge 0 max r 168 (gap 203, K 7) max g25 222
+F4b m=64: 0s edge 0 max r 168 (gap 203, K 7) max g25 222
+F4b m=128: 0s edge 0 max r 168 (gap 203, K 7) max g25 222
+F4b m=256: 0s edge 0 max r 168 (gap 203, K 7) max g25 222
+F5 m=1: 0s edge 0 max r 88 (gap 98, K 2) max g25 98
+F5 m=2: 0s edge 0 max r 74 (gap 94, K 4) max g25 94
+F5 m=4: 0s edge 0 max r 61 (gap 81, K 4) max g25 100
+F5 m=8: 0s edge 0 max r 76 (gap 131, K 11) max g25 131
+F5 m=16: 0s edge 0 max r 76 (gap 131, K 11) max g25 131
+F5 m=32: 0s edge 0 max r 76 (gap 131, K 11) max g25 131
+F5 m=64: 0s edge 0 max r 76 (gap 131, K 11) max g25 131
+F5 m=128: 0s edge 0 max r 76 (gap 131, K 11) max g25 131
+F5 m=256: 0s edge 0 max r 76 (gap 131, K 11) max g25 131
+F6 m=1: 0s edge 0 max r 78 (gap 83, K 1) max g25 83
+F6 m=2: 0s edge 0 max r 79 (gap 89, K 2) max g25 89
+F6 m=4: 0s edge 0 max r 78 (gap 98, K 4) max g25 98
+F6 m=8: 0s edge 0 max r 88 (gap 128, K 8) max g25 128
+F6 m=16: 0s edge 0 max r 144 (gap 224, K 16) max g25 224
+F6 m=32: 0s edge 0 max r 256 (gap 416, K 32) max g25 122
+F6 m=64: 0s edge 0 max r 480 (gap 800, K 64) max g25 122
+F6 m=128: 0s edge 0 max r 928 (gap 1568, K 128) max g25 122
+F6 m=256: 0s edge 5 max r 1824 (gap 3104, K 256) max g25 122
+F7 m=1: 0s edge 0 max r 227 (gap 272, K 9) max g25 272
+F7 m=2: 0s edge 0 max r 227 (gap 272, K 9) max g25 272
+F7 m=4: 0s edge 0 max r 53 (gap 123, K 14) max g25 133
+F7 m=8: 0s edge 0 max r 45 (gap 65, K 4) max g25 139
+F7 m=16: 0s edge 0 max r 45 (gap 65, K 4) max g25 118
+F7 m=32: 0s edge 0 max r 45 (gap 65, K 4) max g25 110
+F7 m=64: 0s edge 0 max r 102 (gap 457, K 71) max g25 110
+F7 m=128: 0s edge 0 max r 294 (gap 969, K 135) max g25 110
+F7 m=256: 0s edge 0 max r 678 (gap 1993, K 263) max g25 110
+F8 m=1: 0s edge 0 max r 79 (gap 94, K 3) max g25 99
+F8 m=2: 0s edge 0 max r 88 (gap 113, K 5) max g25 113
+F8 m=4: 0s edge 0 max r 47 (gap 92, K 9) max g25 99
+F8 m=8: 0s edge 0 max r 31 (gap 131, K 20) max g25 131
+F8 m=16: 0s edge 0 max r 27 (gap 32, K 1) max g25 108
+F8 m=32: 0s edge 0 max r 27 (gap 32, K 1) max g25 40
+F8 m=64: 0s edge 0 max r 27 (gap 32, K 1) max g25 40
+F8 m=128: 0s edge 0 max r 27 (gap 32, K 1) max g25 40
+F8 m=256: 0s edge 0 max r 27 (gap 32, K 1) max g25 40

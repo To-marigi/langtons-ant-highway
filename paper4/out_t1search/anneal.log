@@ -1,0 +1,4 @@
+rate n=7: 12 runs x 100 evals in 0.0s, r_n=95076.6/s, K_n=100000
+rate n=9: 12 runs x 100 evals in 0.0s, r_n=84059.8/s, K_n=100000
+rate n=11: 12 runs x 100 evals in 0.0s, r_n=78856.4/s, K_n=100000
+rate n=15: 12 runs x 100 evals in 0.0s, r_n=77515.6/s, K_n=100000

@@ -1,0 +1,417 @@
+{
+ "F0_structure_from_m": 20,
+ "F0_rows": [
+  {
+   "m": 20,
+   "periods": [
+    7,
+    7,
+    5,
+    4,
+    4,
+    4
+   ],
+   "starts": [
+    135,
+    166,
+    589,
+    622,
+    847,
+    866
+   ],
+   "gap": 86
+  },
+  {
+   "m": 22,
+   "periods": [
+    8,
+    8,
+    6,
+    5,
+    5,
+    5
+   ],
+   "starts": [
+    135,
+    170,
+    597,
+    634,
+    879,
+    902
+   ],
+   "gap": 94
+  },
+  {
+   "m": 100,
+   "periods": [
+    47,
+    47,
+    45,
+    44,
+    44,
+    44
+   ],
+   "starts": [
+    135,
+    326,
+    909,
+    1102,
+    2127,
+    2306
+   ],
+   "gap": 406
+  },
+  {
+   "m": 120,
+   "periods": [
+    57,
+    57,
+    55,
+    54,
+    54,
+    54
+   ],
+   "starts": [
+    135,
+    366,
+    989,
+    1222,
+    2447,
+    2666
+   ],
+   "gap": 486
+  }
+ ],
+ "F0_periods_increase_by_one_and_turn_lengths_constant": true,
+ "turn_lengths": [
+  135,
+  3,
+  395,
+  13,
+  145,
+  3,
+  149
+ ],
+ "m0": 40,
+ "F1_one_period": [
+  {
+   "P": 4,
+   "dy": 2,
+   "a": 175,
+   "R": 4,
+   "i": true,
+   "iii": true,
+   "no_arrival": true,
+   "max_run_in_period": 0,
+   "new_cells_per_period": 4,
+   "initial_black_reads": 2,
+   "R_rows": [
+    23,
+    25
+   ],
+   "front_rays_avoid_R": true
+  },
+  {
+   "P": 4,
+   "dy": -2,
+   "a": 234,
+   "R": 4,
+   "i": true,
+   "iii": true,
+   "no_arrival": true,
+   "max_run_in_period": 0,
+   "new_cells_per_period": 0,
+   "initial_black_reads": 0,
+   "R_rows": [
+    24,
+    25
+   ],
+   "front_rays_avoid_R": true
+  },
+  {
+   "P": 4,
+   "dy": 2,
+   "a": 705,
+   "R": 4,
+   "i": true,
+   "iii": true,
+   "no_arrival": true,
+   "max_run_in_period": 0,
+   "new_cells_per_period": 0,
+   "initial_black_reads": 0,
+   "R_rows": [
+    24,
+    26
+   ],
+   "front_rays_avoid_R": true
+  },
+  {
+   "P": 20,
+   "dy": -2,
+   "a": 882,
+   "R": 12,
+   "i": true,
+   "iii": true,
+   "no_arrival": true,
+   "max_run_in_period": 13,
+   "new_cells_per_period": 6,
+   "initial_black_reads": 0,
+   "R_rows": [
+    22,
+    25
+   ],
+   "front_rays_avoid_R": true
+  },
+  {
+   "P": 4,
+   "dy": 2,
+   "a": 1195,
+   "R": 4,
+   "i": true,
+   "iii": true,
+   "no_arrival": true,
+   "max_run_in_period": 0,
+   "new_cells_per_period": 2,
+   "initial_black_reads": 0,
+   "R_rows": [
+    23,
+    25
+   ],
+   "front_rays_avoid_R": true
+  },
+  {
+   "P": 4,
+   "dy": -2,
+   "a": 1254,
+   "R": 4,
+   "i": true,
+   "iii": true,
+   "no_arrival": true,
+   "max_run_in_period": 0,
+   "new_cells_per_period": 0,
+   "initial_black_reads": 0,
+   "R_rows": [
+    24,
+    25
+   ],
+   "front_rays_avoid_R": true
+  }
+ ],
+ "F2_turns": [
+  {
+   "t": [
+    0,
+    135
+   ],
+   "y_min": -4,
+   "y_max": 4,
+   "x": [
+    -4,
+    3
+   ]
+  },
+  {
+   "t": [
+    203,
+    206
+   ],
+   "y_min": 37,
+   "y_max": 38,
+   "x": [
+    2,
+    3
+   ]
+  },
+  {
+   "t": [
+    274,
+    669
+   ],
+   "y_min": -3,
+   "y_max": 6,
+   "x": [
+    -5,
+    8
+   ]
+  },
+  {
+   "t": [
+    729,
+    742
+   ],
+   "y_min": 36,
+   "y_max": 40,
+   "x": [
+    2,
+    5
+   ]
+  },
+  {
+   "t": [
+    1022,
+    1167
+   ],
+   "y_min": 4,
+   "y_max": 11,
+   "x": [
+    -4,
+    6
+   ]
+  },
+  {
+   "t": [
+    1223,
+    1226
+   ],
+   "y_min": 37,
+   "y_max": 38,
+   "x": [
+    6,
+    7
+   ]
+  },
+  {
+   "t": [
+    1282,
+    1431
+   ],
+   "y_min": 4,
+   "y_max": 13,
+   "x": [
+    -2,
+    10
+   ]
+  }
+ ],
+ "F3_middle_periodic": [
+  {
+   "a": 135,
+   "rows": [
+    17,
+    32
+   ],
+   "x": [
+    -8,
+    13
+   ],
+   "violations": 0,
+   "first": []
+  },
+  {
+   "a": 206,
+   "rows": [
+    17,
+    32
+   ],
+   "x": [
+    -8,
+    13
+   ],
+   "violations": 0,
+   "first": []
+  },
+  {
+   "a": 669,
+   "rows": [
+    17,
+    32
+   ],
+   "x": [
+    -8,
+    13
+   ],
+   "violations": 0,
+   "first": []
+  },
+  {
+   "a": 742,
+   "rows": [
+    17,
+    32
+   ],
+   "x": [
+    -8,
+    13
+   ],
+   "violations": 0,
+   "first": []
+  },
+  {
+   "a": 1167,
+   "rows": [
+    17,
+    32
+   ],
+   "x": [
+    -8,
+    13
+   ],
+   "violations": 0,
+   "first": []
+  },
+  {
+   "a": 1226,
+   "rows": [
+    17,
+    32
+   ],
+   "x": [
+    -8,
+    13
+   ],
+   "violations": 0,
+   "first": []
+  }
+ ],
+ "F4_gap": {
+  "gap": [
+   760,
+   1430
+  ],
+  "gap_len": 166,
+  "per_phase": [
+   {
+    "P": 4,
+    "n": 17,
+    "new_inside_gap": 0,
+    "initial_black_reads_inside_gap": 0
+   },
+   {
+    "P": 4,
+    "n": 17,
+    "new_inside_gap": 0,
+    "initial_black_reads_inside_gap": 0
+   },
+   {
+    "P": 4,
+    "n": 15,
+    "new_inside_gap": 0,
+    "initial_black_reads_inside_gap": 0
+   },
+   {
+    "P": 20,
+    "n": 14,
+    "new_inside_gap": 78,
+    "initial_black_reads_inside_gap": 0
+   },
+   {
+    "P": 4,
+    "n": 14,
+    "new_inside_gap": 28,
+    "initial_black_reads_inside_gap": 0
+   },
+   {
+    "P": 4,
+    "n": 14,
+    "new_inside_gap": 2,
+    "initial_black_reads_inside_gap": 0
+   }
+  ],
+  "rest": 58,
+  "check_formula": true,
+  "formula": "4m+6",
+  "gap_k": 0,
+  "K_at_gap_end": 40,
+  "all_line_blacks_read_by_gap_end": true
+ }
+}

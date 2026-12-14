@@ -1,0 +1,10 @@
+写像 M：{'first_reads': True, 'read_(-2,0)_white_t60': True, 't182': True, 'drift104': True}
+錨 a_j が全部白の軌道と一致：True；全部白：最後の違法窓 9984、V 4542
+KX の B：[20]
+素朴な Python との突き合わせ：20 配置、不一致 0、状態 [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+素朴な Python との突き合わせ（tmax 3000）：不一致 0、状態 [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+t1search（out_t1c5、m=16）との照合：20 配置、不一致 0
+KX の n = 20・40（新しい止める規則）：[{'n': 20, 'status': 2, 'V': 532, 'lastv_minus_e': 782, 'G_max': 25, 'Σ': 380}, {'n': 40, 'status': 2, 'V': 532, 'lastv_minus_e': 782, 'G_max': 25, 'Σ': 380}]
+半平面の境目：全部白 状態 2 p_e (-1849, 1822) s (-1, 1)；[{'dq': -64, 'q': [-1785, 1822], 'status': 2, 'front': -64, 'unread': 1, 'same_tend_as_blank': True, 'naive_equal': True}, {'dq': -63, 'q': [-1786, 1822], 'status': -1, 'front': -63, 'unread': 1, 'same_tend_as_blank': True, 'naive_equal': True}, {'dq': -40, 'q': [-1799, 1832], 'status': -1, 'front': -40, 'unread': 1, 'same_tend_as_blank': True, 'naive_equal': True}]
+Σ ≤ 22V+31 の違反：0
+確認の結果：すべて合格

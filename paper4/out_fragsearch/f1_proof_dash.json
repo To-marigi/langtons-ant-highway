@@ -1,0 +1,132 @@
+{
+ "F0_structure_from_m": 20,
+ "F0_rows": [
+  {
+   "m": 20,
+   "periods": [
+    18
+   ],
+   "starts": [
+    25
+   ],
+   "gap": 213
+  },
+  {
+   "m": 22,
+   "periods": [
+    20
+   ],
+   "starts": [
+    25
+   ],
+   "gap": 233
+  },
+  {
+   "m": 100,
+   "periods": [
+    98
+   ],
+   "starts": [
+    25
+   ],
+   "gap": 1013
+  },
+  {
+   "m": 120,
+   "periods": [
+    118
+   ],
+   "starts": [
+    25
+   ],
+   "gap": 1213
+  }
+ ],
+ "F0_periods_increase_by_one_and_turn_lengths_constant": true,
+ "turn_lengths": [
+  25,
+  47
+ ],
+ "m0": 40,
+ "F1_one_period": [
+  {
+   "P": 24,
+   "dy": 2,
+   "a": 481,
+   "R": 15,
+   "i": true,
+   "iii": true,
+   "no_arrival": true,
+   "max_run_in_period": 19,
+   "new_cells_per_period": 10,
+   "initial_black_reads": 1,
+   "R_rows": [
+    39,
+    42
+   ],
+   "front_rays_avoid_R": true
+  }
+ ],
+ "F2_turns": [
+  {
+   "t": [
+    0,
+    25
+   ],
+   "y_min": -1,
+   "y_max": 2,
+   "x": [
+    -3,
+    1
+   ]
+  },
+  {
+   "t": [
+    937,
+    984
+   ],
+   "y_min": 77,
+   "y_max": 83,
+   "x": [
+    -4,
+    0
+   ]
+  }
+ ],
+ "F3_middle_periodic": [
+  {
+   "a": 25,
+   "rows": [
+    6,
+    73
+   ],
+   "x": [
+    -7,
+    4
+   ],
+   "violations": 0,
+   "first": []
+  }
+ ],
+ "F4_gap": {
+  "gap": [
+   0,
+   983
+  ],
+  "gap_len": 413,
+  "per_phase": [
+   {
+    "P": 24,
+    "n": 38,
+    "new_inside_gap": 381,
+    "initial_black_reads_inside_gap": 39
+   }
+  ],
+  "rest": 32,
+  "check_formula": true,
+  "formula": "10m+13",
+  "gap_k": 40,
+  "K_at_gap_end": 40,
+  "all_line_blacks_read_by_gap_end": true
+ }
+}

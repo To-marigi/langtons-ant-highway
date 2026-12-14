@@ -1,0 +1,142 @@
+{
+ "b1_12": {
+  "n": 12,
+  "mismatches": 0
+ },
+ "island_S4_S5": {
+  "n": 26,
+  "mismatches": 0
+ },
+ "naive": {
+  "n": 20,
+  "with_Rband": 10,
+  "mismatches": 0,
+  "rows": [
+   {
+    "idx": 427605,
+    "RBM": 81,
+    "RSM": 1461,
+    "ok": true
+   },
+   {
+    "idx": 394786,
+    "RBM": 7,
+    "RSM": 1461,
+    "ok": true
+   },
+   {
+    "idx": 100886,
+    "RBM": 66,
+    "RSM": 1461,
+    "ok": true
+   },
+   {
+    "idx": 357348,
+    "RBM": 88,
+    "RSM": 1461,
+    "ok": true
+   },
+   {
+    "idx": 351319,
+    "RBM": 105,
+    "RSM": 1461,
+    "ok": true
+   },
+   {
+    "idx": 338701,
+    "RBM": 153,
+    "RSM": 1461,
+    "ok": true
+   },
+   {
+    "idx": 147968,
+    "RBM": 104,
+    "RSM": 1796,
+    "ok": true
+   },
+   {
+    "idx": 316593,
+    "RBM": 126,
+    "RSM": 1461,
+    "ok": true
+   },
+   {
+    "idx": 361138,
+    "RBM": 276,
+    "RSM": 1580,
+    "ok": true
+   },
+   {
+    "idx": 471080,
+    "RBM": 237,
+    "RSM": 8189,
+    "ok": true
+   },
+   {
+    "idx": 131002,
+    "RBM": 0,
+    "RSM": 1461,
+    "ok": true
+   },
+   {
+    "idx": 475754,
+    "RBM": 0,
+    "RSM": 1461,
+    "ok": true
+   },
+   {
+    "idx": 478098,
+    "RBM": 0,
+    "RSM": 1461,
+    "ok": true
+   },
+   {
+    "idx": 296079,
+    "RBM": 0,
+    "RSM": 1461,
+    "ok": true
+   },
+   {
+    "idx": 229578,
+    "RBM": 0,
+    "RSM": 1461,
+    "ok": true
+   },
+   {
+    "idx": 195208,
+    "RBM": 0,
+    "RSM": 1461,
+    "ok": true
+   },
+   {
+    "idx": 460661,
+    "RBM": 0,
+    "RSM": 1461,
+    "ok": true
+   },
+   {
+    "idx": 312811,
+    "RBM": 0,
+    "RSM": 1461,
+    "ok": true
+   },
+   {
+    "idx": 341605,
+    "RBM": 0,
+    "RSM": 1461,
+    "ok": true
+   },
+   {
+    "idx": 18030,
+    "RBM": 0,
+    "RSM": 1461,
+    "ok": true
+   }
+  ]
+ },
+ "route6": {
+  "n": 4288,
+  "mismatches": 0
+ },
+ "ok": true
+}

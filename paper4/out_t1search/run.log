@@ -1,0 +1,238 @@
+Q0 chunk 0: 10s edge 0 tmax 0 mismatch 0 max r 150 max g25 175
+Q0 chunk 1: 7s edge 0 tmax 0 mismatch 0 max r 164 max g25 212
+Q0 chunk 2: 7s edge 0 tmax 0 mismatch 0 max r 153 max g25 205
+Q0 chunk 3: 7s edge 0 tmax 0 mismatch 0 max r 131 max g25 173
+Q0 chunk 4: 7s edge 0 tmax 0 mismatch 0 max r 141 max g25 189
+Q0 chunk 5: 8s edge 0 tmax 0 mismatch 0 max r 178 max g25 222
+Q0 chunk 6: 8s edge 0 tmax 0 mismatch 0 max r 228 max g25 272
+Q0 chunk 7: 7s edge 0 tmax 0 mismatch 0 max r 125 max g25 184
+Q0 chunk 8: 7s edge 0 tmax 0 mismatch 0 max r 143 max g25 178
+Q0 chunk 9: 7s edge 0 tmax 0 mismatch 0 max r 143 max g25 180
+Q0 chunk 10: 7s edge 0 tmax 0 mismatch 0 max r 175 max g25 212
+Q0 chunk 11: 7s edge 0 tmax 0 mismatch 0 max r 144 max g25 196
+Q0 chunk 12: 7s edge 0 tmax 0 mismatch 0 max r 157 max g25 200
+Q0 chunk 13: 8s edge 0 tmax 0 mismatch 0 max r 138 max g25 192
+Q0 chunk 14: 7s edge 0 tmax 0 mismatch 0 max r 153 max g25 205
+Q0 chunk 15: 7s edge 0 tmax 0 mismatch 0 max r 158 max g25 206
+Q0 chunk 16: 7s edge 0 tmax 0 mismatch 0 max r 141 max g25 185
+Q0 chunk 17: 7s edge 0 tmax 0 mismatch 0 max r 145 max g25 185
+Q0 chunk 18: 7s edge 0 tmax 0 mismatch 0 max r 125 max g25 170
+Q0 chunk 19: 7s edge 0 tmax 0 mismatch 0 max r 128 max g25 192
+Q0 chunk 20: 7s edge 0 tmax 0 mismatch 0 max r 149 max g25 213
+Q0 chunk 21: 7s edge 0 tmax 0 mismatch 0 max r 148 max g25 196
+Q0 chunk 22: 7s edge 0 tmax 0 mismatch 0 max r 139 max g25 190
+Q0 chunk 23: 7s edge 0 tmax 0 mismatch 0 max r 158 max g25 194
+Q0 chunk 24: 7s edge 0 tmax 0 mismatch 0 max r 236 max g25 272
+Q0 chunk 25: 7s edge 0 tmax 0 mismatch 0 max r 143 max g25 187
+Q0 chunk 26: 7s edge 0 tmax 0 mismatch 0 max r 142 max g25 214
+Q0 chunk 27: 7s edge 0 tmax 0 mismatch 0 max r 127 max g25 183
+Q0 chunk 28: 7s edge 0 tmax 0 mismatch 0 max r 147 max g25 207
+Q0 chunk 29: 7s edge 0 tmax 0 mismatch 0 max r 140 max g25 188
+Q0 chunk 30: 7s edge 0 tmax 0 mismatch 0 max r 133 max g25 188
+Q0 chunk 31: 7s edge 0 tmax 0 mismatch 0 max r 150 max g25 202
+Q0 fragment histograms identical to finek: True
+F1 m=1: 2s edge 0 max r 79 (gap 83, K 1) max g25 83
+F1 m=2: 0s edge 0 max r 75 (gap 83, K 2) max g25 83
+F1 m=4: 0s edge 0 max r 65 (gap 81, K 4) max g25 81
+F1 m=8: 0s edge 0 max r 54 (gap 86, K 8) max g25 86
+F1 m=16: 0s edge 0 max r 50 (gap 86, K 9) max g25 95
+F1 m=32: 0s edge 0 max r 50 (gap 86, K 9) max g25 110
+F1 m=64: 0s edge 0 max r 67 (gap 323, K 64) max g25 110
+F1 m=128: 0s edge 0 max r 131 (gap 643, K 128) max g25 110
+F1 m=256: 0s edge 0 max r 259 (gap 1283, K 256) max g25 110
+F2 m=1: 0s edge 0 max r 81 (gap 89, K 2) max g25 89
+F2 m=2: 0s edge 0 max r 126 (gap 142, K 4) max g25 142
+F2 m=4: 0s edge 0 max r 74 (gap 106, K 8) max g25 106
+F2 m=8: 0s edge 0 max r 83 (gap 147, K 16) max g25 147
+F2 m=16: 0s edge 0 max r 78 (gap 146, K 17) max g25 146
+F2 m=32: 0s edge 0 max r 78 (gap 146, K 17) max g25 146
+F2 m=64: 0s edge 0 max r 78 (gap 146, K 17) max g25 146
+F2 m=128: 0s edge 0 max r 137 (gap 653, K 129) max g25 146
+F2 m=256: 0s edge 0 max r 265 (gap 1293, K 257) max g25 146
+F3 m=1: 0s edge 0 max r 79 (gap 83, K 1) max g25 83
+F3 m=2: 0s edge 0 max r 75 (gap 83, K 2) max g25 83
+F3 m=4: 0s edge 0 max r 66 (gap 98, K 8) max g25 98
+F3 m=8: 0s edge 0 max r 13 (gap 41, K 7) max g25 85
+F3 m=16: 0s edge 0 max r 3 (gap 23, K 5) max g25 71
+F3 m=32: 0s edge 0 max r -13 (gap 39, K 13) max g25 51
+F3 m=64: 0s edge 0 max r -45 (gap 71, K 29) max g25 -1
+F3 m=128: 0s edge 0 max r -109 (gap 135, K 61) max g25 -1
+F3 m=256: 0s edge 0 max r -237 (gap 263, K 125) max g25 -1
+F4a m=1: 0s edge 0 max r 236 (gap 272, K 9) max g25 272
+F4a m=2: 0s edge 0 max r 111 (gap 143, K 8) max g25 143
+F4a m=4: 0s edge 0 max r 111 (gap 143, K 8) max g25 143
+F4a m=8: 0s edge 0 max r 111 (gap 143, K 8) max g25 143
+F4a m=16: 0s edge 0 max r 111 (gap 143, K 8) max g25 143
+F4a m=32: 0s edge 0 max r 111 (gap 143, K 8) max g25 143
+F4a m=64: 0s edge 0 max r 111 (gap 143, K 8) max g25 143
+F4a m=128: 0s edge 71 max r 111 (gap 143, K 8) max g25 143
+F4a m=256: 0s edge 71 max r 111 (gap 143, K 8) max g25 143
+F4b m=1: 0s edge 0 max r 236 (gap 272, K 9) max g25 272
+F4b m=2: 0s edge 0 max r 175 (gap 203, K 7) max g25 222
+F4b m=4: 0s edge 0 max r 175 (gap 203, K 7) max g25 222
+F4b m=8: 0s edge 0 max r 175 (gap 203, K 7) max g25 222
+F4b m=16: 0s edge 0 max r 175 (gap 203, K 7) max g25 222
+F4b m=32: 0s edge 0 max r 175 (gap 203, K 7) max g25 222
+F4b m=64: 0s edge 0 max r 175 (gap 203, K 7) max g25 222
+F4b m=128: 0s edge 0 max r 175 (gap 203, K 7) max g25 222
+F4b m=256: 0s edge 0 max r 175 (gap 203, K 7) max g25 222
+Q2 chunk 0: 1s edge 0 tmax 0 max r 8 max g25 81
+Q2 chunk 1: 0s edge 0 tmax 0 max r 8 max g25 87
+Q2 chunk 2: 0s edge 0 tmax 0 max r 0 max g25 79
+Q2 chunk 3: 0s edge 0 tmax 0 max r -1 max g25 73
+Q2 chunk 4: 0s edge 0 tmax 0 max r 6 max g25 66
+Q2 chunk 5: 0s edge 0 tmax 0 max r 3 max g25 70
+Q2 chunk 6: 0s edge 0 tmax 0 max r 9 max g25 75
+Q2 chunk 7: 0s edge 0 tmax 0 max r 1 max g25 86
+Q2 chunk 8: 0s edge 0 tmax 0 max r 0 max g25 96
+Q2 chunk 9: 0s edge 0 tmax 0 max r 5 max g25 75
+Q2 chunk 10: 0s edge 0 tmax 0 max r 6 max g25 81
+Q2 chunk 11: 0s edge 0 tmax 0 max r 6 max g25 88
+Q2 chunk 12: 0s edge 0 tmax 0 max r 4 max g25 83
+Q2 chunk 13: 0s edge 0 tmax 0 max r 6 max g25 81
+Q2 chunk 14: 0s edge 0 tmax 0 max r 0 max g25 83
+Q2 chunk 15: 0s edge 0 tmax 0 max r 3 max g25 83
+Q2 chunk 16: 0s edge 0 tmax 0 max r 2 max g25 75
+Q2 chunk 17: 0s edge 0 tmax 0 max r 0 max g25 74
+Q2 chunk 18: 0s edge 0 tmax 0 max r 3 max g25 102
+Q2 chunk 19: 0s edge 0 tmax 0 max r 8 max g25 84
+Q2 chunk 20: 0s edge 0 tmax 0 max r 2 max g25 80
+Q2 chunk 21: 0s edge 0 tmax 0 max r 10 max g25 84
+Q2 chunk 22: 0s edge 0 tmax 0 max r 11 max g25 79
+Q2 chunk 23: 0s edge 0 tmax 0 max r 7 max g25 80
+Q2 chunk 24: 0s edge 0 tmax 0 max r 3 max g25 83
+Q2 chunk 25: 0s edge 0 tmax 0 max r -1 max g25 90
+Q2 chunk 26: 0s edge 0 tmax 0 max r 1 max g25 78
+Q2 chunk 27: 0s edge 0 tmax 0 max r 1 max g25 83
+Q2 chunk 28: 0s edge 0 tmax 0 max r -2 max g25 94
+Q2 chunk 29: 0s edge 0 tmax 0 max r 0 max g25 79
+Q2 chunk 30: 0s edge 0 tmax 0 max r 13 max g25 105
+Q2 chunk 31: 0s edge 0 tmax 0 max r 0 max g25 96
+Q2 chunk 32: 0s edge 0 tmax 0 max r 2 max g25 84
+Q2 chunk 33: 0s edge 0 tmax 0 max r 0 max g25 96
+Q2 chunk 34: 0s edge 0 tmax 0 max r 4 max g25 76
+Q2 chunk 35: 0s edge 0 tmax 0 max r 4 max g25 89
+Q2 chunk 36: 0s edge 0 tmax 0 max r 1 max g25 77
+Q2 chunk 37: 0s edge 0 tmax 0 max r 12 max g25 88
+Q2 chunk 38: 0s edge 0 tmax 0 max r 8 max g25 78
+Q2 chunk 39: 0s edge 0 tmax 0 max r 16 max g25 88
+Q2 chunk 40: 0s edge 0 tmax 0 max r 3 max g25 81
+Q2 chunk 41: 0s edge 0 tmax 0 max r 7 max g25 76
+Q2 chunk 42: 0s edge 0 tmax 0 max r -4 max g25 77
+Q2 chunk 43: 0s edge 0 tmax 0 max r 3 max g25 81
+Q2 chunk 44: 0s edge 0 tmax 0 max r 0 max g25 80
+Q2 chunk 45: 0s edge 0 tmax 0 max r 1 max g25 77
+Q2 chunk 46: 0s edge 0 tmax 0 max r 3 max g25 102
+Q2 chunk 47: 0s edge 0 tmax 0 max r 17 max g25 85
+Q2 chunk 48: 0s edge 0 tmax 0 max r -1 max g25 75
+Q2 chunk 49: 0s edge 0 tmax 0 max r 0 max g25 87
+Q2 chunk 50: 0s edge 0 tmax 0 max r 1 max g25 77
+Q2 chunk 51: 0s edge 0 tmax 0 max r 0 max g25 74
+Q2 chunk 52: 0s edge 0 tmax 0 max r -2 max g25 82
+Q2 chunk 53: 0s edge 0 tmax 0 max r 9 max g25 93
+Q2 chunk 54: 0s edge 0 tmax 0 max r 2 max g25 79
+Q2 chunk 55: 0s edge 0 tmax 0 max r 1 max g25 75
+Q2 chunk 56: 0s edge 0 tmax 0 max r 10 max g25 106
+Q2 chunk 57: 0s edge 0 tmax 0 max r 9 max g25 76
+Q2 chunk 58: 0s edge 0 tmax 0 max r -1 max g25 67
+Q2 chunk 59: 0s edge 0 tmax 0 max r -2 max g25 90
+Q2 chunk 60: 0s edge 0 tmax 0 max r 3 max g25 70
+Q2 chunk 61: 0s edge 0 tmax 0 max r 7 max g25 92
+Q2 chunk 62: 0s edge 0 tmax 0 max r 3 max g25 79
+Q2 chunk 63: 0s edge 0 tmax 0 max r 13 max g25 85
+Q2 chunk 64: 0s edge 0 tmax 0 max r 7 max g25 84
+Q2 chunk 65: 0s edge 0 tmax 0 max r -4 max g25 88
+Q2 chunk 66: 0s edge 0 tmax 0 max r 4 max g25 81
+Q2 chunk 67: 0s edge 0 tmax 0 max r 13 max g25 85
+Q2 chunk 68: 0s edge 0 tmax 0 max r -5 max g25 79
+Q2 chunk 69: 0s edge 0 tmax 0 max r 8 max g25 91
+Q2 chunk 70: 0s edge 0 tmax 0 max r 13 max g25 83
+Q2 chunk 71: 0s edge 0 tmax 0 max r 4 max g25 83
+Q2 chunk 72: 0s edge 0 tmax 0 max r 4 max g25 82
+Q2 chunk 73: 0s edge 0 tmax 0 max r 4 max g25 84
+Q2 chunk 74: 0s edge 0 tmax 0 max r 2 max g25 79
+Q2 chunk 75: 0s edge 0 tmax 0 max r 5 max g25 80
+Q2 chunk 76: 0s edge 0 tmax 0 max r 3 max g25 88
+Q2 chunk 77: 0s edge 0 tmax 0 max r 8 max g25 86
+Q2 chunk 78: 0s edge 0 tmax 0 max r 9 max g25 76
+Q2 chunk 79: 0s edge 0 tmax 0 max r 4 max g25 76
+Q1 chunk 0: 1s edge 0 tmax 0 max r 83 max g25 139
+Q1 chunk 1: 0s edge 0 tmax 0 max r 105 max g25 145
+Q1 chunk 2: 0s edge 0 tmax 0 max r 94 max g25 129
+Q1 chunk 3: 0s edge 0 tmax 0 max r 147 max g25 195
+Q1 chunk 4: 0s edge 0 tmax 0 max r 97 max g25 141
+Q1 chunk 5: 0s edge 0 tmax 0 max r 84 max g25 127
+Q1 chunk 6: 0s edge 0 tmax 0 max r 79 max g25 156
+Q1 chunk 7: 0s edge 0 tmax 0 max r 89 max g25 129
+Q1 chunk 8: 0s edge 0 tmax 0 max r 88 max g25 136
+Q1 chunk 9: 0s edge 0 tmax 0 max r 102 max g25 143
+Q1 chunk 10: 0s edge 0 tmax 0 max r 87 max g25 118
+Q1 chunk 11: 0s edge 0 tmax 0 max r 78 max g25 112
+Q1 chunk 12: 0s edge 0 tmax 0 max r 84 max g25 120
+Q1 chunk 13: 0s edge 0 tmax 0 max r 82 max g25 128
+Q1 chunk 14: 0s edge 0 tmax 0 max r 88 max g25 151
+Q1 chunk 15: 0s edge 0 tmax 0 max r 113 max g25 141
+Q1 chunk 16: 0s edge 0 tmax 0 max r 71 max g25 149
+Q1 chunk 17: 0s edge 0 tmax 0 max r 81 max g25 140
+Q1 chunk 18: 0s edge 0 tmax 0 max r 74 max g25 131
+Q1 chunk 19: 0s edge 0 tmax 0 max r 84 max g25 126
+Q1 chunk 20: 0s edge 0 tmax 0 max r 73 max g25 137
+Q1 chunk 21: 0s edge 0 tmax 0 max r 95 max g25 142
+Q1 chunk 22: 0s edge 0 tmax 0 max r 93 max g25 133
+Q1 chunk 23: 0s edge 0 tmax 0 max r 98 max g25 131
+Q1 chunk 24: 0s edge 0 tmax 0 max r 84 max g25 126
+Q1 chunk 25: 0s edge 0 tmax 0 max r 94 max g25 126
+Q1 chunk 26: 0s edge 0 tmax 0 max r 111 max g25 127
+Q1 chunk 27: 0s edge 0 tmax 0 max r 84 max g25 143
+Q1 chunk 28: 0s edge 0 tmax 0 max r 113 max g25 153
+Q1 chunk 29: 0s edge 0 tmax 0 max r 79 max g25 121
+Q1 chunk 30: 0s edge 0 tmax 0 max r 97 max g25 163
+Q1 chunk 31: 0s edge 0 tmax 0 max r 97 max g25 135
+Q1 chunk 32: 0s edge 0 tmax 0 max r 106 max g25 134
+Q1 chunk 33: 0s edge 0 tmax 0 max r 78 max g25 118
+Q1 chunk 34: 0s edge 0 tmax 0 max r 96 max g25 112
+Q1 chunk 35: 0s edge 0 tmax 0 max r 95 max g25 123
+Q1 chunk 36: 0s edge 0 tmax 0 max r 97 max g25 146
+Q1 chunk 37: 0s edge 0 tmax 0 max r 110 max g25 126
+Q1 chunk 38: 0s edge 0 tmax 0 max r 107 max g25 163
+Q1 chunk 39: 0s edge 0 tmax 0 max r 93 max g25 127
+Q1 chunk 40: 0s edge 0 tmax 0 max r 113 max g25 149
+Q1 chunk 41: 0s edge 0 tmax 0 max r 108 max g25 124
+Q1 chunk 42: 0s edge 0 tmax 0 max r 116 max g25 140
+Q1 chunk 43: 0s edge 0 tmax 0 max r 91 max g25 135
+Q1 chunk 44: 0s edge 0 tmax 0 max r 91 max g25 138
+Q1 chunk 45: 0s edge 0 tmax 0 max r 96 max g25 126
+Q1 chunk 46: 0s edge 0 tmax 0 max r 81 max g25 120
+Q1 chunk 47: 0s edge 0 tmax 0 max r 90 max g25 148
+Q1 chunk 48: 0s edge 0 tmax 0 max r 87 max g25 155
+Q1 chunk 49: 0s edge 0 tmax 0 max r 100 max g25 162
+Q1 chunk 50: 0s edge 0 tmax 0 max r 102 max g25 150
+Q1 chunk 51: 0s edge 0 tmax 0 max r 91 max g25 139
+Q1 chunk 52: 0s edge 0 tmax 0 max r 96 max g25 139
+Q1 chunk 53: 0s edge 0 tmax 0 max r 88 max g25 130
+Q1 chunk 54: 0s edge 0 tmax 0 max r 82 max g25 144
+Q1 chunk 55: 0s edge 0 tmax 0 max r 103 max g25 193
+Q1 chunk 56: 0s edge 0 tmax 0 max r 86 max g25 126
+Q1 chunk 57: 0s edge 0 tmax 0 max r 86 max g25 167
+Q1 chunk 58: 0s edge 0 tmax 0 max r 105 max g25 149
+Q1 chunk 59: 0s edge 0 tmax 0 max r 94 max g25 129
+Q1 chunk 60: 0s edge 0 tmax 0 max r 89 max g25 141
+Q1 chunk 61: 0s edge 0 tmax 0 max r 117 max g25 157
+Q1 chunk 62: 0s edge 0 tmax 0 max r 76 max g25 128
+Q1 chunk 63: 0s edge 0 tmax 0 max r 95 max g25 135
+Q1 chunk 64: 0s edge 0 tmax 0 max r 90 max g25 129
+Q1 chunk 65: 0s edge 0 tmax 0 max r 92 max g25 135
+Q1 chunk 66: 0s edge 0 tmax 0 max r 89 max g25 125
+Q1 chunk 67: 0s edge 0 tmax 0 max r 89 max g25 131
+Q1 chunk 68: 0s edge 0 tmax 0 max r 104 max g25 137
+Q1 chunk 69: 0s edge 0 tmax 0 max r 81 max g25 153
+Q1 chunk 70: 0s edge 0 tmax 0 max r 149 max g25 201
+Q1 chunk 71: 0s edge 0 tmax 0 max r 125 max g25 133
+Q1 chunk 72: 0s edge 0 tmax 0 max r 101 max g25 117
+Q1 chunk 73: 0s edge 0 tmax 0 max r 116 max g25 132
+Q1 chunk 74: 0s edge 0 tmax 0 max r 113 max g25 145
+Q1 chunk 75: 0s edge 0 tmax 0 max r 99 max g25 199
+Q1 chunk 76: 0s edge 0 tmax 0 max r 113 max g25 145
+Q1 chunk 77: 0s edge 0 tmax 0 max r 93 max g25 130
+Q1 chunk 78: 0s edge 0 tmax 0 max r 98 max g25 128
+Q1 chunk 79: 0s edge 0 tmax 0 max r 82 max g25 142
