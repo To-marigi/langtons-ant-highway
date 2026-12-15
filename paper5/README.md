@@ -2,7 +2,7 @@
 
 Code and result files for the paper
 *Capture of Langton's ant by a vertical line of black cells, for every column and every length* (K. Osaki, ORCID 0009-0003-9256-7089).
-DOI: to be added after publication on Zenodo (version 1.0.0; PDF and supplementary archive with the working notes).
+DOI: [10.5281/zenodo.25234111](https://doi.org/10.5281/zenodo.25234111) (version 1.0.0, 2026-12-15; PDF and supplementary archive with the working notes). All versions: [10.5281/zenodo.25234110](https://doi.org/10.5281/zenodo.25234110).
 
 This paper continues paper4 (`paper4/`, doi:10.5281/zenodo.25191878), whose translation and insertion lemmas it uses.
 
