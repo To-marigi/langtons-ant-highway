@@ -1,0 +1,604 @@
+{
+ "a0": 40,
+ "b0": 32,
+ "parity": "E",
+ "X": 17,
+ "base": {
+  "a": 40,
+  "b": 32,
+  "X": 17,
+  "parity": "E",
+  "t0": 2414,
+  "a_cert": 2512,
+  "k": 0,
+  "phase": 98,
+  "proxy_retries": 0,
+  "drift": [
+   -2,
+   2
+  ],
+  "p0": [
+   -5,
+   -1
+  ],
+  "xmax_before_cert": 8,
+  "xmax_to_end": 8,
+  "Phi_x": [
+   -13,
+   -8
+  ],
+  "Phi_rows": [
+   1,
+   8
+  ],
+  "T2": true,
+  "T3": true,
+  "T4a": true,
+  "T4b": false,
+  "ok": true
+ },
+ "stages": [
+  [
+   4,
+   2,
+   14
+  ],
+  [
+   4,
+   -2,
+   14
+  ],
+  [
+   4,
+   2,
+   14
+  ],
+  [
+   20,
+   -2,
+   11
+  ],
+  [
+   4,
+   2,
+   13
+  ],
+  [
+   4,
+   -2,
+   13
+  ],
+  [
+   4,
+   2,
+   13
+  ],
+  [
+   20,
+   -2,
+   12
+  ],
+  [
+   4,
+   -2,
+   18
+  ],
+  [
+   20,
+   2,
+   18
+  ],
+  [
+   4,
+   -2,
+   18
+  ],
+  [
+   4,
+   2,
+   18
+  ],
+  [
+   4,
+   -2,
+   15
+  ],
+  [
+   20,
+   2,
+   16
+  ]
+ ],
+ "U": [
+  -34,
+  -21
+ ],
+ "W": [
+  14,
+  26
+ ],
+ "outside_rows": [
+  -43,
+  33
+ ],
+ "band_U": {
+  "band": [
+   -34,
+   -21
+  ],
+  "Y": -28,
+  "crossing_stages": [
+   [
+    4,
+    -2,
+    18
+   ],
+   [
+    20,
+    2,
+    18
+   ],
+   [
+    4,
+    -2,
+    18
+   ],
+   [
+    4,
+    2,
+    18
+   ],
+   [
+    4,
+    -2,
+    15
+   ],
+   [
+    20,
+    2,
+    16
+   ]
+  ],
+  "P_cross": 56,
+  "C": [
+   {
+    "a": 1012,
+    "P": 4,
+    "p": [
+     0,
+     -2
+    ],
+    "R": 4,
+    "i": true,
+    "iii": true,
+    "all_windows_legal": false,
+    "front_rays_avoid_R": true,
+    "R_rows": [
+     -30,
+     -28
+    ],
+    "R_inside_band": true
+   },
+   {
+    "a": 1186,
+    "P": 20,
+    "p": [
+     0,
+     2
+    ],
+    "R": 11,
+    "i": true,
+    "iii": true,
+    "all_windows_legal": false,
+    "front_rays_avoid_R": true,
+    "R_rows": [
+     -30,
+     -27
+    ],
+    "R_inside_band": true
+   },
+   {
+    "a": 1600,
+    "P": 4,
+    "p": [
+     0,
+     -2
+    ],
+    "R": 4,
+    "i": true,
+    "iii": true,
+    "all_windows_legal": false,
+    "front_rays_avoid_R": true,
+    "R_rows": [
+     -30,
+     -28
+    ],
+    "R_inside_band": true
+   },
+   {
+    "a": 1655,
+    "P": 4,
+    "p": [
+     0,
+     2
+    ],
+    "R": 4,
+    "i": true,
+    "iii": true,
+    "all_windows_legal": false,
+    "front_rays_avoid_R": true,
+    "R_rows": [
+     -28,
+     -27
+    ],
+    "R_inside_band": true
+   },
+   {
+    "a": 1952,
+    "P": 4,
+    "p": [
+     0,
+     -2
+    ],
+    "R": 4,
+    "i": true,
+    "iii": true,
+    "all_windows_legal": false,
+    "front_rays_avoid_R": true,
+    "R_rows": [
+     -30,
+     -28
+    ],
+    "R_inside_band": true
+   },
+   {
+    "a": 2127,
+    "P": 20,
+    "p": [
+     0,
+     2
+    ],
+    "R": 12,
+    "i": true,
+    "iii": true,
+    "all_windows_legal": false,
+    "front_rays_avoid_R": true,
+    "R_rows": [
+     -28,
+     -25
+    ],
+    "R_inside_band": true
+   }
+  ],
+  "C_ok": true,
+  "D_ok": true,
+  "D_violations": 0
+ },
+ "band_W": {
+  "band": [
+   14,
+   26
+  ],
+  "Y": 20,
+  "crossing_stages": [
+   [
+    4,
+    2,
+    14
+   ],
+   [
+    4,
+    -2,
+    14
+   ],
+   [
+    4,
+    2,
+    14
+   ],
+   [
+    20,
+    -2,
+    11
+   ],
+   [
+    4,
+    2,
+    13
+   ],
+   [
+    4,
+    -2,
+    13
+   ],
+   [
+    4,
+    2,
+    13
+   ],
+   [
+    20,
+    -2,
+    12
+   ]
+  ],
+  "P_cross": 64,
+  "C": [
+   {
+    "a": 56,
+    "P": 4,
+    "p": [
+     0,
+     2
+    ],
+    "R": 4,
+    "i": true,
+    "iii": true,
+    "all_windows_legal": false,
+    "front_rays_avoid_R": true,
+    "R_rows": [
+     20,
+     22
+    ],
+    "R_inside_band": true
+   },
+   {
+    "a": 103,
+    "P": 4,
+    "p": [
+     0,
+     -2
+    ],
+    "R": 4,
+    "i": true,
+    "iii": true,
+    "all_windows_legal": false,
+    "front_rays_avoid_R": true,
+    "R_rows": [
+     19,
+     20
+    ],
+    "R_inside_band": true
+   },
+   {
+    "a": 175,
+    "P": 4,
+    "p": [
+     0,
+     2
+    ],
+    "R": 4,
+    "i": true,
+    "iii": true,
+    "all_windows_legal": false,
+    "front_rays_avoid_R": true,
+    "R_rows": [
+     20,
+     21
+    ],
+    "R_inside_band": true
+   },
+   {
+    "a": 327,
+    "P": 20,
+    "p": [
+     0,
+     -2
+    ],
+    "R": 12,
+    "i": true,
+    "iii": true,
+    "all_windows_legal": false,
+    "front_rays_avoid_R": true,
+    "R_rows": [
+     17,
+     20
+    ],
+    "R_inside_band": true
+   },
+   {
+    "a": 512,
+    "P": 4,
+    "p": [
+     0,
+     2
+    ],
+    "R": 4,
+    "i": true,
+    "iii": true,
+    "all_windows_legal": false,
+    "front_rays_avoid_R": true,
+    "R_rows": [
+     20,
+     22
+    ],
+    "R_inside_band": true
+   },
+   {
+    "a": 559,
+    "P": 4,
+    "p": [
+     0,
+     -2
+    ],
+    "R": 4,
+    "i": true,
+    "iii": true,
+    "all_windows_legal": false,
+    "front_rays_avoid_R": true,
+    "R_rows": [
+     19,
+     20
+    ],
+    "R_inside_band": true
+   },
+   {
+    "a": 623,
+    "P": 4,
+    "p": [
+     0,
+     2
+    ],
+    "R": 4,
+    "i": true,
+    "iii": true,
+    "all_windows_legal": false,
+    "front_rays_avoid_R": true,
+    "R_rows": [
+     20,
+     21
+    ],
+    "R_inside_band": true
+   },
+   {
+    "a": 775,
+    "P": 20,
+    "p": [
+     0,
+     -2
+    ],
+    "R": 12,
+    "i": true,
+    "iii": true,
+    "all_windows_legal": false,
+    "front_rays_avoid_R": true,
+    "R_rows": [
+     17,
+     20
+    ],
+    "R_inside_band": true
+   }
+  ],
+  "C_ok": true,
+  "D_ok": true,
+  "D_violations": 0
+ },
+ "core_region": "between",
+ "core_rows": [
+  -1,
+  8
+ ],
+ "F_U": true,
+ "F_W": true,
+ "F_detail": {
+  "U": {
+   "band_x_range": [
+    -9,
+    1
+   ],
+   "far_x_range": [
+    -9,
+    2
+   ]
+  },
+  "W": {
+   "band_x_range": [
+    -1,
+    9
+   ],
+   "far_x_range": [
+    -1,
+    9
+   ]
+  }
+ },
+ "T4_all": true,
+ "P_U": 56,
+ "P_W": 64,
+ "t0": 2414,
+ "ok": true,
+ "prediction": [
+  {
+   "i": 1,
+   "j": 0,
+   "t0": 2470,
+   "pred": 2470,
+   "ok_T": true,
+   "match": true
+  },
+  {
+   "i": 0,
+   "j": 1,
+   "t0": 2478,
+   "pred": 2478,
+   "ok_T": true,
+   "match": true
+  },
+  {
+   "i": 1,
+   "j": 1,
+   "t0": 2534,
+   "pred": 2534,
+   "ok_T": true,
+   "match": true
+  },
+  {
+   "i": 3,
+   "j": 2,
+   "t0": 2710,
+   "pred": 2710,
+   "ok_T": true,
+   "match": true
+  },
+  {
+   "i": 2,
+   "j": 5,
+   "t0": 2846,
+   "pred": 2846,
+   "ok_T": true,
+   "match": true
+  },
+  {
+   "i": 10,
+   "j": 10,
+   "t0": 3614,
+   "pred": 3614,
+   "ok_T": true,
+   "match": true
+  }
+ ],
+ "true_L": [
+  {
+   "d": -66,
+   "m": 72,
+   "true_ok": true,
+   "true_t0": 14901,
+   "pred_t0": 14901,
+   "true_drift": [
+    -2,
+    2
+   ],
+   "match": true,
+   "i": 0,
+   "j": 0
+  },
+  {
+   "d": -68,
+   "m": 78,
+   "true_ok": true,
+   "true_t0": 15189,
+   "pred_t0": 15189,
+   "true_drift": [
+    -2,
+    2
+   ],
+   "match": true,
+   "i": 1,
+   "j": 2
+  },
+  {
+   "d": -72,
+   "m": 80,
+   "true_ok": true,
+   "true_t0": 15445,
+   "pred_t0": 15445,
+   "true_drift": [
+    -2,
+    2
+   ],
+   "match": true,
+   "i": 3,
+   "j": 1
+  }
+ ]
+}

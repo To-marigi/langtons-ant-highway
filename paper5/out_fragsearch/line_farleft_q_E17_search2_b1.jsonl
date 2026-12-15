@@ -1,0 +1,15 @@
+{"a0": 40, "b0": 31, "ok": false, "fail": "no free band W", "U": [-34, -21], "W": null, "core_region": null, "P_U": null, "P_W": null, "t0": null}
+{"a0": 40, "b0": 33, "ok": true, "fail": null, "U": [-34, -21], "W": [14, 26], "core_region": "between", "P_U": 56, "P_W": 56, "t0": 2366}
+{"a0": 14, "b0": 33, "ok": false, "fail": "no free band U", "U": null, "W": [14, 26], "core_region": null, "P_U": null, "P_W": null, "t0": null}
+{"a0": 16, "b0": 33, "ok": false, "fail": "no free band U", "U": null, "W": [14, 26], "core_region": null, "P_U": null, "P_W": null, "t0": null}
+{"a0": 18, "b0": 33, "ok": false, "fail": "no free band U", "U": null, "W": [14, 26], "core_region": null, "P_U": null, "P_W": null, "t0": null}
+{"a0": 20, "b0": 33, "ok": false, "fail": "no free band U", "U": null, "W": [14, 26], "core_region": null, "P_U": null, "P_W": null, "t0": null}
+{"a0": 22, "b0": 33, "ok": false, "fail": "no free band U", "U": null, "W": [14, 26], "core_region": null, "P_U": null, "P_W": null, "t0": null}
+{"a0": 24, "b0": 33, "ok": false, "fail": "no free band U", "U": null, "W": [14, 26], "core_region": null, "P_U": null, "P_W": null, "t0": null}
+{"a0": 26, "b0": 33, "ok": false, "fail": "no free band U", "U": null, "W": [14, 26], "core_region": null, "P_U": null, "P_W": null, "t0": null}
+{"a0": 28, "b0": 33, "ok": false, "fail": "no free band U", "U": null, "W": [14, 26], "core_region": null, "P_U": null, "P_W": null, "t0": null}
+{"a0": 30, "b0": 33, "ok": false, "fail": "no free band U", "U": null, "W": [14, 26], "core_region": null, "P_U": null, "P_W": null, "t0": null}
+{"a0": 32, "b0": 33, "ok": false, "fail": "no free band U", "U": null, "W": [14, 26], "core_region": null, "P_U": null, "P_W": null, "t0": null}
+{"a0": 34, "b0": 33, "ok": false, "fail": "no free band U", "U": null, "W": [14, 26], "core_region": null, "P_U": null, "P_W": null, "t0": null}
+{"a0": 36, "b0": 33, "ok": false, "fail": "no free band U", "U": null, "W": [14, 26], "core_region": null, "P_U": null, "P_W": null, "t0": null}
+{"a0": 38, "b0": 33, "ok": false, "fail": "no free band U", "U": null, "W": [14, 26], "core_region": null, "P_U": null, "P_W": null, "t0": null}

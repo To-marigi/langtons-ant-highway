@@ -1,0 +1,307 @@
+  base vline:-32 9 False no stages
+  base vline:-32 11 False no stages
+  base vline:-32 13 False no stages
+  base vline:-32 15 False no stages
+  base vline:-32 17 False no free band
+  base vline:-32 19 False no free band
+  base vline:-32 21 False no free band
+  base vline:-32 23 False no free band
+  base vline:-32 25 False no free band
+  base vline:-32 27 False no free band
+  base vline:-32 29 False no free band
+  base vline:-32 31 False no free band
+  base vline:-32 33 False no free band
+  base vline:-32 35 False no free band
+  base vline:-32 37 False no free band
+  base vline:-32 39 False no free band
+  base vline:-32 41 False no free band
+  base vline:-32 43 False no free band
+  base vline:-32 45 False no free band
+  base vline:-32 47 False no free band
+  base vline:-32 49 True None
+vline:-32 1 True 49 True 17.3
+  base vline:-40 9 False no stages
+  base vline:-40 11 False no stages
+  base vline:-40 13 False no stages
+  base vline:-40 15 False no stages
+  base vline:-40 17 False no free band
+  base vline:-40 19 False no free band
+  base vline:-40 21 False no free band
+  base vline:-40 23 False no free band
+  base vline:-40 25 False no free band
+  base vline:-40 27 False no free band
+  base vline:-40 29 False no free band
+  base vline:-40 31 False no free band
+  base vline:-40 33 False no free band
+  base vline:-40 35 False no free band
+  base vline:-40 37 False no free band
+  base vline:-40 39 False no free band
+  base vline:-40 41 False no free band
+  base vline:-40 43 False no free band
+  base vline:-40 45 False no free band
+  base vline:-40 47 False no free band
+  base vline:-40 49 False no free band
+  base vline:-40 51 False no free band
+  base vline:-40 53 False no free band
+  base vline:-40 55 False no free band
+  base vline:-40 57 False no free band
+  base vline:-40 59 False no free band
+  base vline:-40 61 True None
+vline:-40 1 True 61 True 7.5
+  base vline:-48 9 False no stages
+  base vline:-48 11 False no stages
+  base vline:-48 13 False no stages
+  base vline:-48 15 False no stages
+  base vline:-48 17 False no stages
+  base vline:-48 19 False no stages
+  base vline:-48 21 False no stages
+  base vline:-48 23 False no stages
+  base vline:-48 25 False no free band
+  base vline:-48 27 False no free band
+  base vline:-48 29 False no free band
+  base vline:-48 31 False no free band
+  base vline:-48 33 False no free band
+  base vline:-48 35 False no free band
+  base vline:-48 37 False no free band
+  base vline:-48 39 False no free band
+  base vline:-48 41 False no free band
+  base vline:-48 43 False no free band
+  base vline:-48 45 False no free band
+  base vline:-48 47 False no free band
+  base vline:-48 49 False no free band
+  base vline:-48 51 False no free band
+  base vline:-48 53 False no free band
+  base vline:-48 55 False no free band
+  base vline:-48 57 False no free band
+  base vline:-48 59 False no free band
+  base vline:-48 61 False no free band
+  base vline:-48 63 False no free band
+  base vline:-48 65 False no free band
+  base vline:-48 67 False no free band
+  base vline:-48 69 True None
+vline:-48 1 True 69 True 8.2
+  base vline:-56 9 False no stages
+  base vline:-56 11 False no stages
+  base vline:-56 13 False no stages
+  base vline:-56 15 False no stages
+  base vline:-56 17 False no stages
+  base vline:-56 19 False no stages
+  base vline:-56 21 False no stages
+  base vline:-56 23 False no stages
+  base vline:-56 25 False no stages
+  base vline:-56 27 False no stages
+  base vline:-56 29 False no stages
+  base vline:-56 31 False no stages
+  base vline:-56 33 False no free band
+  base vline:-56 35 False no free band
+  base vline:-56 37 False no free band
+  base vline:-56 39 False no free band
+  base vline:-56 41 False no free band
+  base vline:-56 43 False no free band
+  base vline:-56 45 False no free band
+  base vline:-56 47 False no free band
+  base vline:-56 49 False no free band
+  base vline:-56 51 False no free band
+  base vline:-56 53 False no free band
+  base vline:-56 55 False no free band
+  base vline:-56 57 False no free band
+  base vline:-56 59 False no free band
+  base vline:-56 61 False no free band
+  base vline:-56 63 False no free band
+  base vline:-56 65 False no free band
+  base vline:-56 67 False no free band
+  base vline:-56 69 False no free band
+  base vline:-56 71 False no free band
+  base vline:-56 73 False no free band
+  base vline:-56 75 False no free band
+  base vline:-56 77 True None
+vline:-56 1 True 77 True 9.7
+  base vline:-64 9 False no stages
+  base vline:-64 11 False no stages
+  base vline:-64 13 False no stages
+  base vline:-64 15 False no stages
+  base vline:-64 17 False no stages
+  base vline:-64 19 False no stages
+  base vline:-64 21 False no stages
+  base vline:-64 23 False no stages
+  base vline:-64 25 False no stages
+  base vline:-64 27 False no stages
+  base vline:-64 29 False no stages
+  base vline:-64 31 False no stages
+  base vline:-64 33 False no stages
+  base vline:-64 35 False no stages
+  base vline:-64 37 False no stages
+  base vline:-64 39 False no stages
+  base vline:-64 41 False no free band
+  base vline:-64 43 False no free band
+  base vline:-64 45 False no free band
+  base vline:-64 47 False no free band
+  base vline:-64 49 False no free band
+  base vline:-64 51 False no free band
+  base vline:-64 53 False no free band
+  base vline:-64 55 False no free band
+  base vline:-64 57 False no free band
+  base vline:-64 59 False no free band
+  base vline:-64 61 False no free band
+  base vline:-64 63 False no free band
+  base vline:-64 65 False no free band
+  base vline:-64 67 False no free band
+  base vline:-64 69 False no free band
+  base vline:-64 71 False no free band
+  base vline:-64 73 False no free band
+  base vline:-64 75 False no free band
+  base vline:-64 77 False no free band
+  base vline:-64 79 False no free band
+  base vline:-64 81 False no free band
+  base vline:-64 83 False no free band
+  base vline:-64 85 True None
+vline:-64 1 True 85 True 25.1
+  base vline:-43 8 False no stages
+  base vline:-43 10 False no stages
+  base vline:-43 12 False no stages
+  base vline:-43 14 False no stages
+  base vline:-43 16 False no stages
+  base vline:-43 18 False no free band
+  base vline:-43 20 False no free band
+  base vline:-43 22 False no free band
+  base vline:-43 24 False no free band
+  base vline:-43 26 False no free band
+  base vline:-43 28 False no free band
+  base vline:-43 30 False no free band
+  base vline:-43 32 False no free band
+  base vline:-43 34 False no free band
+  base vline:-43 36 False no free band
+  base vline:-43 38 False no free band
+  base vline:-43 40 False no free band
+  base vline:-43 42 False no free band
+  base vline:-43 44 False no free band
+  base vline:-43 46 False no free band
+  base vline:-43 48 False no free band
+  base vline:-43 50 False no free band
+  base vline:-43 52 False no free band
+  base vline:-43 54 True None
+vline:-43 0 True 54 True 6.7
+  base vline:-59 8 False no stages
+  base vline:-59 10 False no stages
+  base vline:-59 12 False no stages
+  base vline:-59 14 False no stages
+  base vline:-59 16 False no stages
+  base vline:-59 18 False no stages
+  base vline:-59 20 False no stages
+  base vline:-59 22 False no stages
+  base vline:-59 24 False no stages
+  base vline:-59 26 False no stages
+  base vline:-59 28 False no stages
+  base vline:-59 30 False no stages
+  base vline:-59 32 False no stages
+  base vline:-59 34 False no free band
+  base vline:-59 36 False no free band
+  base vline:-59 38 False no free band
+  base vline:-59 40 False no free band
+  base vline:-59 42 False no free band
+  base vline:-59 44 False no free band
+  base vline:-59 46 False no free band
+  base vline:-59 48 False no free band
+  base vline:-59 50 False no free band
+  base vline:-59 52 False no free band
+  base vline:-59 54 False no free band
+  base vline:-59 56 False no free band
+  base vline:-59 58 False no free band
+  base vline:-59 60 False no free band
+  base vline:-59 62 False no free band
+  base vline:-59 64 False no free band
+  base vline:-59 66 True None
+vline:-59 0 True 66 True 13.6
+  base vline:-29 9 False no free band
+  base vline:-29 11 False no free band
+  base vline:-29 13 False no free band
+  base vline:-29 15 False no free band
+  base vline:-29 17 False no free band
+  base vline:-29 19 False no free band
+  base vline:-29 21 False no free band
+  base vline:-29 23 False no free band
+  base vline:-29 25 False no free band
+  base vline:-29 27 False no free band
+  base vline:-29 29 False no free band
+  base vline:-29 31 False no free band
+  base vline:-29 33 False no free band
+  base vline:-29 35 False no free band
+  base vline:-29 37 False no free band
+  base vline:-29 39 False no free band
+  base vline:-29 41 False no free band
+  base vline:-29 43 False no free band
+  base vline:-29 45 False no free band
+  base vline:-29 47 False no free band
+  base vline:-29 49 False no free band
+  base vline:-29 51 True None
+vline:-29 1 True 51 True 7.4
+  base vline:-45 9 False no stages
+  base vline:-45 11 False no stages
+  base vline:-45 13 False no stages
+  base vline:-45 15 False no stages
+  base vline:-45 17 False no stages
+  base vline:-45 19 False no free band
+  base vline:-45 21 False no free band
+  base vline:-45 23 False no free band
+  base vline:-45 25 False no free band
+  base vline:-45 27 False no free band
+  base vline:-45 29 False no free band
+  base vline:-45 31 False no free band
+  base vline:-45 33 False no free band
+  base vline:-45 35 False no free band
+  base vline:-45 37 False no free band
+  base vline:-45 39 False no free band
+  base vline:-45 41 False no free band
+  base vline:-45 43 False no free band
+  base vline:-45 45 False no free band
+  base vline:-45 47 False no free band
+  base vline:-45 49 False no free band
+  base vline:-45 51 False no free band
+  base vline:-45 53 False no free band
+  base vline:-45 55 False no free band
+  base vline:-45 57 False no free band
+  base vline:-45 59 False no free band
+  base vline:-45 61 False no free band
+  base vline:-45 63 False no free band
+  base vline:-45 65 False no free band
+  base vline:-45 67 False no free band
+  base vline:-45 69 False no free band
+  base vline:-45 71 True None
+vline:-45 1 True 71 True 17.9
+  base vline:-61 9 False no stages
+  base vline:-61 11 False no stages
+  base vline:-61 13 False no stages
+  base vline:-61 15 False no stages
+  base vline:-61 17 False no stages
+  base vline:-61 19 False no stages
+  base vline:-61 21 False no stages
+  base vline:-61 23 False no stages
+  base vline:-61 25 False no stages
+  base vline:-61 27 False no stages
+  base vline:-61 29 False no stages
+  base vline:-61 31 False no stages
+  base vline:-61 33 False no stages
+  base vline:-61 35 False no free band
+  base vline:-61 37 False no free band
+  base vline:-61 39 False no free band
+  base vline:-61 41 False no free band
+  base vline:-61 43 False no free band
+  base vline:-61 45 False no free band
+  base vline:-61 47 False no free band
+  base vline:-61 49 False no free band
+  base vline:-61 51 False no free band
+  base vline:-61 53 False no free band
+  base vline:-61 55 False no free band
+  base vline:-61 57 False no free band
+  base vline:-61 59 False no free band
+  base vline:-61 61 False no free band
+  base vline:-61 63 False no free band
+  base vline:-61 65 False no free band
+  base vline:-61 67 False no free band
+  base vline:-61 69 False no free band
+  base vline:-61 71 False no free band
+  base vline:-61 73 False no free band
+  base vline:-61 75 False no free band
+  base vline:-61 77 False no free band
+  base vline:-61 79 True None
+vline:-61 1 True 79 True 22.7

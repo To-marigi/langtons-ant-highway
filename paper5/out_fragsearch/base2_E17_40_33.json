@@ -1,0 +1,548 @@
+{
+ "a0": 40,
+ "b0": 33,
+ "parity": "E",
+ "X": 17,
+ "base": {
+  "a": 40,
+  "b": 33,
+  "X": 17,
+  "parity": "E",
+  "t0": 2366,
+  "a_cert": 2464,
+  "k": 0,
+  "phase": 98,
+  "proxy_retries": 0,
+  "drift": [
+   -2,
+   2
+  ],
+  "p0": [
+   -5,
+   -1
+  ],
+  "xmax_before_cert": 8,
+  "xmax_to_end": 8,
+  "Phi_x": [
+   -13,
+   -8
+  ],
+  "Phi_rows": [
+   1,
+   8
+  ],
+  "T2": true,
+  "T3": true,
+  "T4a": true,
+  "T4b": false,
+  "ok": true
+ },
+ "stages": [
+  [
+   4,
+   2,
+   14
+  ],
+  [
+   20,
+   -2,
+   11
+  ],
+  [
+   4,
+   2,
+   14
+  ],
+  [
+   4,
+   -2,
+   14
+  ],
+  [
+   4,
+   2,
+   14
+  ],
+  [
+   20,
+   -2,
+   13
+  ],
+  [
+   4,
+   -2,
+   18
+  ],
+  [
+   20,
+   2,
+   18
+  ],
+  [
+   4,
+   -2,
+   18
+  ],
+  [
+   4,
+   2,
+   18
+  ],
+  [
+   4,
+   -2,
+   15
+  ],
+  [
+   20,
+   2,
+   16
+  ]
+ ],
+ "U": [
+  -34,
+  -21
+ ],
+ "W": [
+  14,
+  26
+ ],
+ "outside_rows": [
+  -43,
+  35
+ ],
+ "band_U": {
+  "band": [
+   -34,
+   -21
+  ],
+  "Y": -28,
+  "crossing_stages": [
+   [
+    4,
+    -2,
+    18
+   ],
+   [
+    20,
+    2,
+    18
+   ],
+   [
+    4,
+    -2,
+    18
+   ],
+   [
+    4,
+    2,
+    18
+   ],
+   [
+    4,
+    -2,
+    15
+   ],
+   [
+    20,
+    2,
+    16
+   ]
+  ],
+  "P_cross": 56,
+  "C": [
+   {
+    "a": 964,
+    "P": 4,
+    "p": [
+     0,
+     -2
+    ],
+    "R": 4,
+    "i": true,
+    "iii": true,
+    "all_windows_legal": false,
+    "front_rays_avoid_R": true,
+    "R_rows": [
+     -30,
+     -28
+    ],
+    "R_inside_band": true
+   },
+   {
+    "a": 1138,
+    "P": 20,
+    "p": [
+     0,
+     2
+    ],
+    "R": 11,
+    "i": true,
+    "iii": true,
+    "all_windows_legal": false,
+    "front_rays_avoid_R": true,
+    "R_rows": [
+     -30,
+     -27
+    ],
+    "R_inside_band": true
+   },
+   {
+    "a": 1552,
+    "P": 4,
+    "p": [
+     0,
+     -2
+    ],
+    "R": 4,
+    "i": true,
+    "iii": true,
+    "all_windows_legal": false,
+    "front_rays_avoid_R": true,
+    "R_rows": [
+     -30,
+     -28
+    ],
+    "R_inside_band": true
+   },
+   {
+    "a": 1607,
+    "P": 4,
+    "p": [
+     0,
+     2
+    ],
+    "R": 4,
+    "i": true,
+    "iii": true,
+    "all_windows_legal": false,
+    "front_rays_avoid_R": true,
+    "R_rows": [
+     -28,
+     -27
+    ],
+    "R_inside_band": true
+   },
+   {
+    "a": 1904,
+    "P": 4,
+    "p": [
+     0,
+     -2
+    ],
+    "R": 4,
+    "i": true,
+    "iii": true,
+    "all_windows_legal": false,
+    "front_rays_avoid_R": true,
+    "R_rows": [
+     -30,
+     -28
+    ],
+    "R_inside_band": true
+   },
+   {
+    "a": 2079,
+    "P": 20,
+    "p": [
+     0,
+     2
+    ],
+    "R": 12,
+    "i": true,
+    "iii": true,
+    "all_windows_legal": false,
+    "front_rays_avoid_R": true,
+    "R_rows": [
+     -28,
+     -25
+    ],
+    "R_inside_band": true
+   }
+  ],
+  "C_ok": true,
+  "D_ok": true,
+  "D_violations": 0
+ },
+ "band_W": {
+  "band": [
+   14,
+   26
+  ],
+  "Y": 20,
+  "crossing_stages": [
+   [
+    4,
+    2,
+    14
+   ],
+   [
+    20,
+    -2,
+    11
+   ],
+   [
+    4,
+    2,
+    14
+   ],
+   [
+    4,
+    -2,
+    14
+   ],
+   [
+    4,
+    2,
+    14
+   ],
+   [
+    20,
+    -2,
+    13
+   ]
+  ],
+  "P_cross": 56,
+  "C": [
+   {
+    "a": 56,
+    "P": 4,
+    "p": [
+     0,
+     2
+    ],
+    "R": 4,
+    "i": true,
+    "iii": true,
+    "all_windows_legal": false,
+    "front_rays_avoid_R": true,
+    "R_rows": [
+     20,
+     22
+    ],
+    "R_inside_band": true
+   },
+   {
+    "a": 230,
+    "P": 20,
+    "p": [
+     0,
+     -2
+    ],
+    "R": 11,
+    "i": true,
+    "iii": true,
+    "all_windows_legal": false,
+    "front_rays_avoid_R": true,
+    "R_rows": [
+     19,
+     22
+    ],
+    "R_inside_band": true
+   },
+   {
+    "a": 432,
+    "P": 4,
+    "p": [
+     0,
+     2
+    ],
+    "R": 4,
+    "i": true,
+    "iii": true,
+    "all_windows_legal": false,
+    "front_rays_avoid_R": true,
+    "R_rows": [
+     20,
+     22
+    ],
+    "R_inside_band": true
+   },
+   {
+    "a": 487,
+    "P": 4,
+    "p": [
+     0,
+     -2
+    ],
+    "R": 4,
+    "i": true,
+    "iii": true,
+    "all_windows_legal": false,
+    "front_rays_avoid_R": true,
+    "R_rows": [
+     19,
+     20
+    ],
+    "R_inside_band": true
+   },
+   {
+    "a": 551,
+    "P": 4,
+    "p": [
+     0,
+     2
+    ],
+    "R": 4,
+    "i": true,
+    "iii": true,
+    "all_windows_legal": false,
+    "front_rays_avoid_R": true,
+    "R_rows": [
+     20,
+     21
+    ],
+    "R_inside_band": true
+   },
+   {
+    "a": 727,
+    "P": 20,
+    "p": [
+     0,
+     -2
+    ],
+    "R": 12,
+    "i": true,
+    "iii": true,
+    "all_windows_legal": false,
+    "front_rays_avoid_R": true,
+    "R_rows": [
+     17,
+     20
+    ],
+    "R_inside_band": true
+   }
+  ],
+  "C_ok": true,
+  "D_ok": true,
+  "D_violations": 0
+ },
+ "core_region": "between",
+ "core_rows": [
+  -1,
+  8
+ ],
+ "F_U": true,
+ "F_W": true,
+ "F_detail": {
+  "U": {
+   "band_x_range": [
+    -9,
+    1
+   ],
+   "far_x_range": [
+    -9,
+    2
+   ]
+  },
+  "W": {
+   "band_x_range": [
+    -1,
+    9
+   ],
+   "far_x_range": [
+    -2,
+    9
+   ]
+  }
+ },
+ "T4_all": true,
+ "P_U": 56,
+ "P_W": 56,
+ "t0": 2366,
+ "ok": true,
+ "prediction": [
+  {
+   "i": 1,
+   "j": 0,
+   "t0": 2422,
+   "pred": 2422,
+   "ok_T": true,
+   "match": true
+  },
+  {
+   "i": 0,
+   "j": 1,
+   "t0": 2422,
+   "pred": 2422,
+   "ok_T": true,
+   "match": true
+  },
+  {
+   "i": 1,
+   "j": 1,
+   "t0": 2478,
+   "pred": 2478,
+   "ok_T": true,
+   "match": true
+  },
+  {
+   "i": 3,
+   "j": 2,
+   "t0": 2646,
+   "pred": 2646,
+   "ok_T": true,
+   "match": true
+  },
+  {
+   "i": 2,
+   "j": 5,
+   "t0": 2758,
+   "pred": 2758,
+   "ok_T": true,
+   "match": true
+  },
+  {
+   "i": 10,
+   "j": 10,
+   "t0": 3486,
+   "pred": 3486,
+   "ok_T": true,
+   "match": true
+  }
+ ],
+ "true_L": [
+  {
+   "d": -66,
+   "m": 73,
+   "true_ok": true,
+   "true_t0": 14853,
+   "pred_t0": 14853,
+   "true_drift": [
+    -2,
+    2
+   ],
+   "match": true,
+   "i": 0,
+   "j": 0
+  },
+  {
+   "d": -68,
+   "m": 79,
+   "true_ok": true,
+   "true_t0": 15125,
+   "pred_t0": 15125,
+   "true_drift": [
+    -2,
+    2
+   ],
+   "match": true,
+   "i": 1,
+   "j": 2
+  },
+  {
+   "d": -72,
+   "m": 81,
+   "true_ok": true,
+   "true_t0": 15389,
+   "pred_t0": 15389,
+   "true_drift": [
+    -2,
+    2
+   ],
+   "match": true,
+   "i": 3,
+   "j": 1
+  }
+ ]
+}
