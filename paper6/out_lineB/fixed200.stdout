@@ -1,0 +1,2 @@
+{'fixed': ['P3h4', 10], 'm': 200, 'build_stop': None, 'skeleton_ok': True, 'triggers_match': True, 'poses_match': True, 'no_illegal_after_last_cert': True, 'gap_real': 61, 'gap_bound': 61, 'fail_why': {}, 'steps': [[-24, 24]], 't_end': 296136}
+{'fixed': ['P3h0', 25], 'm': 200, 'build_stop': None, 'skeleton_ok': True, 'triggers_match': True, 'poses_match': True, 'no_illegal_after_last_cert': True, 'gap_real': 61, 'gap_bound': 61, 'fail_why': {}, 'steps': [[-78, 62]], 't_end': 2265736}

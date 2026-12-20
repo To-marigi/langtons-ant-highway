@@ -1,0 +1,50 @@
+[
+ {
+  "trial": 0,
+  "m": 3,
+  "build_stop": null,
+  "skeleton_ok": true,
+  "skeleton_why": null,
+  "n_events": 3,
+  "triggers_match": true,
+  "gap_real": 61,
+  "gap_bound": 61,
+  "last_illegal": 42697,
+  "t_end": 72853,
+  "hs": [
+   "P3h11",
+   "P3h15",
+   "P3h16"
+  ],
+  "extent": [
+   -379,
+   -117,
+   -49,
+   92
+  ]
+ },
+ {
+  "trial": 1,
+  "m": 3,
+  "build_stop": null,
+  "skeleton_ok": true,
+  "skeleton_why": null,
+  "n_events": 3,
+  "triggers_match": true,
+  "gap_real": 61,
+  "gap_bound": 61,
+  "last_illegal": 71343,
+  "t_end": 101495,
+  "hs": [
+   "P3h6",
+   "P3h17",
+   "P3h20"
+  ],
+  "extent": [
+   -450,
+   -160,
+   101,
+   264
+  ]
+ }
+]

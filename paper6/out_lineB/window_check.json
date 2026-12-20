@@ -1,0 +1,149 @@
+[
+ {
+  "family": "P3h1:20,P3h15:20",
+  "p": 2,
+  "hypotheses": true,
+  "rot_sum_mod4": 0,
+  "D": [
+   -101,
+   -7
+  ],
+  "D2": 10250,
+  "vD": [
+   188,
+   216
+  ],
+  "w": 2,
+  "w_b": 2,
+  "w_t": 1,
+  "n0": 1,
+  "n0b": 1,
+  "N_star": 1,
+  "W": 2,
+  "M_star": 5,
+  "finite_pass_1_to_Mstar_plus_p": true,
+  "finite_pass_list": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "gap_bound": 100,
+  "check_translate_rays": true,
+  "check_translate_objs": true,
+  "check_translate_local": true,
+  "period_time": 20790,
+  "NCHK": 28
+ },
+ {
+  "family": "P3h4:10",
+  "p": 1,
+  "hypotheses": true,
+  "rot_sum_mod4": 0,
+  "D": [
+   -24,
+   24
+  ],
+  "D2": 1152,
+  "vD": [
+   96
+  ],
+  "w": 2,
+  "w_b": 2,
+  "w_t": 1,
+  "n0": 1,
+  "n0b": 1,
+  "N_star": 1,
+  "W": 2,
+  "M_star": 4,
+  "finite_pass_1_to_Mstar_plus_p": true,
+  "finite_pass_list": [
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "gap_bound": 61,
+  "check_translate_rays": true,
+  "check_translate_objs": true,
+  "check_translate_local": true,
+  "period_time": 1280,
+  "NCHK": 20
+ },
+ {
+  "family": "P3h5:10",
+  "p": 1,
+  "hypotheses": true,
+  "rot_sum_mod4": 0,
+  "D": [
+   -24,
+   24
+  ],
+  "D2": 1152,
+  "vD": [
+   96
+  ],
+  "w": 2,
+  "w_b": 2,
+  "w_t": 1,
+  "n0": 1,
+  "n0b": 1,
+  "N_star": 1,
+  "W": 2,
+  "M_star": 4,
+  "finite_pass_1_to_Mstar_plus_p": true,
+  "finite_pass_list": [
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "gap_bound": 61,
+  "check_translate_rays": true,
+  "check_translate_objs": true,
+  "check_translate_local": true,
+  "period_time": 1268,
+  "NCHK": 20
+ },
+ {
+  "family": "P3h0:25",
+  "p": 1,
+  "hypotheses": true,
+  "rot_sum_mod4": 0,
+  "D": [
+   -78,
+   62
+  ],
+  "D2": 9928,
+  "vD": [
+   280
+  ],
+  "w": 2,
+  "w_b": 2,
+  "w_t": 1,
+  "n0": 1,
+  "n0b": 1,
+  "N_star": 1,
+  "W": 2,
+  "M_star": 4,
+  "finite_pass_1_to_Mstar_plus_p": true,
+  "finite_pass_list": [
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "gap_bound": 61,
+  "check_translate_rays": true,
+  "check_translate_objs": true,
+  "check_translate_local": true,
+  "period_time": 11128,
+  "NCHK": 20
+ }
+]

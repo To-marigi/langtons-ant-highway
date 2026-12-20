@@ -1,0 +1,614 @@
+{"chain": 0, "extra": [[82, -2]], "srcs": ["e"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 4}
+{"chain": 0, "extra": [[249, -387], [-119, 245]], "srcs": ["c", "b"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 3}
+{"chain": 0, "extra": [[94, -227], [-56, 131]], "srcs": ["c", "e"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 5}
+{"chain": 0, "extra": [[-337, 242], [191, -322]], "srcs": ["a", "c"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 4}
+{"chain": 0, "extra": [[-332, 465]], "srcs": ["e"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 4}
+{"chain": 0, "extra": [[-179, 171]], "srcs": ["e"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 4}
+{"chain": 0, "extra": [[-262, 316], [-201, 328]], "srcs": ["b", "a"], "ok": true, "m": [true, true, 1, true], "gap": 61, "bound": 61, "n_ev": 3}
+{"chain": 0, "extra": [[-89, 64]], "srcs": ["b"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 1}
+{"chain": 0, "extra": [[-192, 318]], "srcs": ["a"], "ok": true, "m": [true, true, 1, true], "gap": 61, "bound": 61, "n_ev": 3}
+{"chain": 0, "extra": [[14, 42], [-129, 258], [-513, -21]], "srcs": ["e", "a", "e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 3}
+{"chain": 0, "extra": [[-338, 111]], "srcs": ["e"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 4}
+{"chain": 0, "extra": [[-501, 397]], "srcs": ["e"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 4}
+{"chain": 0, "extra": [[-332, 307], [-28, 2], [-32, -104]], "srcs": ["e", "b", "c"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 6}
+{"chain": 0, "extra": [[-314, 262], [-93, -38]], "srcs": ["a", "c"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 4}
+{"chain": 0, "extra": [[-365, 205], [-282, 300]], "srcs": ["a", "b"], "ok": true, "m": [true, true, true, true], "gap": 66, "bound": 66, "n_ev": 4}
+{"chain": 0, "extra": [[4, -25], [-161, 280]], "srcs": ["d", "a"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 4}
+{"chain": 1, "extra": [[-376, -511]], "srcs": ["c"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 4}
+{"chain": 1, "extra": [[-217, -261]], "srcs": ["e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 3}
+{"chain": 1, "extra": [[-611, -747], [-26, -152]], "srcs": ["c", "b"], "ok": true, "m": [true, true, 1, true], "gap": 61, "bound": 61, "n_ev": 3}
+{"chain": 1, "extra": [[-83, -16], [-60, -117], [-127, 131]], "srcs": ["a", "b", "e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 4}
+{"chain": 1, "extra": [[-263, 152]], "srcs": ["e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 3}
+{"chain": 1, "extra": [[71, 13], [-124, -77], [-627, -766]], "srcs": ["e", "b", "c"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 4}
+{"chain": 1, "extra": [[79, -93], [15, 122], [-75, -101]], "srcs": ["e", "e", "a"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 3}
+{"chain": 1, "extra": [[107, -52], [-158, -88]], "srcs": ["e", "e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 3}
+{"chain": 1, "extra": [[-60, -124], [-314, -447]], "srcs": ["b", "c"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 4}
+{"chain": 1, "extra": [[-149, -199]], "srcs": ["e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 3}
+{"chain": 1, "extra": [[-208, -283], [-89, -12], [-111, -95]], "srcs": ["e", "b", "a"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 3}
+{"chain": 2, "extra": [[390, -571], [-161, -56], [-147, -157]], "srcs": ["e", "a", "b"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 2}
+{"chain": 2, "extra": [[778, -1069]], "srcs": ["c"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 8}
+{"chain": 2, "extra": [[707, -994], [79, -309], [579, -867]], "srcs": ["c", "e", "c"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 9}
+{"chain": 2, "extra": [[138, -437], [176, -478], [20, 150]], "srcs": ["a", "a", "e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 8}
+{"chain": 2, "extra": [[815, -1106], [364, -649], [250, 102]], "srcs": ["c", "c", "e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 8}
+{"chain": 2, "extra": [[43, -349], [-162, -652]], "srcs": ["b", "e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 5}
+{"chain": 2, "extra": [[758, -1054]], "srcs": ["c"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 8}
+{"chain": 2, "extra": [[575, -866], [172, -480], [165, -469]], "srcs": ["c", "a", "a"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 6}
+{"chain": 2, "extra": [[-321, -456]], "srcs": ["e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 7}
+{"chain": 2, "extra": [[-105, -130], [-168, -64], [-189, -111]], "srcs": ["e", "b", "a"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 2}
+{"chain": 2, "extra": [[464, -746]], "srcs": ["c"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 7}
+{"chain": 2, "extra": [[157, -456], [743, -1034], [95, -460]], "srcs": ["b", "c", "e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 8}
+{"chain": 2, "extra": [[177, -480]], "srcs": ["b"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 6}
+{"chain": 3, "extra": [[-154, 187]], "srcs": ["e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 5}
+{"chain": 3, "extra": [[75, 158], [-76, 106], [114, 459]], "srcs": ["e", "e", "c"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 5}
+{"chain": 3, "extra": [[-229, 191]], "srcs": ["e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 4}
+{"chain": 3, "extra": [[-233, 63], [-267, -5]], "srcs": ["a", "e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 3}
+{"chain": 3, "extra": [[-238, 37], [226, 571], [-46, -169]], "srcs": ["e", "c", "e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 5}
+{"chain": 3, "extra": [[-128, -19]], "srcs": ["a"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 5}
+{"chain": 3, "extra": [[-407, 97], [-126, -12]], "srcs": ["e", "a"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 2}
+{"chain": 3, "extra": [[8, 356], [-290, 181]], "srcs": ["c", "e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 5}
+{"chain": 3, "extra": [[231, 575], [286, 639], [-250, 21]], "srcs": ["c", "c", "e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 5}
+{"chain": 3, "extra": [[-194, 22], [-227, 121]], "srcs": ["a", "a"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 3}
+{"chain": 3, "extra": [[81, 6]], "srcs": ["e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 4}
+{"chain": 3, "extra": [[-131, -21]], "srcs": ["b"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 2}
+{"chain": 3, "extra": [[-378, -110]], "srcs": ["e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 4}
+{"chain": 3, "extra": [[-255, 256]], "srcs": ["e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 4}
+{"chain": 3, "extra": [[-331, -179], [-192, 128]], "srcs": ["e", "e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 4}
+{"chain": 3, "extra": [[-291, -174]], "srcs": ["e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 4}
+{"chain": 3, "extra": [[-192, 18], [-75, 270], [-102, 6]], "srcs": ["b", "c", "b"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 4}
+{"chain": 3, "extra": [[11, -23], [-7, 341]], "srcs": ["d", "c"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 5}
+{"chain": 4, "extra": [[-200, -31], [9, 199]], "srcs": ["e", "b"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 5}
+{"chain": 4, "extra": [[14, 205], [-84, -1]], "srcs": ["a", "e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 4}
+{"chain": 4, "extra": [[-23, 94], [-118, 222]], "srcs": ["e", "e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 4}
+{"chain": 4, "extra": [[318, -109]], "srcs": ["c"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 5}
+{"chain": 4, "extra": [[-72, 164], [-66, 202], [-66, 174]], "srcs": ["b", "e", "a"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 5}
+{"chain": 4, "extra": [[-260, 133], [20, 180], [-72, 156]], "srcs": ["e", "b", "a"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 2}
+{"chain": 4, "extra": [[139, 110]], "srcs": ["e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 4}
+{"chain": 4, "extra": [[-73, 157]], "srcs": ["a"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 2}
+{"chain": 4, "extra": [[-94, 80]], "srcs": ["b"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 4}
+{"chain": 4, "extra": [[526, -313], [-246, 121]], "srcs": ["c", "e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 5}
+{"chain": 4, "extra": [[-162, 36], [71, 258]], "srcs": ["e", "e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 4}
+{"chain": 4, "extra": [[-88, 73], [-58, 213]], "srcs": ["a", "e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 4}
+{"chain": 4, "extra": [[-63, 175]], "srcs": ["b"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 4}
+{"chain": 4, "extra": [[87, 51]], "srcs": ["e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 4}
+{"chain": 4, "extra": [[484, -270], [29, -2]], "srcs": ["c", "d"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 5}
+{"chain": 4, "extra": [[-209, 89]], "srcs": ["e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 4}
+{"chain": 4, "extra": [[621, -411], [-63, 39]], "srcs": ["c", "a"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 1}
+{"chain": 4, "extra": [[-82, 62]], "srcs": ["b"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 2}
+{"chain": 4, "extra": [[256, -44]], "srcs": ["c"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 5}
+{"chain": 5, "extra": [[-271, -110], [-38, 18], [266, -388]], "srcs": ["e", "a", "c"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 9}
+{"chain": 5, "extra": [[-455, 124]], "srcs": ["e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 8}
+{"chain": 5, "extra": [[-344, 94], [128, -247], [-122, 94]], "srcs": ["a", "c", "a"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 2}
+{"chain": 5, "extra": [[-247, -39]], "srcs": ["b"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 9}
+{"chain": 5, "extra": [[-250, -31]], "srcs": ["a"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 8}
+{"chain": 5, "extra": [[-199, -98], [-174, -146]], "srcs": ["b", "e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 8}
+{"chain": 5, "extra": [[182, -300], [-219, -66]], "srcs": ["c", "b"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 6}
+{"chain": 5, "extra": [[-202, -253]], "srcs": ["e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 8}
+{"chain": 5, "extra": [[-20, -10]], "srcs": ["d"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 8}
+{"chain": 5, "extra": [[-293, 3]], "srcs": ["b"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 4}
+{"chain": 5, "extra": [[564, -680]], "srcs": ["c"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 9}
+{"chain": 5, "extra": [[65, -279], [-299, 11]], "srcs": ["e", "b"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 4}
+{"chain": 5, "extra": [[-219, -71], [-239, -12]], "srcs": ["b", "e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 5}
+{"chain": 5, "extra": [[226, -346], [630, -753]], "srcs": ["c", "c"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 9}
+{"chain": 5, "extra": [[-137, 112], [-177, 150]], "srcs": ["b", "b"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 2}
+{"chain": 5, "extra": [[407, -529], [630, -750], [403, -518]], "srcs": ["c", "c", "c"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 9}
+{"chain": 6, "extra": [[-355, 138], [-373, 190]], "srcs": ["e", "b"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 6}
+{"chain": 6, "extra": [[-350, 306]], "srcs": ["e"], "ok": true, "m": [true, true, true, true], "gap": 66, "bound": 66, "n_ev": 7}
+{"chain": 6, "extra": [[-3, 671]], "srcs": ["c"], "ok": true, "m": [true, true, true, true], "gap": 66, "bound": 66, "n_ev": 8}
+{"chain": 6, "extra": [[-250, 212]], "srcs": ["a"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 3}
+{"chain": 6, "extra": [[-87, 587]], "srcs": ["c"], "ok": true, "m": [true, true, true, true], "gap": 66, "bound": 66, "n_ev": 8}
+{"chain": 6, "extra": [[-151, 109]], "srcs": ["b"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 2}
+{"chain": 6, "extra": [[-315, 191]], "srcs": ["b"], "ok": true, "m": [true, true, true, true], "gap": 66, "bound": 66, "n_ev": 7}
+{"chain": 7, "extra": [[-480, 226]], "srcs": ["a"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 6}
+{"chain": 7, "extra": [[-6, 763], [-20, -12], [-461, 43]], "srcs": ["c", "d", "e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 7}
+{"chain": 7, "extra": [[-138, 191]], "srcs": ["e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 6}
+{"chain": 7, "extra": [[-182, 581]], "srcs": ["c"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 7}
+{"chain": 7, "extra": [[-79, 67], [-414, -15], [-63, 39]], "srcs": ["a", "e", "a"], "ok": true, "m": [true, true, 1, true], "gap": 61, "bound": 61, "n_ev": 1}
+{"chain": 7, "extra": [[-39, 730], [-621, 89]], "srcs": ["c", "e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 7}
+{"chain": 7, "extra": [[-496, 237], [-504, 262]], "srcs": ["b", "a"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 5}
+{"chain": 7, "extra": [[63, 830], [-52, -51]], "srcs": ["c", "e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 7}
+{"chain": 7, "extra": [[-230, 534], [47, 816]], "srcs": ["c", "c"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 7}
+{"chain": 7, "extra": [[-270, 241], [-70, 180]], "srcs": ["b", "e"], "ok": true, "m": [true, true, 1, true], "gap": 61, "bound": 61, "n_ev": 3}
+{"chain": 7, "extra": [[-388, 183]], "srcs": ["a"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 4}
+{"chain": 7, "extra": [[-159, 607], [-179, 36], [-116, 648]], "srcs": ["c", "e", "c"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 7}
+{"chain": 7, "extra": [[-461, 23]], "srcs": ["e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 6}
+{"chain": 7, "extra": [[-500, 261], [-302, 271], [-133, 113]], "srcs": ["b", "b", "a"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 2}
+{"chain": 7, "extra": [[-284, 487]], "srcs": ["c"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 7}
+{"chain": 7, "extra": [[-367, 204]], "srcs": ["a"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 4}
+{"chain": 7, "extra": [[-68, 40], [-309, 272]], "srcs": ["b", "a"], "ok": true, "m": [true, true, 1, true], "gap": 61, "bound": 61, "n_ev": 1}
+{"chain": 8, "extra": [[-47, -210], [-92, -161], [-383, -97]], "srcs": ["c", "c", "e"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 8}
+{"chain": 8, "extra": [[-80, -178]], "srcs": ["c"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 8}
+{"chain": 8, "extra": [[-414, 157], [-393, 211], [-50, 29]], "srcs": ["b", "b", "a"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 1}
+{"chain": 8, "extra": [[320, -578]], "srcs": ["c"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 8}
+{"chain": 8, "extra": [[-213, -52], [20, 193]], "srcs": ["c", "e"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 7}
+{"chain": 8, "extra": [[-252, 232]], "srcs": ["a"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 7}
+{"chain": 8, "extra": [[182, -442]], "srcs": ["c"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 8}
+{"chain": 8, "extra": [[162, -422]], "srcs": ["c"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 8}
+{"chain": 8, "extra": [[-69, -193]], "srcs": ["c"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 8}
+{"chain": 8, "extra": [[-53, -205]], "srcs": ["c"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 8}
+{"chain": 8, "extra": [[45, 337], [199, -460], [-236, 207]], "srcs": ["e", "c", "b"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 3}
+{"chain": 8, "extra": [[-86, -176]], "srcs": ["c"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 8}
+{"chain": 8, "extra": [[-520, 136], [101, -367]], "srcs": ["e", "c"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 7}
+{"chain": 8, "extra": [[-494, -83]], "srcs": ["e"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 7}
+{"chain": 8, "extra": [[-179, -79]], "srcs": ["c"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 8}
+{"chain": 8, "extra": [[324, -574]], "srcs": ["c"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 7}
+{"chain": 8, "extra": [[-27, 375], [236, -493]], "srcs": ["e", "c"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 8}
+{"chain": 8, "extra": [[-13, 341], [282, -540]], "srcs": ["e", "c"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 8}
+{"chain": 8, "extra": [[-56, -46]], "srcs": ["e"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 7}
+{"chain": 8, "extra": [[-154, -105], [-208, 177]], "srcs": ["c", "b"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 9}
+{"chain": 9, "extra": [[-141, -84], [-62, 44]], "srcs": ["e", "b"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 3}
+{"chain": 9, "extra": [[-421, -242], [-435, -66]], "srcs": ["e", "e"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 5}
+{"chain": 9, "extra": [[-342, -257]], "srcs": ["e"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 5}
+{"chain": 9, "extra": [[-187, 77], [-535, -451]], "srcs": ["e", "c"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 6}
+{"chain": 9, "extra": [[-532, -446]], "srcs": ["c"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 6}
+{"chain": 9, "extra": [[-656, -563], [-549, 164], [-596, -509]], "srcs": ["c", "e", "c"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 6}
+{"chain": 9, "extra": [[-121, -362]], "srcs": ["e"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 5}
+{"chain": 9, "extra": [[-996, -909]], "srcs": ["c"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 6}
+{"chain": 9, "extra": [[-141, -48], [-216, -116]], "srcs": ["b", "a"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 5}
+{"chain": 9, "extra": [[-309, -212]], "srcs": ["a"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 5}
+{"chain": 9, "extra": [[-44, 20]], "srcs": ["b"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 1}
+{"chain": 9, "extra": [[-628, -544], [-62, 60], [-174, -450]], "srcs": ["c", "a", "e"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 6}
+{"chain": 9, "extra": [[-846, -761], [-813, -728]], "srcs": ["c", "c"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 7}
+{"chain": 9, "extra": [[-367, -277]], "srcs": ["a"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 5}
+{"chain": 9, "extra": [[-78, 37]], "srcs": ["e"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 5}
+{"chain": 10, "extra": [[-253, 138]], "srcs": ["e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 5}
+{"chain": 10, "extra": [[149, 421], [490, 780]], "srcs": ["b", "c"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 4}
+{"chain": 10, "extra": [[185, 456], [33, 266], [190, 464]], "srcs": ["a", "e", "b"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 5}
+{"chain": 10, "extra": [[123, 401]], "srcs": ["a"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 5}
+{"chain": 10, "extra": [[-79, 58]], "srcs": ["b"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 1}
+{"chain": 10, "extra": [[280, 569]], "srcs": ["c"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 6}
+{"chain": 10, "extra": [[187, 456]], "srcs": ["a"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 5}
+{"chain": 10, "extra": [[148, 410]], "srcs": ["b"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 5}
+{"chain": 10, "extra": [[131, 131], [126, 396]], "srcs": ["e", "b"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 4}
+{"chain": 10, "extra": [[39, 378]], "srcs": ["e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 5}
+{"chain": 10, "extra": [[-57, 213], [-104, 456]], "srcs": ["a", "e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 2}
+{"chain": 10, "extra": [[868, 1153]], "srcs": ["c"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 6}
+{"chain": 10, "extra": [[525, 810]], "srcs": ["c"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 6}
+{"chain": 10, "extra": [[-98, 79], [133, 113]], "srcs": ["b", "e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 1}
+{"chain": 10, "extra": [[67, 331], [-48, 22]], "srcs": ["a", "b"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 6}
+{"chain": 11, "extra": [[-226, -356]], "srcs": ["e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 7}
+{"chain": 11, "extra": [[-90, -143], [24, -204], [803, 307]], "srcs": ["b", "b", "c"], "ok": true, "m": [true, true, 1, true], "gap": 61, "bound": 61, "n_ev": 4}
+{"chain": 11, "extra": [[-263, 12], [698, 212]], "srcs": ["e", "c"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 8}
+{"chain": 11, "extra": [[149, 65]], "srcs": ["e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 7}
+{"chain": 11, "extra": [[554, 74], [-39, 21]], "srcs": ["c", "b"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 8}
+{"chain": 11, "extra": [[764, 272], [347, -145], [-33, 9]], "srcs": ["c", "c", "b"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 1}
+{"chain": 11, "extra": [[322, 141]], "srcs": ["e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 7}
+{"chain": 11, "extra": [[-141, -96], [22, -4]], "srcs": ["b", "d"], "ok": true, "m": [true, true, 1, true], "gap": 61, "bound": 61, "n_ev": 3}
+{"chain": 11, "extra": [[-277, -18]], "srcs": ["e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 7}
+{"chain": 11, "extra": [[-133, 131], [279, -142], [149, -272]], "srcs": ["e", "e", "b"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 7}
+{"chain": 11, "extra": [[-154, -176], [111, -230]], "srcs": ["e", "b"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 7}
+{"chain": 11, "extra": [[509, 26]], "srcs": ["c"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 7}
+{"chain": 11, "extra": [[32, -68], [-235, -161], [721, 232]], "srcs": ["e", "e", "c"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 8}
+{"chain": 11, "extra": [[-298, -70], [-37, -196], [-30, -157]], "srcs": ["e", "e", "b"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 7}
+{"chain": 11, "extra": [[-276, 63], [628, 139], [14, -64]], "srcs": ["e", "c", "e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 8}
+{"chain": 12, "extra": [[-774, 1032], [-119, 376]], "srcs": ["c", "b"], "ok": true, "m": [true, true, true, true], "gap": 66, "bound": 66, "n_ev": 4}
+{"chain": 12, "extra": [[-197, 449], [-206, 473], [223, 605]], "srcs": ["a", "b", "e"], "ok": true, "m": [true, true, 1, true], "gap": 61, "bound": 61, "n_ev": 4}
+{"chain": 12, "extra": [[223, 322]], "srcs": ["e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 6}
+{"chain": 12, "extra": [[-966, 1219]], "srcs": ["c"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 7}
+{"chain": 12, "extra": [[-524, 775], [-913, 1159]], "srcs": ["c", "c"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 7}
+{"chain": 12, "extra": [[-49, 304], [-438, 691]], "srcs": ["b", "c"], "ok": true, "m": [true, true, 1, true], "gap": 61, "bound": 61, "n_ev": 3}
+{"chain": 12, "extra": [[-917, 1171], [-230, 348], [-438, 456]], "srcs": ["c", "e", "e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 7}
+{"chain": 12, "extra": [[-55, -92]], "srcs": ["e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 6}
+{"chain": 12, "extra": [[-309, 50]], "srcs": ["e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 6}
+{"chain": 12, "extra": [[-38, 12], [-149, 38]], "srcs": ["e", "e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 7}
+{"chain": 12, "extra": [[-287, 533], [-842, 1093]], "srcs": ["a", "c"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 5}
+{"chain": 12, "extra": [[-137, 390], [-383, 640]], "srcs": ["b", "a"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 4}
+{"chain": 12, "extra": [[-250, 499], [-701, 950], [117, 539]], "srcs": ["e", "c", "e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 5}
+{"chain": 12, "extra": [[-509, 755], [-234, -23]], "srcs": ["c", "e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 7}
+{"chain": 12, "extra": [[-408, 733], [-254, 505], [-867, 1114]], "srcs": ["e", "b", "c"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 5}
+{"chain": 12, "extra": [[-287, 534]], "srcs": ["a"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 7}
+{"chain": 13, "extra": [[-103, -276]], "srcs": ["e"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 8}
+{"chain": 13, "extra": [[-683, -472], [-1086, -874]], "srcs": ["c", "c"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 9}
+{"chain": 13, "extra": [[-430, 120], [-1105, -895]], "srcs": ["e", "c"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 9}
+{"chain": 13, "extra": [[-244, 81], [-1068, -856]], "srcs": ["a", "c"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 9}
+{"chain": 13, "extra": [[-248, -381], [-420, -439]], "srcs": ["e", "e"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 8}
+{"chain": 13, "extra": [[-182, -27]], "srcs": ["e"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 8}
+{"chain": 13, "extra": [[-987, -785]], "srcs": ["c"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 8}
+{"chain": 13, "extra": [[-848, -635], [-397, -395], [-379, -173]], "srcs": ["c", "e", "a"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 7}
+{"chain": 13, "extra": [[-799, -593]], "srcs": ["c"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 9}
+{"chain": 13, "extra": [[-318, -84], [-15, 178]], "srcs": ["a", "e"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 9}
+{"chain": 13, "extra": [[-102, -121], [-568, -394], [-591, -29]], "srcs": ["e", "e", "e"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 8}
+{"chain": 13, "extra": [[-551, -10], [-1003, -791], [-343, -130]], "srcs": ["e", "c", "b"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 7}
+{"chain": 13, "extra": [[-394, -198], [-297, -221]], "srcs": ["e", "e"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 8}
+{"chain": 13, "extra": [[-543, -336]], "srcs": ["a"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 8}
+{"chain": 13, "extra": [[-532, -325]], "srcs": ["b"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 8}
+{"chain": 13, "extra": [[-1108, -893]], "srcs": ["c"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 8}
+{"chain": 14, "extra": [[-736, 322], [-778, 366]], "srcs": ["c", "c"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 9}
+{"chain": 14, "extra": [[-1152, 738], [-461, 250]], "srcs": ["c", "a"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 6}
+{"chain": 14, "extra": [[-788, 374]], "srcs": ["c"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 9}
+{"chain": 14, "extra": [[-578, 369]], "srcs": ["b"], "ok": true, "m": [true, true, 1, true], "gap": 61, "bound": 61, "n_ev": 7}
+{"chain": 14, "extra": [[-412, 488], [-148, 126]], "srcs": ["e", "b"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 2}
+{"chain": 14, "extra": [[-1131, 720]], "srcs": ["c"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 9}
+{"chain": 14, "extra": [[-801, 197], [-380, 23], [-630, 344]], "srcs": ["e", "e", "e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 8}
+{"chain": 14, "extra": [[-1007, 596]], "srcs": ["c"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 9}
+{"chain": 14, "extra": [[-96, -107]], "srcs": ["e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 8}
+{"chain": 14, "extra": [[-358, 240]], "srcs": ["e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 8}
+{"chain": 14, "extra": [[-1139, 726], [-731, 317], [-969, 554]], "srcs": ["c", "c", "c"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 9}
+{"chain": 14, "extra": [[-1000, 581]], "srcs": ["c"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 8}
+{"chain": 14, "extra": [[-356, 310], [-560, 6]], "srcs": ["e", "e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 8}
+{"chain": 14, "extra": [[-1141, 731]], "srcs": ["c"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 9}
+{"chain": 14, "extra": [[-424, 208], [-185, 161]], "srcs": ["a", "a"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 3}
+{"chain": 14, "extra": [[-50, 26], [-484, 271]], "srcs": ["a", "a"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 1}
+{"chain": 14, "extra": [[-1019, 608], [-464, 250], [-74, 128]], "srcs": ["c", "b", "e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 6}
+{"chain": 15, "extra": [[-643, 605], [-443, -212]], "srcs": ["c", "e"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 8}
+{"chain": 15, "extra": [[-283, -24], [-113, 90], [-172, 25]], "srcs": ["b", "b", "a"], "ok": true, "m": [true, true, 1, true], "gap": 61, "bound": 61, "n_ev": 2}
+{"chain": 15, "extra": [[-744, 703], [-425, 388], [-274, -42]], "srcs": ["c", "c", "b"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 8}
+{"chain": 15, "extra": [[-474, -40], [-407, 248]], "srcs": ["e", "b"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 8}
+{"chain": 15, "extra": [[-216, -28], [-390, 82]], "srcs": ["b", "b"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 3}
+{"chain": 15, "extra": [[-642, 606]], "srcs": ["c"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 8}
+{"chain": 15, "extra": [[-420, 109], [-638, 600], [-108, 115]], "srcs": ["a", "c", "a"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 6}
+{"chain": 15, "extra": [[-752, 721], [-458, 150]], "srcs": ["c", "b"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 6}
+{"chain": 15, "extra": [[-545, 95]], "srcs": ["e"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 7}
+{"chain": 15, "extra": [[-696, 656], [-460, 426], [-533, 499]], "srcs": ["c", "c", "c"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 9}
+{"chain": 15, "extra": [[-473, 155]], "srcs": ["a"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 7}
+{"chain": 15, "extra": [[-224, 284], [-391, 353]], "srcs": ["e", "c"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 8}
+{"chain": 15, "extra": [[-440, 403]], "srcs": ["c"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 8}
+{"chain": 15, "extra": [[-420, 234], [-400, 326], [-170, 21]], "srcs": ["a", "e", "b"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 2}
+{"chain": 15, "extra": [[-940, 904]], "srcs": ["c"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 8}
+{"chain": 15, "extra": [[-417, 108]], "srcs": ["a"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 6}
+{"chain": 15, "extra": [[-405, 93]], "srcs": ["b"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 8}
+{"chain": 16, "extra": [[303, 282]], "srcs": ["c"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 8}
+{"chain": 16, "extra": [[521, 504]], "srcs": ["c"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 8}
+{"chain": 16, "extra": [[411, 20], [319, 306]], "srcs": ["e", "c"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 8}
+{"chain": 16, "extra": [[489, 472], [307, 105]], "srcs": ["c", "e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 8}
+{"chain": 16, "extra": [[660, 644], [232, 85]], "srcs": ["c", "a"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 7}
+{"chain": 16, "extra": [[12, -22], [212, -28]], "srcs": ["d", "e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 6}
+{"chain": 16, "extra": [[460, 438], [48, 117], [191, 125]], "srcs": ["c", "e", "a"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 7}
+{"chain": 16, "extra": [[231, 215]], "srcs": ["c"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 8}
+{"chain": 16, "extra": [[224, 97]], "srcs": ["b"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 7}
+{"chain": 16, "extra": [[-95, 77], [240, 222], [408, 393]], "srcs": ["b", "c", "c"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 9}
+{"chain": 16, "extra": [[721, 703]], "srcs": ["c"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 8}
+{"chain": 16, "extra": [[-113, 85]], "srcs": ["a"], "ok": true, "m": [true, true, 1, true], "gap": 61, "bound": 61, "n_ev": 2}
+{"chain": 16, "extra": [[29, 70]], "srcs": ["b"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 4}
+{"chain": 16, "extra": [[344, 0]], "srcs": ["e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 7}
+{"chain": 17, "extra": [[359, -147], [-3, 316]], "srcs": ["c", "e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 6}
+{"chain": 17, "extra": [[-293, 2]], "srcs": ["e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 5}
+{"chain": 17, "extra": [[443, -233]], "srcs": ["c"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 6}
+{"chain": 17, "extra": [[-51, 21]], "srcs": ["b"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 5}
+{"chain": 17, "extra": [[-199, 181], [-364, 5]], "srcs": ["a", "e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 6}
+{"chain": 17, "extra": [[14, 46], [136, 75], [-125, 236]], "srcs": ["e", "c", "e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 6}
+{"chain": 17, "extra": [[-74, 129], [-156, 198]], "srcs": ["e", "e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 5}
+{"chain": 17, "extra": [[-75, 52], [-147, 69], [272, -63]], "srcs": ["b", "e", "c"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 1}
+{"chain": 17, "extra": [[-333, 183]], "srcs": ["e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 5}
+{"chain": 17, "extra": [[-34, 244], [-64, 40]], "srcs": ["c", "b"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 1}
+{"chain": 17, "extra": [[-172, 153], [-154, 359]], "srcs": ["a", "b"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 2}
+{"chain": 17, "extra": [[-72, 214], [-215, 188], [-249, 228]], "srcs": ["e", "b", "a"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 3}
+{"chain": 17, "extra": [[-115, 95]], "srcs": ["b"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 1}
+{"chain": 17, "extra": [[-197, 177]], "srcs": ["a"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 2}
+{"chain": 17, "extra": [[-15, -18]], "srcs": ["d"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 5}
+{"chain": 17, "extra": [[172, 38], [32, 175], [-119, 92]], "srcs": ["c", "c", "a"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 2}
+{"chain": 18, "extra": [[558, 967]], "srcs": ["c"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 7}
+{"chain": 18, "extra": [[-92, 69], [-112, 161], [58, 461]], "srcs": ["a", "a", "c"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 1}
+{"chain": 18, "extra": [[-58, 40], [508, 918]], "srcs": ["b", "c"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 1}
+{"chain": 18, "extra": [[-30, 232]], "srcs": ["a"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 6}
+{"chain": 18, "extra": [[-298, 310]], "srcs": ["e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 6}
+{"chain": 18, "extra": [[-75, 49]], "srcs": ["a"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 7}
+{"chain": 18, "extra": [[-135, 112], [465, 869]], "srcs": ["b", "c"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 1}
+{"chain": 18, "extra": [[-41, 232]], "srcs": ["b"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 7}
+{"chain": 18, "extra": [[143, 7], [54, 324], [22, 424]], "srcs": ["e", "b", "c"], "ok": true, "m": [true, true, 1, true], "gap": 61, "bound": 61, "n_ev": 4}
+{"chain": 18, "extra": [[-14, 447]], "srcs": ["e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 6}
+{"chain": 18, "extra": [[93, 496]], "srcs": ["e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 7}
+{"chain": 18, "extra": [[-122, 149], [-111, 83], [-248, 458]], "srcs": ["a", "a", "e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 1}
+{"chain": 18, "extra": [[252, 659], [39, 363], [-92, 67]], "srcs": ["c", "b", "b"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 1}
+{"chain": 18, "extra": [[131, 530]], "srcs": ["c"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 7}
+{"chain": 18, "extra": [[417, 818]], "srcs": ["c"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 7}
+{"chain": 18, "extra": [[135, 490]], "srcs": ["e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 6}
+{"chain": 18, "extra": [[76, 181]], "srcs": ["e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 6}
+{"chain": 19, "extra": [[711, -175]], "srcs": ["c"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 8}
+{"chain": 19, "extra": [[856, -318], [117, 404], [-80, 447]], "srcs": ["c", "a", "b"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 4}
+{"chain": 19, "extra": [[406, 342]], "srcs": ["e"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 7}
+{"chain": 19, "extra": [[-78, 587], [482, 53], [-20, -11]], "srcs": ["e", "c", "d"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 8}
+{"chain": 19, "extra": [[-45, 195], [323, 71], [687, -146]], "srcs": ["e", "e", "c"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 8}
+{"chain": 19, "extra": [[615, -78]], "srcs": ["c"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 8}
+{"chain": 19, "extra": [[260, 120], [649, -114]], "srcs": ["e", "c"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 8}
+{"chain": 19, "extra": [[-143, 338]], "srcs": ["b"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 3}
+{"chain": 19, "extra": [[319, -12], [588, -49]], "srcs": ["e", "c"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 8}
+{"chain": 19, "extra": [[-73, 21]], "srcs": ["e"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 7}
+{"chain": 19, "extra": [[-95, 173]], "srcs": ["b"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 7}
+{"chain": 19, "extra": [[-80, 54]], "srcs": ["b"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 8}
+{"chain": 19, "extra": [[-83, 174], [384, 157]], "srcs": ["a", "c"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 9}
+{"chain": 19, "extra": [[131, 612]], "srcs": ["e"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 7}
+{"chain": 19, "extra": [[108, 378], [-36, 491]], "srcs": ["b", "a"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 4}
+{"chain": 19, "extra": [[397, 141]], "srcs": ["c"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 8}
+{"chain": 20, "extra": [[-263, 388], [-29, 12]], "srcs": ["b", "e"], "ok": true, "m": [true, true, 1, true], "gap": 66, "bound": 66, "n_ev": 6}
+{"chain": 20, "extra": [[-23, 255]], "srcs": ["e"], "ok": true, "m": [true, true, true, true], "gap": 66, "bound": 66, "n_ev": 7}
+{"chain": 20, "extra": [[-738, -41]], "srcs": ["c"], "ok": true, "m": [true, true, true, true], "gap": 66, "bound": 66, "n_ev": 8}
+{"chain": 20, "extra": [[-375, -10]], "srcs": ["e"], "ok": true, "m": [true, true, true, true], "gap": 66, "bound": 66, "n_ev": 7}
+{"chain": 20, "extra": [[-364, 348], [-87, 217], [-270, 396]], "srcs": ["b", "b", "b"], "ok": true, "m": [true, true, true, true], "gap": 66, "bound": 66, "n_ev": 5}
+{"chain": 20, "extra": [[-141, 36]], "srcs": ["a"], "ok": true, "m": [true, true, true, true], "gap": 66, "bound": 66, "n_ev": 7}
+{"chain": 20, "extra": [[-239, 365]], "srcs": ["b"], "ok": true, "m": [true, true, true, true], "gap": 66, "bound": 66, "n_ev": 6}
+{"chain": 20, "extra": [[-149, -200]], "srcs": ["e"], "ok": true, "m": [true, true, true, true], "gap": 66, "bound": 66, "n_ev": 7}
+{"chain": 20, "extra": [[-327, 371], [-298, 94]], "srcs": ["a", "e"], "ok": true, "m": [true, true, true, true], "gap": 66, "bound": 66, "n_ev": 7}
+{"chain": 20, "extra": [[-647, 46]], "srcs": ["c"], "ok": true, "m": [true, true, true, true], "gap": 66, "bound": 66, "n_ev": 8}
+{"chain": 20, "extra": [[-285, -138], [-497, 198]], "srcs": ["e", "c"], "ok": true, "m": [true, true, true, true], "gap": 66, "bound": 66, "n_ev": 8}
+{"chain": 20, "extra": [[-400, 208]], "srcs": ["e"], "ok": true, "m": [true, true, true, true], "gap": 66, "bound": 66, "n_ev": 7}
+{"chain": 20, "extra": [[-413, 359]], "srcs": ["e"], "ok": true, "m": [true, true, true, true], "gap": 66, "bound": 66, "n_ev": 7}
+{"chain": 20, "extra": [[-686, 9]], "srcs": ["c"], "ok": true, "m": [true, true, true, true], "gap": 66, "bound": 66, "n_ev": 8}
+{"chain": 21, "extra": [[-623, 689], [-487, 560], [-482, 503]], "srcs": ["c", "c", "e"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 7}
+{"chain": 21, "extra": [[-351, 428]], "srcs": ["c"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 7}
+{"chain": 21, "extra": [[-759, 834]], "srcs": ["c"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 7}
+{"chain": 21, "extra": [[-210, 479], [-520, 593]], "srcs": ["e", "c"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 7}
+{"chain": 21, "extra": [[-165, -32], [-774, 851]], "srcs": ["e", "c"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 7}
+{"chain": 21, "extra": [[-557, 629]], "srcs": ["c"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 7}
+{"chain": 21, "extra": [[-592, 664]], "srcs": ["c"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 7}
+{"chain": 21, "extra": [[-49, 33], [-268, 256]], "srcs": ["a", "b"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 5}
+{"chain": 21, "extra": [[-132, 203]], "srcs": ["e"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 6}
+{"chain": 21, "extra": [[-18, 294]], "srcs": ["e"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 6}
+{"chain": 21, "extra": [[-861, 933], [-246, 163]], "srcs": ["c", "e"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 7}
+{"chain": 22, "extra": [[-153, -144], [-255, 57]], "srcs": ["c", "a"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 4}
+{"chain": 22, "extra": [[-11, -278]], "srcs": ["c"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 4}
+{"chain": 22, "extra": [[-271, 103], [-313, 154], [90, -384]], "srcs": ["e", "e", "c"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 5}
+{"chain": 22, "extra": [[300, -590]], "srcs": ["c"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 5}
+{"chain": 22, "extra": [[-91, 71]], "srcs": ["b"], "ok": true, "m": [true, true, 1, true], "gap": 100, "bound": 100, "n_ev": 4}
+{"chain": 22, "extra": [[-242, -28]], "srcs": ["e"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 4}
+{"chain": 22, "extra": [[211, -503]], "srcs": ["c"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 5}
+{"chain": 22, "extra": [[58, -355]], "srcs": ["c"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 5}
+{"chain": 22, "extra": [[-99, 74], [-80, -98], [-322, 241]], "srcs": ["b", "e", "e"], "ok": true, "m": [true, true, 1, true], "gap": 61, "bound": 61, "n_ev": 1}
+{"chain": 23, "extra": [[264, 235], [-441, -133], [130, 305]], "srcs": ["b", "c", "e"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 5}
+{"chain": 23, "extra": [[-310, 2], [-207, 515], [168, 519]], "srcs": ["c", "e", "e"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 9}
+{"chain": 23, "extra": [[37, 78], [-14, -1]], "srcs": ["b", "d"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 2}
+{"chain": 23, "extra": [[243, 259], [303, 229], [32, 72]], "srcs": ["a", "a", "a"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 2}
+{"chain": 23, "extra": [[144, 408]], "srcs": ["e"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 8}
+{"chain": 23, "extra": [[-609, -298], [-512, -200], [362, 505]], "srcs": ["c", "c", "e"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 9}
+{"chain": 23, "extra": [[-115, 194]], "srcs": ["a"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 8}
+{"chain": 23, "extra": [[260, 243], [-375, -57], [-603, -291]], "srcs": ["a", "c", "c"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 5}
+{"chain": 23, "extra": [[67, 371], [-467, -160]], "srcs": ["a", "c"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 9}
+{"chain": 23, "extra": [[212, 102], [-667, -356], [315, 417]], "srcs": ["e", "c", "e"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 9}
+{"chain": 23, "extra": [[-28, 276]], "srcs": ["a"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 8}
+{"chain": 23, "extra": [[326, 319]], "srcs": ["e"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 8}
+{"chain": 23, "extra": [[151, 351]], "srcs": ["b"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 6}
+{"chain": 23, "extra": [[-622, -316]], "srcs": ["c"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 9}
+{"chain": 23, "extra": [[86, 130], [-145, 164], [70, 400]], "srcs": ["b", "b", "a"], "ok": true, "m": [true, true, 1, true], "gap": 61, "bound": 61, "n_ev": 2}
+{"chain": 24, "extra": [[-24, 393], [-169, 208]], "srcs": ["e", "e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 3}
+{"chain": 24, "extra": [[-134, 118]], "srcs": ["a"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 3}
+{"chain": 24, "extra": [[-54, 26], [-346, 314], [-611, 582]], "srcs": ["a", "a", "c"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 1}
+{"chain": 24, "extra": [[-73, 330], [-70, 51], [-43, 20]], "srcs": ["e", "b", "a"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 1}
+{"chain": 24, "extra": [[-298, 263], [-859, 831]], "srcs": ["e", "c"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 4}
+{"chain": 24, "extra": [[-215, 192], [-929, 899]], "srcs": ["b", "c"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 2}
+{"chain": 24, "extra": [[-270, -60]], "srcs": ["e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 3}
+{"chain": 24, "extra": [[-354, 379]], "srcs": ["e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 3}
+{"chain": 24, "extra": [[-478, 449]], "srcs": ["c"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 4}
+{"chain": 24, "extra": [[-190, 173]], "srcs": ["a"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 3}
+{"chain": 24, "extra": [[-50, -43], [-313, 293]], "srcs": ["e", "b"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 3}
+{"chain": 24, "extra": [[-680, 645]], "srcs": ["c"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 4}
+{"chain": 24, "extra": [[-996, 964], [-188, 100]], "srcs": ["c", "e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 4}
+{"chain": 24, "extra": [[13, 154]], "srcs": ["e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 3}
+{"chain": 24, "extra": [[-81, 58]], "srcs": ["b"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 1}
+{"chain": 24, "extra": [[-335, 311]], "srcs": ["b"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 3}
+{"chain": 24, "extra": [[-200, 177], [-270, 460], [15, 466]], "srcs": ["b", "e", "e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 2}
+{"chain": 25, "extra": [[-318, -36], [-86, 69]], "srcs": ["a", "a"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 5}
+{"chain": 25, "extra": [[-411, 224]], "srcs": ["e"], "ok": true, "m": [true, true, true, true], "gap": 66, "bound": 66, "n_ev": 7}
+{"chain": 25, "extra": [[-445, -589]], "srcs": ["c"], "ok": true, "m": [true, true, true, true], "gap": 66, "bound": 66, "n_ev": 8}
+{"chain": 25, "extra": [[38, -16], [127, -53], [-235, -372]], "srcs": ["e", "e", "c"], "ok": true, "m": [true, true, true, true], "gap": 66, "bound": 66, "n_ev": 8}
+{"chain": 25, "extra": [[-127, -228]], "srcs": ["a"], "ok": true, "m": [true, true, 1, true], "gap": 61, "bound": 61, "n_ev": 6}
+{"chain": 25, "extra": [[-488, 233]], "srcs": ["e"], "ok": true, "m": [true, true, true, true], "gap": 66, "bound": 66, "n_ev": 7}
+{"chain": 25, "extra": [[-210, 182]], "srcs": ["a"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 2}
+{"chain": 25, "extra": [[-270, -356], [-351, -490]], "srcs": ["e", "c"], "ok": true, "m": [true, true, true, true], "gap": 66, "bound": 66, "n_ev": 8}
+{"chain": 25, "extra": [[-539, -678], [-94, 74]], "srcs": ["c", "a"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 2}
+{"chain": 25, "extra": [[-216, 188]], "srcs": ["a"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 2}
+{"chain": 25, "extra": [[-138, 114]], "srcs": ["a"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 1}
+{"chain": 25, "extra": [[-273, 215], [-476, -616]], "srcs": ["a", "c"], "ok": true, "m": [true, true, true, true], "gap": 66, "bound": 66, "n_ev": 8}
+{"chain": 25, "extra": [[-443, -582], [-322, -205]], "srcs": ["c", "e"], "ok": true, "m": [true, true, true, true], "gap": 66, "bound": 66, "n_ev": 8}
+{"chain": 25, "extra": [[-138, 112]], "srcs": ["e"], "ok": true, "m": [true, true, true, true], "gap": 66, "bound": 66, "n_ev": 8}
+{"chain": 25, "extra": [[-549, -690]], "srcs": ["c"], "ok": true, "m": [true, true, true, true], "gap": 66, "bound": 66, "n_ev": 8}
+{"chain": 25, "extra": [[-350, 106], [-4, -75]], "srcs": ["b", "b"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 4}
+{"chain": 25, "extra": [[-140, 170], [-346, -486]], "srcs": ["e", "c"], "ok": true, "m": [true, true, true, true], "gap": 66, "bound": 66, "n_ev": 8}
+{"chain": 25, "extra": [[-224, 35]], "srcs": ["e"], "ok": true, "m": [true, true, true, true], "gap": 66, "bound": 66, "n_ev": 7}
+{"chain": 25, "extra": [[-4, -54], [-562, -282]], "srcs": ["a", "e"], "ok": true, "m": [true, true, true, true], "gap": 66, "bound": 66, "n_ev": 7}
+{"chain": 26, "extra": [[-106, 87], [-318, 123], [-312, 139]], "srcs": ["b", "b", "b"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 1}
+{"chain": 26, "extra": [[-354, 166], [-770, -333]], "srcs": ["e", "c"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 4}
+{"chain": 26, "extra": [[-367, 76]], "srcs": ["c"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 3}
+{"chain": 26, "extra": [[-662, -228], [-221, 197]], "srcs": ["c", "b"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 2}
+{"chain": 26, "extra": [[-384, 198], [-669, -235]], "srcs": ["e", "c"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 4}
+{"chain": 26, "extra": [[-301, 140]], "srcs": ["b"], "ok": true, "m": [true, true, 1, true], "gap": 61, "bound": 61, "n_ev": 3}
+{"chain": 26, "extra": [[-409, 216]], "srcs": ["e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 3}
+{"chain": 26, "extra": [[-750, -315], [-187, 162]], "srcs": ["c", "a"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 2}
+{"chain": 26, "extra": [[-430, 121], [-296, 83]], "srcs": ["e", "e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 3}
+{"chain": 26, "extra": [[-301, 122]], "srcs": ["a"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 3}
+{"chain": 26, "extra": [[-165, 145], [-125, 104]], "srcs": ["a", "a"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 1}
+{"chain": 26, "extra": [[-748, -311], [-199, 214], [-298, 140]], "srcs": ["c", "e", "b"], "ok": true, "m": [true, true, 1, true], "gap": 61, "bound": 61, "n_ev": 3}
+{"chain": 26, "extra": [[-186, 113]], "srcs": ["e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 3}
+{"chain": 26, "extra": [[-231, 234], [-367, 125]], "srcs": ["a", "e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 3}
+{"chain": 26, "extra": [[-409, 293]], "srcs": ["e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 3}
+{"chain": 26, "extra": [[-420, 26], [-438, -7], [-438, 142]], "srcs": ["e", "c", "e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 4}
+{"chain": 26, "extra": [[-850, -411]], "srcs": ["c"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 4}
+{"chain": 26, "extra": [[-389, 45], [-430, 365]], "srcs": ["c", "e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 4}
+{"chain": 26, "extra": [[-79, 194], [-304, 154], [-258, 177]], "srcs": ["e", "a", "a"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 3}
+{"chain": 27, "extra": [[-206, 444]], "srcs": ["e"], "ok": true, "m": [true, true, true, true], "gap": 66, "bound": 66, "n_ev": 6}
+{"chain": 27, "extra": [[-179, -106]], "srcs": ["e"], "ok": true, "m": [true, true, true, true], "gap": 66, "bound": 66, "n_ev": 6}
+{"chain": 27, "extra": [[-303, 175]], "srcs": ["a"], "ok": true, "m": [true, true, true, true], "gap": 66, "bound": 66, "n_ev": 5}
+{"chain": 27, "extra": [[-708, 111], [-512, 306], [-529, 290]], "srcs": ["c", "c", "c"], "ok": true, "m": [true, true, true, true], "gap": 66, "bound": 66, "n_ev": 7}
+{"chain": 27, "extra": [[-678, 142]], "srcs": ["c"], "ok": true, "m": [true, true, true, true], "gap": 66, "bound": 66, "n_ev": 7}
+{"chain": 27, "extra": [[-402, 255]], "srcs": ["a"], "ok": true, "m": [true, true, true, true], "gap": 66, "bound": 66, "n_ev": 6}
+{"chain": 27, "extra": [[-547, 346]], "srcs": ["e"], "ok": true, "m": [true, true, true, true], "gap": 66, "bound": 66, "n_ev": 6}
+{"chain": 27, "extra": [[-277, 150], [-267, 134]], "srcs": ["a", "a"], "ok": true, "m": [true, true, true, true], "gap": 66, "bound": 66, "n_ev": 5}
+{"chain": 27, "extra": [[-819, -1]], "srcs": ["c"], "ok": true, "m": [true, true, true, true], "gap": 66, "bound": 66, "n_ev": 7}
+{"chain": 27, "extra": [[-496, 478], [-404, 262]], "srcs": ["e", "b"], "ok": true, "m": [true, true, true, true], "gap": 66, "bound": 66, "n_ev": 6}
+{"chain": 27, "extra": [[-828, -11]], "srcs": ["c"], "ok": true, "m": [true, true, true, true], "gap": 66, "bound": 66, "n_ev": 7}
+{"chain": 27, "extra": [[-902, -85]], "srcs": ["c"], "ok": true, "m": [true, true, true, true], "gap": 66, "bound": 66, "n_ev": 7}
+{"chain": 27, "extra": [[-289, 160]], "srcs": ["b"], "ok": true, "m": [true, true, true, true], "gap": 66, "bound": 66, "n_ev": 5}
+{"chain": 27, "extra": [[-1057, -240], [-695, 120]], "srcs": ["c", "c"], "ok": true, "m": [true, true, true, true], "gap": 66, "bound": 66, "n_ev": 8}
+{"chain": 27, "extra": [[-561, 382]], "srcs": ["e"], "ok": true, "m": [true, true, true, true], "gap": 66, "bound": 66, "n_ev": 6}
+{"chain": 27, "extra": [[-62, 44]], "srcs": ["b"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 1}
+{"chain": 28, "extra": [[-16, 43]], "srcs": ["a"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 7}
+{"chain": 28, "extra": [[89, 155], [191, 58], [385, -281]], "srcs": ["b", "a", "c"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 3}
+{"chain": 28, "extra": [[15, -134]], "srcs": ["e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 6}
+{"chain": 28, "extra": [[392, -290]], "srcs": ["c"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 7}
+{"chain": 28, "extra": [[138, 7]], "srcs": ["a"], "ok": true, "m": [true, true, 1, true], "gap": 61, "bound": 61, "n_ev": 6}
+{"chain": 28, "extra": [[336, 165]], "srcs": ["e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 6}
+{"chain": 28, "extra": [[297, -193], [204, 64]], "srcs": ["c", "e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 7}
+{"chain": 28, "extra": [[58, 123], [110, 177], [186, 193]], "srcs": ["b", "b", "e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 3}
+{"chain": 28, "extra": [[277, 85]], "srcs": ["e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 6}
+{"chain": 28, "extra": [[528, -420]], "srcs": ["c"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 7}
+{"chain": 28, "extra": [[666, -572]], "srcs": ["c"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 6}
+{"chain": 28, "extra": [[681, -575]], "srcs": ["c"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 7}
+{"chain": 28, "extra": [[379, -279], [169, 219], [179, 54]], "srcs": ["c", "e", "a"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 7}
+{"chain": 28, "extra": [[-22, 36], [703, -598], [263, 202]], "srcs": ["a", "c", "e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 7}
+{"chain": 28, "extra": [[20, 188]], "srcs": ["e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 6}
+{"chain": 28, "extra": [[12, -23]], "srcs": ["d"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 6}
+{"chain": 28, "extra": [[182, 110], [137, -7]], "srcs": ["b", "b"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 4}
+{"chain": 29, "extra": [[-227, 133], [-334, 251]], "srcs": ["b", "c"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 7}
+{"chain": 29, "extra": [[-259, 104], [98, 679]], "srcs": ["b", "c"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 3}
+{"chain": 29, "extra": [[-507, -76], [37, 624], [-479, 66]], "srcs": ["e", "c", "e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 7}
+{"chain": 29, "extra": [[-433, -27], [-266, -27]], "srcs": ["e", "e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 6}
+{"chain": 29, "extra": [[-234, 348]], "srcs": ["c"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 7}
+{"chain": 29, "extra": [[-635, 263], [66, 650]], "srcs": ["e", "c"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 7}
+{"chain": 29, "extra": [[-156, 121]], "srcs": ["b"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 2}
+{"chain": 29, "extra": [[-488, -119]], "srcs": ["e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 6}
+{"chain": 29, "extra": [[-60, 308], [-247, 340]], "srcs": ["e", "c"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 7}
+{"chain": 29, "extra": [[-40, -201]], "srcs": ["e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 6}
+{"chain": 29, "extra": [[-422, 50], [-243, 342]], "srcs": ["e", "c"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 7}
+{"chain": 29, "extra": [[-413, -79], [-59, 532]], "srcs": ["a", "c"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 6}
+{"chain": 29, "extra": [[-272, 317], [-519, 50], [-481, -13]], "srcs": ["c", "a", "a"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 5}
+{"chain": 30, "extra": [[-128, 170]], "srcs": ["a"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 5}
+{"chain": 30, "extra": [[-434, -83]], "srcs": ["c"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 6}
+{"chain": 30, "extra": [[-167, 248], [-26, 0], [70, 172]], "srcs": ["e", "a", "e"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 6}
+{"chain": 30, "extra": [[-457, -98]], "srcs": ["c"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 5}
+{"chain": 30, "extra": [[-71, 38], [-206, 410]], "srcs": ["b", "e"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 5}
+{"chain": 30, "extra": [[-184, 174]], "srcs": ["c"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 5}
+{"chain": 30, "extra": [[-289, 324]], "srcs": ["e"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 5}
+{"chain": 30, "extra": [[-250, 104]], "srcs": ["c"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 6}
+{"chain": 30, "extra": [[-222, 367], [-55, 259]], "srcs": ["e", "a"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 5}
+{"chain": 30, "extra": [[-424, -79]], "srcs": ["c"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 6}
+{"chain": 30, "extra": [[-335, 16], [-58, 34]], "srcs": ["c", "a"], "ok": true, "m": [true, true, 1, true], "gap": 61, "bound": 61, "n_ev": 1}
+{"chain": 30, "extra": [[15, -35], [-486, -142]], "srcs": ["e", "c"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 5}
+{"chain": 30, "extra": [[-28, 1]], "srcs": ["a"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 6}
+{"chain": 30, "extra": [[-135, 109]], "srcs": ["b"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 2}
+{"chain": 30, "extra": [[53, 200]], "srcs": ["e"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 5}
+{"chain": 30, "extra": [[-112, 90]], "srcs": ["b"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 2}
+{"chain": 30, "extra": [[-4, 254]], "srcs": ["e"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 5}
+{"chain": 31, "extra": [[-78, 59], [310, 207], [1010, -283]], "srcs": ["b", "a", "c"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 1}
+{"chain": 31, "extra": [[334, 230]], "srcs": ["a"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 5}
+{"chain": 31, "extra": [[-128, -39]], "srcs": ["e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 5}
+{"chain": 31, "extra": [[61, -52], [372, 8], [-6, 161]], "srcs": ["e", "e", "b"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 2}
+{"chain": 31, "extra": [[-58, 325]], "srcs": ["e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 5}
+{"chain": 31, "extra": [[28, 139], [736, -7], [127, 448]], "srcs": ["e", "c", "e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 6}
+{"chain": 31, "extra": [[370, 265], [253, 217]], "srcs": ["b", "e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 5}
+{"chain": 31, "extra": [[-22, 142]], "srcs": ["b"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 2}
+{"chain": 31, "extra": [[36, 192], [481, 247], [-58, 162]], "srcs": ["b", "c", "e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 6}
+{"chain": 31, "extra": [[298, 201], [-236, 156], [277, 177]], "srcs": ["b", "e", "b"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 6}
+{"chain": 31, "extra": [[316, 327]], "srcs": ["e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 5}
+{"chain": 31, "extra": [[21, -4], [476, 255]], "srcs": ["d", "c"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 6}
+{"chain": 31, "extra": [[640, 87]], "srcs": ["c"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 6}
+{"chain": 31, "extra": [[453, 275], [635, 90]], "srcs": ["c", "c"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 6}
+{"chain": 31, "extra": [[967, -237]], "srcs": ["c"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 6}
+{"chain": 31, "extra": [[-63, 101], [288, 179]], "srcs": ["a", "a"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 2}
+{"chain": 31, "extra": [[-119, 390], [374, 273], [501, 228]], "srcs": ["e", "a", "c"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 7}
+{"chain": 31, "extra": [[543, 192], [-6, 158], [675, 47]], "srcs": ["c", "b", "c"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 2}
+{"chain": 32, "extra": [[-216, -76], [-283, 90]], "srcs": ["e", "e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 3}
+{"chain": 32, "extra": [[-167, -94], [-820, -797]], "srcs": ["b", "c"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 3}
+{"chain": 32, "extra": [[-106, -295], [-438, -411]], "srcs": ["e", "c"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 4}
+{"chain": 32, "extra": [[-224, -143]], "srcs": ["a"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 3}
+{"chain": 32, "extra": [[-4, 35]], "srcs": ["e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 3}
+{"chain": 32, "extra": [[-256, -176], [-266, 32]], "srcs": ["a", "e"], "ok": true, "m": [true, true, 1, true], "gap": 61, "bound": 61, "n_ev": 3}
+{"chain": 32, "extra": [[-652, -627], [-243, -165], [-687, -655]], "srcs": ["c", "e", "c"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 3}
+{"chain": 32, "extra": [[-308, -279]], "srcs": ["c"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 4}
+{"chain": 32, "extra": [[-512, -486]], "srcs": ["c"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 4}
+{"chain": 32, "extra": [[-359, -329], [-330, -303]], "srcs": ["c", "c"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 4}
+{"chain": 32, "extra": [[-707, -683]], "srcs": ["c"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 4}
+{"chain": 32, "extra": [[36, -332]], "srcs": ["e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 3}
+{"chain": 32, "extra": [[-674, -647], [-145, -51], [-702, -674]], "srcs": ["c", "b", "c"], "ok": true, "m": [true, true, 1, true], "gap": 61, "bound": 61, "n_ev": 2}
+{"chain": 32, "extra": [[-50, 28], [-495, -467], [-318, -295]], "srcs": ["a", "c", "c"], "ok": true, "m": [true, true, 1, true], "gap": 61, "bound": 61, "n_ev": 1}
+{"chain": 32, "extra": [[-527, -496]], "srcs": ["c"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 4}
+{"chain": 32, "extra": [[-260, -45], [-599, -571]], "srcs": ["e", "c"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 4}
+{"chain": 32, "extra": [[-273, -317]], "srcs": ["e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 3}
+{"chain": 33, "extra": [[-346, 363], [-300, 320]], "srcs": ["b", "b"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 4}
+{"chain": 33, "extra": [[-442, 772], [-54, 27], [-61, 737]], "srcs": ["c", "b", "e"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 10}
+{"chain": 33, "extra": [[-503, 266], [-369, 618]], "srcs": ["e", "a"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 8}
+{"chain": 33, "extra": [[-350, 591]], "srcs": ["a"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 7}
+{"chain": 33, "extra": [[-302, 323], [-286, 552]], "srcs": ["b", "b"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 4}
+{"chain": 33, "extra": [[-559, 886], [-171, 326], [-310, 548]], "srcs": ["c", "e", "a"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 10}
+{"chain": 33, "extra": [[-859, 1192]], "srcs": ["c"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 8}
+{"chain": 33, "extra": [[-336, 19]], "srcs": ["e"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 8}
+{"chain": 33, "extra": [[-291, 494], [-809, 1135]], "srcs": ["e", "c"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 9}
+{"chain": 33, "extra": [[-76, 56], [-579, 905]], "srcs": ["e", "c"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 2}
+{"chain": 33, "extra": [[-429, 548]], "srcs": ["e"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 8}
+{"chain": 33, "extra": [[50, 7], [-388, 319]], "srcs": ["e", "e"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 8}
+{"chain": 33, "extra": [[-387, 56], [-523, 634], [-352, 589]], "srcs": ["e", "e", "a"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 8}
+{"chain": 33, "extra": [[-581, 907]], "srcs": ["c"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 9}
+{"chain": 33, "extra": [[-132, 797], [-600, 927]], "srcs": ["e", "c"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 9}
+{"chain": 33, "extra": [[-351, 368], [-357, 601]], "srcs": ["b", "a"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 5}
+{"chain": 33, "extra": [[-305, 171]], "srcs": ["e"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 8}
+{"chain": 33, "extra": [[-352, 454], [-393, 632], [-135, 204]], "srcs": ["b", "b", "b"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 3}
+{"chain": 33, "extra": [[-591, 915]], "srcs": ["c"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 9}
+{"chain": 33, "extra": [[-733, 1057]], "srcs": ["c"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 9}
+{"chain": 34, "extra": [[-142, 120], [-93, 67]], "srcs": ["b", "a"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 2}
+{"chain": 34, "extra": [[-72, 44], [-195, 169]], "srcs": ["b", "a"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 1}
+{"chain": 34, "extra": [[-260, 66], [118, -286]], "srcs": ["e", "c"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 4}
+{"chain": 34, "extra": [[-237, 180], [-173, 210], [-180, 149]], "srcs": ["e", "e", "b"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 3}
+{"chain": 34, "extra": [[-25, 122], [-23, -7], [-364, 242]], "srcs": ["e", "d", "e"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 3}
+{"chain": 34, "extra": [[-268, 194]], "srcs": ["b"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 3}
+{"chain": 34, "extra": [[-216, 219]], "srcs": ["e"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 3}
+{"chain": 34, "extra": [[-178, 150]], "srcs": ["b"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 2}
+{"chain": 34, "extra": [[-22, -7], [-210, 308]], "srcs": ["d", "e"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 3}
+{"chain": 34, "extra": [[-213, 192], [-303, 186], [-75, 356]], "srcs": ["a", "e", "e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 2}
+{"chain": 34, "extra": [[184, -344], [-252, 230]], "srcs": ["c", "b"], "ok": true, "m": [true, true, 1, true], "gap": 61, "bound": 61, "n_ev": 2}
+{"chain": 34, "extra": [[-102, 85], [-262, 96]], "srcs": ["a", "c"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 4}
+{"chain": 34, "extra": [[-410, 289]], "srcs": ["e"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 3}
+{"chain": 34, "extra": [[-276, 181]], "srcs": ["a"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 3}
+{"chain": 34, "extra": [[-264, 331], [124, -290]], "srcs": ["e", "c"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 4}
+{"chain": 35, "extra": [[476, -654], [-32, 9]], "srcs": ["c", "a"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 1}
+{"chain": 35, "extra": [[442, -625], [-267, -218]], "srcs": ["c", "e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 4}
+{"chain": 35, "extra": [[-306, -196]], "srcs": ["e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 3}
+{"chain": 35, "extra": [[-209, 35]], "srcs": ["e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 3}
+{"chain": 35, "extra": [[6, -148], [-125, 23]], "srcs": ["e", "a"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 2}
+{"chain": 35, "extra": [[178, -364]], "srcs": ["c"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 4}
+{"chain": 35, "extra": [[116, -302], [-23, -56]], "srcs": ["c", "e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 4}
+{"chain": 35, "extra": [[156, -338], [268, -453]], "srcs": ["c", "c"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 4}
+{"chain": 35, "extra": [[-100, -75]], "srcs": ["a"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 3}
+{"chain": 35, "extra": [[36, -227], [-47, 24]], "srcs": ["e", "a"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 1}
+{"chain": 35, "extra": [[62, -245], [-129, -44], [443, -623]], "srcs": ["e", "b", "c"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 4}
+{"chain": 35, "extra": [[-120, 58]], "srcs": ["e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 3}
+{"chain": 35, "extra": [[-264, -236]], "srcs": ["e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 3}
+{"chain": 35, "extra": [[-155, -22], [131, -314], [44, 179]], "srcs": ["a", "c", "e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 4}
+{"chain": 36, "extra": [[-290, -71]], "srcs": ["e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 4}
+{"chain": 36, "extra": [[240, -494], [-375, 299], [-25, 7]], "srcs": ["c", "e", "a"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 6}
+{"chain": 36, "extra": [[1, -249]], "srcs": ["c"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 5}
+{"chain": 36, "extra": [[-79, 279], [29, 54]], "srcs": ["e", "e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 4}
+{"chain": 36, "extra": [[-137, 290], [-5, 292]], "srcs": ["e", "e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 4}
+{"chain": 36, "extra": [[-156, -94]], "srcs": ["c"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 5}
+{"chain": 36, "extra": [[-267, -67]], "srcs": ["e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 4}
+{"chain": 36, "extra": [[262, -518]], "srcs": ["c"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 5}
+{"chain": 36, "extra": [[-154, 205], [185, -436]], "srcs": ["e", "c"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 5}
+{"chain": 37, "extra": [[-94, 119]], "srcs": ["e"], "ok": true, "m": [true, true, true, true], "gap": 66, "bound": 66, "n_ev": 7}
+{"chain": 37, "extra": [[-285, 33]], "srcs": ["e"], "ok": true, "m": [true, true, true, true], "gap": 66, "bound": 66, "n_ev": 7}
+{"chain": 37, "extra": [[118, 567]], "srcs": ["c"], "ok": true, "m": [true, true, true, true], "gap": 66, "bound": 66, "n_ev": 8}
+{"chain": 37, "extra": [[-34, 10]], "srcs": ["b"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 1}
+{"chain": 37, "extra": [[-254, 216], [-40, 23]], "srcs": ["e", "b"], "ok": true, "m": [true, true, true, true], "gap": 66, "bound": 66, "n_ev": 7}
+{"chain": 37, "extra": [[7, 15], [126, 577]], "srcs": ["d", "c"], "ok": true, "m": [true, true, true, true], "gap": 66, "bound": 66, "n_ev": 8}
+{"chain": 37, "extra": [[-60, 31]], "srcs": ["b"], "ok": true, "m": [true, true, true, true], "gap": 66, "bound": 66, "n_ev": 7}
+{"chain": 37, "extra": [[-108, 341]], "srcs": ["c"], "ok": true, "m": [true, true, true, true], "gap": 66, "bound": 66, "n_ev": 8}
+{"chain": 37, "extra": [[-480, -107]], "srcs": ["e"], "ok": true, "m": [true, true, true, true], "gap": 66, "bound": 66, "n_ev": 7}
+{"chain": 37, "extra": [[-431, 21]], "srcs": ["b"], "ok": true, "m": [true, true, true, true], "gap": 66, "bound": 66, "n_ev": 8}
+{"chain": 37, "extra": [[76, -139]], "srcs": ["e"], "ok": true, "m": [true, true, true, true], "gap": 66, "bound": 66, "n_ev": 7}
+{"chain": 37, "extra": [[-198, 248]], "srcs": ["c"], "ok": true, "m": [true, true, true, true], "gap": 66, "bound": 66, "n_ev": 8}
+{"chain": 37, "extra": [[-246, 204], [63, 106]], "srcs": ["c", "e"], "ok": true, "m": [true, true, true, true], "gap": 66, "bound": 66, "n_ev": 8}
+{"chain": 37, "extra": [[-290, 208], [-321, 133]], "srcs": ["e", "a"], "ok": true, "m": [true, true, true, true], "gap": 66, "bound": 66, "n_ev": 7}
+{"chain": 37, "extra": [[-180, 214], [-44, 12], [-165, -147]], "srcs": ["e", "a", "e"], "ok": true, "m": [true, true, true, true], "gap": 66, "bound": 66, "n_ev": 7}
+{"chain": 37, "extra": [[-188, 257], [-57, 186]], "srcs": ["c", "e"], "ok": true, "m": [true, true, true, true], "gap": 66, "bound": 66, "n_ev": 8}
+{"chain": 37, "extra": [[-176, 27], [-114, 186]], "srcs": ["a", "e"], "ok": true, "m": [true, true, true, true], "gap": 66, "bound": 66, "n_ev": 7}
+{"chain": 38, "extra": [[-364, 61], [-65, 45], [-359, 50]], "srcs": ["a", "b", "e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 1}
+{"chain": 38, "extra": [[-948, -532]], "srcs": ["c"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 3}
+{"chain": 38, "extra": [[-316, 116], [-147, 201]], "srcs": ["a", "e"], "ok": true, "m": [true, true, true, true], "gap": 66, "bound": 66, "n_ev": 3}
+{"chain": 38, "extra": [[-188, 7], [-640, -218]], "srcs": ["e", "c"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 4}
+{"chain": 38, "extra": [[-413, 7]], "srcs": ["c"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 4}
+{"chain": 38, "extra": [[17, -18]], "srcs": ["d"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 3}
+{"chain": 38, "extra": [[-563, -137]], "srcs": ["c"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 4}
+{"chain": 38, "extra": [[-269, -13]], "srcs": ["e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 3}
+{"chain": 38, "extra": [[-95, 110], [-898, -473]], "srcs": ["e", "c"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 4}
+{"chain": 38, "extra": [[-353, 78]], "srcs": ["b"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 3}
+{"chain": 38, "extra": [[-210, 174]], "srcs": ["b"], "ok": true, "m": [true, true, 1, true], "gap": 61, "bound": 61, "n_ev": 2}
+{"chain": 38, "extra": [[-690, -274], [-179, 64], [-251, 296]], "srcs": ["c", "e", "e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 3}
+{"chain": 38, "extra": [[-473, -47]], "srcs": ["c"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 4}
+{"chain": 38, "extra": [[-513, -84], [-217, 180], [-74, 86]], "srcs": ["c", "a", "e"], "ok": true, "m": [true, true, 1, true], "gap": 61, "bound": 61, "n_ev": 2}
+{"chain": 38, "extra": [[-85, 62], [-322, 105]], "srcs": ["a", "a"], "ok": true, "m": [true, true, 1, true], "gap": 61, "bound": 61, "n_ev": 1}
+{"chain": 38, "extra": [[-989, -570], [-724, -294]], "srcs": ["c", "c"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 4}
+{"chain": 39, "extra": [[234, 556], [-64, 24]], "srcs": ["c", "a"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 6}
+{"chain": 39, "extra": [[-123, 96]], "srcs": ["a"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 4}
+{"chain": 39, "extra": [[458, 779], [-228, 181]], "srcs": ["c", "e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 5}
+{"chain": 39, "extra": [[113, 338]], "srcs": ["e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 4}
+{"chain": 39, "extra": [[-31, 290], [11, 333], [101, 334]], "srcs": ["b", "c", "e"], "ok": true, "m": [true, true, true, true], "gap": 100, "bound": 100, "n_ev": 4}
+{"chain": 39, "extra": [[83, 407]], "srcs": ["c"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 5}
+{"chain": 39, "extra": [[129, 419]], "srcs": ["e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 4}
+{"chain": 39, "extra": [[-216, 311]], "srcs": ["e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 4}
+{"chain": 39, "extra": [[146, -43]], "srcs": ["e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 4}
+{"chain": 39, "extra": [[45, 423]], "srcs": ["e"], "ok": true, "m": [true, true, true, true], "gap": 61, "bound": 61, "n_ev": 4}

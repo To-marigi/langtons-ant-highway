@@ -1,0 +1,1 @@
+{"row": {"trial": 0, "m": 3, "build_stop": null, "skeleton_ok": true, "skeleton_why": null, "n_events": 3, "triggers_match": true, "gap_real": 61, "gap_bound": 61, "last_illegal": 42697, "t_end": 72853, "hs": ["P3h11", "P3h15", "P3h16"], "extent": [-379, -117, -49, 92]}, "blacks": [[-117, 92], [-246, -49], [-379, 87]]}

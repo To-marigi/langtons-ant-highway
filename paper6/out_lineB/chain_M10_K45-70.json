@@ -1,0 +1,274 @@
+[
+ {
+  "trial": 0,
+  "m": 10,
+  "build_stop": null,
+  "skeleton_ok": true,
+  "skeleton_why": null,
+  "n_events": 10,
+  "triggers_match": true,
+  "poses_match": true,
+  "no_illegal_after_last_cert": true,
+  "gap_real": 66,
+  "gap_bound": 66,
+  "last_illegal": 193561,
+  "t_end": 223714,
+  "tries": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "fail_why": {},
+  "K": [
+   45,
+   70
+  ],
+  "fixed": null,
+  "steps": [
+   [
+    -139,
+    69
+   ],
+   [
+    -133,
+    136
+   ],
+   [
+    -129,
+    -141
+   ],
+   [
+    -121,
+    -133
+   ],
+   [
+    -116,
+    -171
+   ],
+   [
+    -105,
+    -144
+   ],
+   [
+    103,
+    -93
+   ],
+   [
+    147,
+    -148
+   ],
+   [
+    159,
+    -161
+   ]
+  ],
+  "hs": [
+   "P3h11",
+   "P3h15",
+   "P3h16",
+   "P3h20",
+   "P3h17",
+   "P3h4",
+   "P3h7",
+   "P3h17",
+   "P3h2",
+   "P3h9"
+  ],
+  "extent": [
+   -600,
+   -117,
+   -763,
+   92
+  ]
+ },
+ {
+  "trial": 1,
+  "m": 10,
+  "build_stop": null,
+  "skeleton_ok": true,
+  "skeleton_why": null,
+  "n_events": 10,
+  "triggers_match": true,
+  "poses_match": true,
+  "no_illegal_after_last_cert": true,
+  "gap_real": 100,
+  "gap_bound": 100,
+  "last_illegal": 140801,
+  "t_end": 170953,
+  "tries": [
+   2,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "fail_why": {
+   "K3": 1
+  },
+  "K": [
+   45,
+   70
+  ],
+  "fixed": null,
+  "steps": [
+   [
+    -163,
+    -163
+   ],
+   [
+    -140,
+    139
+   ],
+   [
+    -137,
+    142
+   ],
+   [
+    -130,
+    119
+   ],
+   [
+    -127,
+    131
+   ],
+   [
+    -120,
+    -129
+   ],
+   [
+    -106,
+    -162
+   ],
+   [
+    -97,
+    97
+   ],
+   [
+    152,
+    -109
+   ]
+  ],
+  "hs": [
+   "P3h6",
+   "P3h17",
+   "P3h20",
+   "P3h15",
+   "P3h5",
+   "P3h8",
+   "P3h19",
+   "P3h1",
+   "P3h16",
+   "P3h18"
+  ],
+  "extent": [
+   -1180,
+   -160,
+   -61,
+   436
+  ]
+ },
+ {
+  "trial": 2,
+  "m": 10,
+  "build_stop": null,
+  "skeleton_ok": true,
+  "skeleton_why": null,
+  "n_events": 10,
+  "triggers_match": true,
+  "poses_match": true,
+  "no_illegal_after_last_cert": true,
+  "gap_real": 100,
+  "gap_bound": 100,
+  "last_illegal": 147685,
+  "t_end": 177841,
+  "tries": [
+   2,
+   1,
+   3,
+   2,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "fail_why": {
+   "K3": 3,
+   "(b*)": 1
+  },
+  "K": [
+   45,
+   70
+  ],
+  "fixed": null,
+  "steps": [
+   [
+    -130,
+    -123
+   ],
+   [
+    111,
+    126
+   ],
+   [
+    114,
+    159
+   ],
+   [
+    126,
+    137
+   ],
+   [
+    135,
+    -138
+   ],
+   [
+    138,
+    -129
+   ],
+   [
+    140,
+    142
+   ],
+   [
+    159,
+    -154
+   ],
+   [
+    164,
+    -155
+   ]
+  ],
+  "hs": [
+   "P3h10",
+   "P3h1",
+   "P3h1",
+   "P3h15",
+   "P3h16",
+   "P3h8",
+   "P3h7",
+   "P3h3",
+   "P3h12",
+   "P3h0"
+  ],
+  "extent": [
+   -267,
+   820,
+   -169,
+   132
+  ]
+ }
+]
