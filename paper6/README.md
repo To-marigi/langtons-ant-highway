@@ -2,7 +2,7 @@
 
 Code and result files for the paper
 *Gaps that do not grow with the number of black cells: a skeleton procedure for Langton's ant with separated black cells* (K. Osaki, ORCID 0009-0003-9256-7089).
-DOI: to be added after publication on Zenodo (version 1.0.0; PDF and supplementary archive with the working notes).
+DOI: [10.5281/zenodo.25454565](https://doi.org/10.5281/zenodo.25454565) (version 1.0.0, 2026-12-21; PDF and supplementary archive with the working notes). All versions: [10.5281/zenodo.25454564](https://doi.org/10.5281/zenodo.25454564).
 
 This paper continues paper4 (`paper4/`, doi:10.5281/zenodo.25191878), whose lemmas (highway persistence, escape certificate, locality, clean triggers) it uses.
 
