@@ -1,0 +1,78 @@
+{
+ "m": 9,
+ "K1": 8,
+ "K2": 8,
+ "valid": true,
+ "halted_at_k": null,
+ "total": 32164253550,
+ "unresolved": 0,
+ "max_transient": 434980,
+ "runs": [
+  {
+   "k": 8,
+   "total": 32164253550,
+   "valid": true,
+   "unresolved": 0,
+   "conditions": {
+    "1 total": true,
+    "2 histogram": true,
+    "3 stage 2 complete": true,
+    "4 cpu sample": true,
+    "5 chunk maxima": true,
+    "6 known values": true
+   },
+   "stage1": {
+    "m": 9,
+    "k": 8,
+    "total": 32164253550,
+    "chunks": 480,
+    "seconds": 1620.4240255355835,
+    "cap_steps": 2000000,
+    "certified": 32164253550,
+    "edge": 0,
+    "cap": 0,
+    "max_transient": 434980,
+    "argmax_rank": 16114849337,
+    "log2_hist": {
+     "5": 18783,
+     "6": 1754520,
+     "7": 318981676,
+     "8": 3330004592,
+     "9": 4949743093,
+     "10": 6433012051,
+     "11": 6806846170,
+     "12": 5400572917,
+     "13": 3354030752,
+     "14": 1304182799,
+     "15": 248519341,
+     "16": 16366677,
+     "17": 219912,
+     "18": 267
+    },
+    "sample_every": 643285,
+    "n_undecided": 0,
+    "undecided": []
+   },
+   "cpu": {
+    "m": 9,
+    "k": 8,
+    "stage2_input": 0,
+    "unresolved": [],
+    "sample": 50001,
+    "sample_not_computed": 0,
+    "sample_compared": 50001,
+    "sample_mismatches": 0,
+    "chunk_maxima": 480,
+    "chunk_maxima_mismatches": 0,
+    "max_transient": 434980,
+    "argmax_rank": 16114849337
+   }
+  }
+ ],
+ "code": {
+  "ant_exit_fast.py": "8b52237a4bb691ae470bbe11c5a9f1ef92d0c8c650d47925ac4ef3305808d606",
+  "ant_cpu.py": "ba89948116afce794f89ea79145a18d18eea90276a01160fcf6446e34d593468",
+  "sparse_gpu.py": "b260b0f4806424837476d06cd4baa5ecfe73f19f3b999ca6afb7fc5d12cb0806",
+  "sparse_cpu.py": "a8ff4ed5e5aa10e247d4590c3949433c010aa14f94a3ef626017c12b7dc41104"
+ }
+}
