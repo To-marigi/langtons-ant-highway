@@ -1,0 +1,6 @@
+2026-12-25 13:22:08 driver start pid 34224 m 9 k 7 from chunk 0
+2026-12-25 17:33:18 stage 1 exit 0
+2026-12-25 17:33:18 stage 1 done: edge 0 cap 0 seconds 15069
+2026-12-25 17:33:19 stage 2 exit 0
+2026-12-25 17:33:23 validate exit 0
+2026-12-25 17:33:23 ALL DONE valid True unresolved_final 0

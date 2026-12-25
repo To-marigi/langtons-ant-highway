@@ -1,0 +1,60 @@
+{
+ "valid": true,
+ "conditions": {
+  "1 total": true,
+  "2 histogram": true,
+  "3 cpu sample": true,
+  "4 cpu maximum": true
+ },
+ "total": 3477216600,
+ "stage1": {
+  "certified": 3477216600,
+  "edge": 0,
+  "cap": 0,
+  "seconds": 15069.324555635452,
+  "max_transient": 374659,
+  "argmax_rank": 427464913,
+  "argmax_cells": [
+   60,
+   58,
+   41,
+   31,
+   23,
+   2,
+   0
+  ],
+  "log2_hist": {
+   "5": 1228,
+   "6": 159954,
+   "7": 33502279,
+   "8": 367872982,
+   "9": 541477517,
+   "10": 697286957,
+   "11": 731339484,
+   "12": 578609308,
+   "13": 359057106,
+   "14": 139547718,
+   "15": 26587388,
+   "16": 1751014,
+   "17": 23634,
+   "18": 31
+  }
+ },
+ "stage2": {
+  "m": 9,
+  "k": 7,
+  "steps_limit": 50000000,
+  "board": 16384,
+  "stage1_edge": 0,
+  "stage1_cap": 0,
+  "input": 0,
+  "certified": 0,
+  "unresolved": 0,
+  "unresolved_ranks": [],
+  "max": null
+ },
+ "stage2_exit": 0,
+ "unresolved_final": 0,
+ "sample_checked": 2001,
+ "sample_mismatches": 0
+}
