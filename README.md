@@ -15,6 +15,13 @@ None of this proves the highway conjecture. Each claim below is labelled with wh
 
 The full dependency table is in NOTE §7.
 
+## Scope and counting conventions
+
+* The ant always starts at the centre of the box, facing north. The box is square and the ant is centred, so rotating a start covers the other three headings. No other ant position was run. (For 5 × 5, all 25 ant positions were covered by Oliver Boersma, not by this census.)
+* Populations: 3 × 3 (512 colourings), 5 × 5 (33,554,432 colourings), and 11 × 11 with at most 6 black squares (4,050,906,850 starts). Every start reaches the period-104 highway; none was left unresolved (limits: 2,000,000 steps, 512 × 512 board).
+* Step counts in the note and in the result files number the step at which the period begins (1-based). The community's `T` (moves already made) is one less: the slowest 11 × 11 start is 312,897 here, and `T = 312,896` in that convention.
+* Cross-checks: a separate CPU program recomputed all of 3 × 3, 20,000 random 5 × 5 starts, and about 2,000 starts for each k from 2 to 6 in 11 × 11, with no mismatch. These are samples, not an independent recomputation of the full populations. This is a computer-assisted result, not a Lean proof, and the note has not been refereed.
+
 ## Layout
 
 | path | contents |
