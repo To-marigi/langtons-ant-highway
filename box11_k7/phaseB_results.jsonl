@@ -1,0 +1,6 @@
+{"part": "small", "ok": true, "seconds": 10.6, "all_on_cpu": 68918, "different": 0, "box5_certified": 33554432, "box5_longest": [233233, 21594781]}
+{"part": "known5", "ok": true, "seconds": 46.5, "same": [true, true, true, true, true, true]}
+{"part": "known6", "ok": true, "seconds": 202.1, "same": true, "per_second": 19015798}
+{"part": "box9", "ok": true, "seconds": 170.8, "same": true, "per_second": 20361711}
+{"part": "lowcap", "ok": true, "seconds": 26.6, "stage2": 382, "longest": 117522}
+{"part": "stop", "ok": true, "seconds": 52.4, "stopped_at": [1, 2], "same": true, "longest": 271131}

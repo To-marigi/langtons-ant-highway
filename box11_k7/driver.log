@@ -1,0 +1,26 @@
+2026-12-26 01:26:01 driver start pid 41264 box 11 k 0 to 7
+2026-12-26 01:26:01 k 0 stage 1 exit 0 chunks done 1 of 1
+2026-12-26 01:26:04 k 0 stage 2 and check exit 0
+2026-12-26 01:26:04 k 0 valid True certified 1 edge 0 cap 0 unresolved 0 max transient 9978 seconds 0
+2026-12-26 01:26:05 k 1 stage 1 exit 0 chunks done 1 of 1
+2026-12-26 01:26:07 k 1 stage 2 and check exit 0
+2026-12-26 01:26:07 k 1 valid True certified 121 edge 0 cap 0 unresolved 0 max transient 46182 seconds 0
+2026-12-26 01:26:08 k 2 stage 1 exit 0 chunks done 1 of 1
+2026-12-26 01:26:10 k 2 stage 2 and check exit 0
+2026-12-26 01:26:10 k 2 valid True certified 7260 edge 0 cap 0 unresolved 0 max transient 87486 seconds 0
+2026-12-26 01:26:11 k 3 stage 1 exit 0 chunks done 1 of 1
+2026-12-26 01:26:18 k 3 stage 2 and check exit 0
+2026-12-26 01:26:18 k 3 valid True certified 287980 edge 0 cap 0 unresolved 0 max transient 161286 seconds 0
+2026-12-26 01:26:19 k 4 stage 1 exit 0 chunks done 1 of 1
+2026-12-26 01:26:25 k 4 stage 2 and check exit 0
+2026-12-26 01:26:25 k 4 valid True certified 8495410 edge 0 cap 0 unresolved 0 max transient 215130 seconds 1
+2026-12-26 01:26:36 k 5 stage 1 exit 0 chunks done 3 of 3
+2026-12-26 01:26:43 k 5 stage 2 and check exit 0
+2026-12-26 01:26:43 k 5 valid True certified 198792594 edge 0 cap 0 unresolved 0 max transient 300651 seconds 11
+2026-12-26 01:30:05 k 6 stage 1 exit 0 chunks done 58 of 58
+2026-12-26 01:30:11 k 6 stage 2 and check exit 0
+2026-12-26 01:30:11 k 6 valid True certified 3843323484 edge 0 cap 0 unresolved 0 max transient 312897 seconds 201
+2026-12-26 02:25:55 k 7 stage 1 exit 0 chunks done 941 of 941
+2026-12-26 02:26:01 k 7 stage 2 and check exit 0
+2026-12-26 02:26:01 k 7 valid True certified 63140314380 edge 0 cap 0 unresolved 0 max transient 440237 seconds 3343
+2026-12-26 02:26:01 ALL DONE valid True unresolved 0 total 67191221230 max transient 440237
