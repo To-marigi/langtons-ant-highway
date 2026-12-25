@@ -15,9 +15,9 @@ This is a computer-assisted result, not a Lean proof, and it has not been refere
 | `chunks_m13_k*.jsonl` | one line per chunk |
 | `sample_m13_k*.npy` | status and transient of every sampled start (every max(1, total // 50,000)-th number) |
 | `chunkmax_m13_k*.npy` | transient and number of the slowest start of every chunk |
-| `driver.log` | log of the main run |
+| `driver.log`, `stage1.log`, `cpu.log` | logs of the main run |
 | `phaseB_results.jsonl` | checks on known populations, made with the same programs just before the run |
 
 `transient` in these files is `T` + 1: it numbers the step at which the period begins, while `T` counts the moves already made. A start's number is its colex rank; cell p has x = p mod 13 − 6 (east) and y = 6 − ⌊p / 13⌋ (north).
 
-The run was stopped once on request, after k = 4, to move the output folder, and continued from its checkpoint. The lists of undecided starts were empty and are left out, as are two logs that contain only program messages with local paths.
+The run was stopped once on request, after k = 4, to move the output folder, and continued from its checkpoint. The lists of undecided starts were empty and are left out.
