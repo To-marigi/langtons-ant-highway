@@ -1,0 +1,30 @@
+2026-12-26 00:06:28 driver start pid 30808 box 13 k 0 to 6
+2026-12-26 00:06:29 k 0 stage 1 exit 0 chunks done 1 of 1
+2026-12-26 00:06:31 k 0 stage 2 and check exit 0
+2026-12-26 00:06:31 k 0 valid True certified 1 edge 0 cap 0 unresolved 0 max transient 9978 seconds 0
+2026-12-26 00:06:32 k 1 stage 1 exit 0 chunks done 1 of 1
+2026-12-26 00:06:34 k 1 stage 2 and check exit 0
+2026-12-26 00:06:34 k 1 valid True certified 169 edge 0 cap 0 unresolved 0 max transient 46182 seconds 0
+2026-12-26 00:06:35 k 2 stage 1 exit 0 chunks done 1 of 1
+2026-12-26 00:06:38 k 2 stage 2 and check exit 0
+2026-12-26 00:06:38 k 2 valid True certified 14196 edge 0 cap 0 unresolved 0 max transient 87486 seconds 0
+2026-12-26 00:06:39 k 3 stage 1 exit 0 chunks done 1 of 1
+2026-12-26 00:06:46 k 3 stage 2 and check exit 0
+2026-12-26 00:06:46 k 3 valid True certified 790244 edge 0 cap 0 unresolved 0 max transient 173539 seconds 0
+2026-12-26 00:06:49 k 4 stage 1 exit 0 chunks done 1 of 1
+2026-12-26 00:06:54 k 4 stage 2 and check exit stopped
+2026-12-26 00:06:54 stopped on request
+2026-12-26 00:06:55 driver start pid 31604 box 13 k 0 to 6
+2026-12-26 00:06:55 k 0 valid True certified 1 edge 0 cap 0 unresolved 0 max transient 9978 seconds 0
+2026-12-26 00:06:55 k 1 valid True certified 169 edge 0 cap 0 unresolved 0 max transient 46182 seconds 0
+2026-12-26 00:06:55 k 2 valid True certified 14196 edge 0 cap 0 unresolved 0 max transient 87486 seconds 0
+2026-12-26 00:06:55 k 3 valid True certified 790244 edge 0 cap 0 unresolved 0 max transient 173539 seconds 0
+2026-12-26 00:07:02 k 4 stage 2 and check exit 0
+2026-12-26 00:07:02 k 4 valid True certified 32795126 edge 0 cap 0 unresolved 0 max transient 234882 seconds 2
+2026-12-26 00:08:06 k 5 stage 1 exit 0 chunks done 17 of 17
+2026-12-26 00:08:12 k 5 stage 2 and check exit 0
+2026-12-26 00:08:12 k 5 valid True certified 1082239158 edge 0 cap 0 unresolved 0 max transient 300651 seconds 63
+2026-12-26 00:37:20 k 6 stage 1 exit 0 chunks done 441 of 441
+2026-12-26 00:37:27 k 6 stage 2 and check exit 0
+2026-12-26 00:37:27 k 6 valid True certified 29581203652 edge 0 cap 0 unresolved 0 max transient 422492 seconds 1747
+2026-12-26 00:37:27 ALL DONE valid True unresolved 0 total 30697042546 max transient 422492

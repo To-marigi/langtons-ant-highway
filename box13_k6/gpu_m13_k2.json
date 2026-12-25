@@ -1,0 +1,1 @@
+{"m": 13, "k": 2, "total": 14196, "chunks": 1, "seconds": 0.3840517997741699, "cap_steps": 2000000, "certified": 14196, "edge": 0, "cap": 0, "max_transient": 87486, "argmax_rank": 3213, "log2_hist": {"7": 12, "8": 732, "9": 1745, "10": 3120, "11": 2948, "12": 2920, "13": 1908, "14": 688, "15": 119, "16": 4}, "sample_every": 1, "n_undecided": 0, "undecided": []}
