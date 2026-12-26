@@ -1,0 +1,8 @@
+2026-12-26 12:27:27 driver start pid 33892 box 11 k 8 to 8
+2026-12-26 13:16:44 k 8 stage 1 exit 4 chunks done 855 of 13408
+2026-12-26 13:16:44 stopped on request
+2026-12-26 16:38:24 driver start pid 36148 box 11 k 8 to 8
+2026-12-27 05:35:12 k 8 stage 1 exit 0 chunks done 13408 of 13408
+2026-12-27 05:35:27 k 8 stage 2 and check exit 0
+2026-12-27 05:35:27 k 8 valid True certified 899749479915 edge 0 cap 0 unresolved 0 max transient 497008 seconds 49563
+2026-12-27 05:35:27 ALL DONE valid True unresolved 0 total 899749479915 max transient 497008
