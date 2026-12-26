@@ -1,0 +1,8 @@
+{"step": "known", "ok": true, "seconds": 1.4, "3,2": 385888, "2,2": 375545}
+{"step": "stay6", "ok": true, "seconds": 0.4, "ends": 1752290, "longest_stay_per_column": [164, 158, 164, 164, 158, 164], "smallest_bound_from_5x5": 231811}
+{"step": "run4", "ok": true, "seconds": 52.7, "exit": 0, "listed": [98, 101, 96, 92], "longest_T": 152597}
+{"step": "all4", "ok": true, "seconds": 88.6, "starts": 1048576, "places_that_differ": 0, "longest_T": 152597}
+{"step": "first5", "ok": true, "seconds": 14.8, "exit": 0, "max_transient": 351374}
+{"step": "run5", "ok": true, "seconds": 77.7, "exit": 0, "listed": [8, 3, 6, 7, 11], "longest_T": 351374}
+{"step": "oliver5", "ok": true, "seconds": 1.2, "places_that_differ": 0, "values_that_differ_from_the_earlier_results": 0}
+{"step": "stop5", "ok": true, "seconds": 87.8, "chunks_when_stopped": [256, 100, 0, 0, 0], "chunks_when_killed": [256, 256, 256, 60, 0], "everything_equal": true}

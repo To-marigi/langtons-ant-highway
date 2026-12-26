@@ -1,0 +1,1 @@
+{"n": 6, "col": 2, "sample_every": 1000003, "sample_size": 68720, "sample_checked": 22907, "sample_compared": 22907, "sample_edge": 0, "sample_cap": 0, "sample_mismatches": 0, "sample_mismatch_cfgs": [], "chunks": 1024, "chunk_maxima_checked": 1024, "chunk_maxima_mismatches": 0, "maximum_is_largest_chunk_maximum": true}

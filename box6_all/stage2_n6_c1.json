@@ -1,0 +1,1 @@
+{"n": 6, "col": 1, "steps_limit": 50000000, "board": 16384, "stage1_edge": 0, "stage1_cap": 2913, "input": 2913, "certified": 2913, "unresolved": 0, "unresolved_cfgs": [], "max": {"cfg": 48341658333, "status": "certified", "transient": 445957, "steps": 447264, "steps_limit": 50000000, "board": 16384}}

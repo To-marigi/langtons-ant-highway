@@ -1,0 +1,7 @@
+{"n": 6, "cap": 230000, "tail": 262144, "listed_per_column": [2883, 2913, 2801, 2902, 2954, 2898], "ends": 1752290, "longest_stay_per_column": [164, 158, 164, 164, 158, 164], "starts_met": 2473901162496, "longest_T": 500148, "starts_with_longest_T": 1, "checks_1": {"every start is met exactly once": true, "column 0 equals its first run": true}, "checks_2": {"the lists contain every exit state with T >= cap": true, "every listed exit state is decided": true, "every maximum is at least cap + longest stay": true, "tail >= cap + longest stay": true, "every maximum is reached when run from the start": true, "both published places agree": true, "no place is below the 5 x 5 table": true}, "valid_1": true, "valid_2": true}
+y=5  445,958  375,542  398,562  381,907  445,963  432,431
+y=4  389,419  445,960  375,544  385,887  375,547  398,565
+y=3  411,599  377,445  385,883  368,704  385,889  500,147
+y=2  377,447  398,563  375,545  385,888  381,908  445,962
+y=1  445,965  381,909  445,961  377,446  445,964  381,910
+y=0  398,138  395,473  500,148  411,600  432,432  445,966
