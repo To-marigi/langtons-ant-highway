@@ -1,0 +1,23 @@
+2026-12-27 05:45:08 driver start pid 17020 box 13 k 0 to 6
+2026-12-27 05:45:09 k 0 stage 1 exit 0 chunks done 1 of 1
+2026-12-27 05:45:11 k 0 stage 2 and check exit 0
+2026-12-27 05:45:11 k 0 valid True certified 1 edge 0 cap 0 unresolved 0 max transient 9978 seconds 0
+2026-12-27 05:45:12 k 1 stage 1 exit 0 chunks done 1 of 1
+2026-12-27 05:45:14 k 1 stage 2 and check exit 0
+2026-12-27 05:45:14 k 1 valid True certified 625 edge 0 cap 0 unresolved 0 max transient 106259 seconds 0
+2026-12-27 05:45:15 k 2 stage 1 exit 0 chunks done 1 of 1
+2026-12-27 05:45:21 k 2 stage 2 and check exit 0
+2026-12-27 05:45:21 k 2 valid True certified 109668 edge 0 cap 0 unresolved 0 max transient 156538 seconds 0
+2026-12-27 05:45:23 k 3 stage 1 exit 0 chunks done 1 of 1
+2026-12-27 05:45:29 k 3 stage 2 and check exit 0
+2026-12-27 05:45:29 k 3 valid True certified 10095332 edge 0 cap 0 unresolved 0 max transient 237886 seconds 1
+2026-12-27 05:46:13 k 4 stage 1 exit 0 chunks done 10 of 10
+2026-12-27 05:46:19 k 4 stage 2 and check exit 0
+2026-12-27 05:46:19 k 4 valid True certified 609655358 edge 0 cap 0 unresolved 0 max transient 348635 seconds 43
+2026-12-27 06:17:28 k 5 stage 1 exit 0 chunks done 403 of 403
+2026-12-27 06:17:34 k 5 stage 2 and check exit 0
+2026-12-27 06:17:34 k 5 valid True certified 27006681702 edge 0 cap 0 unresolved 0 max transient 398972 seconds 1868
+2026-12-27 23:27:28 k 6 stage 1 exit 0 chunks done 13969 of 13969
+2026-12-27 23:27:51 k 6 stage 2 and check exit 0
+2026-12-27 23:27:51 k 6 valid True certified 937417605124 edge 0 cap 0 unresolved 0 max transient 500301 seconds 61793
+2026-12-27 23:27:51 ALL DONE valid True unresolved 0 total 965044147810 max transient 500301

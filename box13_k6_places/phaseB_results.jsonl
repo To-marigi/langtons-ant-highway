@@ -1,0 +1,6 @@
+{"part": "numbers", "ok": true, "seconds": 0.3, "listed": 38117}
+{"part": "control", "ok": true, "seconds": 3.3, "open_in_stage1": [true, true, true], "neighbours_certified": [16, 16, 16], "stage2_status": [3, 3, 3]}
+{"part": "small", "ok": true, "seconds": 142.7, "all_on_cpu": 1159860, "different": 0, "box5_certified": 797966336, "box5_longest_by_place": [231811, 218568, 273821, 231824, 233236, 273820, 233230, 233231, 231817, 233223, 219673, 273822, 233232, 233233, 231823, 273824, 233234, 231822, 273823, 233235, 351374, 218071, 234449, 233237, 273825]}
+{"part": "known", "ok": true, "seconds": 288.0, "total": 4810077626, "longest": 300651, "per_second": 16169238}
+{"part": "lowcap", "ok": true, "seconds": 23.9, "stage2": 252, "slow_in_stage1": [2184, 1932], "longest": 164982}
+{"part": "stop", "ok": true, "seconds": 39.8, "stopped_at": [1, 2], "same": true, "longest": 285907}
